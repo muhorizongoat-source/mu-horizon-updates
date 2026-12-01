@@ -1,19 +1,19 @@
 {
     "generation":  1,
-    "patch":  67,
+    "patch":  68,
     "minLauncherVersion":  "1.15.7",
-    "releasedAt":  "2026-11-29T20:57:09.5881649Z",
-    "notes":  "Upgrade patch 67",
+    "releasedAt":  "2026-12-01T22:44:32.2975147Z",
+    "notes":  "Upgrade patch 68",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/7113842d122625d2472c186f1061d6c3fb03b26ff55f561cfe99865e09cb5818.zip",
-                    "sha256":  "7113842d122625d2472c186f1061d6c3fb03b26ff55f561cfe99865e09cb5818",
-                    "size":  1823749192,
+                    "url":  "https://files.mu-horizon.com/zips/572597067778f4c470c0c9e83f986f2839e745979f6d4151b435dcc11d97030f.zip",
+                    "sha256":  "572597067778f4c470c0c9e83f986f2839e745979f6d4151b435dcc11d97030f",
+                    "size":  1823792916,
                     "urls":  [
-                                 "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-67/client-full.zip"
+                                 "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-68/client-full.zip"
                              ]
                 },
     "filesBaseUrl":  "https://files.mu-horizon.com/blobs",
@@ -2330,13 +2330,13 @@
                   },
                   {
                       "path":  "Data/gate.bmd",
-                      "sha256":  "19060bc2ad9e8303dd57f4a4fb0ac47040dcb620b05c35a2793411ee315bb65d",
+                      "sha256":  "84b90bfe4dcd4ba7f64cb32a446500c176a5efdc6ab68b632214bde4392b67c1",
                       "size":  7168
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "e7a70bd20477f952722f70784e5d2d52cc2a5fdfb878d9be858c5426f3d2b2dc",
-                      "size":  879977
+                      "sha256":  "1d400e6c1f347adb71ae2235f7372083604629de0b51843c801baf644a1c9006",
+                      "size":  886128
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -19480,7 +19480,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/item_eng.bmd",
-                      "sha256":  "6c04e30809b8e3c9ae600f887e7587aabe357bcdd7e09cf102496f1531d45cd2",
+                      "sha256":  "4774bcd883dbf5c8d10426461a283572674f87aa5601427a7d486dc728c6a4f9",
                       "size":  851972
                   },
                   {
@@ -19549,8 +19549,13 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Eng/Minimap/Minimap_World100_eng.bmd",
+                      "sha256":  "8c97ad9738a4c0a33e32dfc72ea163776c9907af67e6671b06083286aad19d52",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World11_eng.bmd",
-                      "sha256":  "65c98e2b7cc6310df86938118793e3aa9fbd369967d550db28cfcf79fbb11d12",
+                      "sha256":  "569da4ea0ef73aa904f84f6bcbb70fd859d58977f807d7193af4d78de278ac6d",
                       "size":  11649
                   },
                   {
@@ -19719,6 +19724,21 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Eng/Minimap/Minimap_World96_eng.bmd",
+                      "sha256":  "fc3d603968714aa912f79e51a2f0d85f1252c267c9c9dbcdad79d38871e91447",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Eng/Minimap/Minimap_World98_eng.bmd",
+                      "sha256":  "e4315ac227ee301d922c2338111b73b4486d6afb8822c65ece15ba1ed6035494",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Eng/Minimap/Minimap_World99_eng.bmd",
+                      "sha256":  "d8c9706141d1391452b1e460a83de4469efc94d8e1f00acdc5056f1176c1c4f7",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Eng/MoveReq_eng.bmd",
                       "sha256":  "41fea57cf5907909bd967c97b7511aa4419b7fd526c9f5e54c527624e1378c02",
                       "size":  4204
@@ -19730,8 +19750,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/NpcName_Eng.txt",
-                      "sha256":  "db847adf0f87b81a9de3ecf5401e2fe7389d16d7e39719a77d5f8fef93f5f75b",
-                      "size":  19701
+                      "sha256":  "ebad3fa7477f51ae2b8218889dde718663d3a795f4967c21c39cf4454aabd1f3",
+                      "size":  19725
                   },
                   {
                       "path":  "Data/Local/Eng/partCharge1/ShopCategoryItems.bmd",
@@ -20135,7 +20155,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/item_por.bmd",
-                      "sha256":  "c3fbfd4f4acbd6e1a4f20ed5585cfd069cbff6e75d5ebcdf866a908136581a14",
+                      "sha256":  "c0245c11868544e639d3da32a08b85069bbd9271a4870b18b726fd931fe041ad",
                       "size":  851972
                   },
                   {
@@ -20194,13 +20214,18 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Por/Minimap/Minimap_World100_por.bmd",
+                      "sha256":  "f7f88af995cf188edcb5ca1370b2d8a0274188e818ddbca7b943b6e56e495c3b",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Por/Minimap/Minimap_World11_eng.bmd",
                       "sha256":  "92fd95fafe42ab685b0eb2cba80cb9d3a21c35f6ad5f86d2ff6164251b2afcf6",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World11_por.bmd",
-                      "sha256":  "1d21f133b9d3994834f489b9fcecf8df89cbde445dbe8da30e203890af63bd4e",
+                      "sha256":  "3afe060af1b3f601e3493074b54f6a32595d8ad39a228fae7ca7c44827675c83",
                       "size":  11649
                   },
                   {
@@ -20449,6 +20474,21 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Por/Minimap/Minimap_World96_por.bmd",
+                      "sha256":  "cd6fe0d0d83a03313b770c08f070d87d4db0a8b4fe47f6e9e72d2c54585ffb17",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Por/Minimap/Minimap_World98_por.bmd",
+                      "sha256":  "de247f83da807c943c74de6a94995b15364be61f2884924bc8afd0dd25e49f00",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Por/Minimap/Minimap_World99_por.bmd",
+                      "sha256":  "1b8235e271ae1954a5bf99e25d45e91952e36d987ca08b4e3709e3d8ba0d3302",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Por/MoveReq_por.bmd",
                       "sha256":  "e45cc6793d9a6dfaee4c6b1ab14e5c99a4d2d450314f5e2c7ee66775f2543638",
                       "size":  4204
@@ -20460,8 +20500,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/NpcName_Por.txt",
-                      "sha256":  "f4d670591aecd95fec29ef0272c53cf602fe8e3d5d5953d1492c14b3e111c2db",
-                      "size":  18851
+                      "sha256":  "a6292f8c857d83de9c35fe8af149d56dd17775988664aee09a56954b2c65764a",
+                      "size":  18881
                   },
                   {
                       "path":  "Data/Local/Por/partCharge1/ShopCategoryItems.bmd",
@@ -20765,7 +20805,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/item_spn.bmd",
-                      "sha256":  "f1f43cae118e9b8681dd41016ad6e20dbdd1f73a3df2f62f4b743bf268d604b3",
+                      "sha256":  "5a17b08814d66a4d07c9b5681065dab1b407b732d56c306b8be7001872f389a4",
                       "size":  851972
                   },
                   {
@@ -20829,8 +20869,13 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Spn/Minimap/Minimap_World100_spn.bmd",
+                      "sha256":  "cadf9b9f2f48aae45abc4266579a6433a80979318dab883659494be36c64ab48",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World11_spn.bmd",
-                      "sha256":  "9fdd1ff5051a54d4e8a6e3b30030df589c7cde87f4b77ff383635f39d9490369",
+                      "sha256":  "a314797e34868836ca6398a287c8e56091933da5231b61fe23a107f3188dc8c0",
                       "size":  11649
                   },
                   {
@@ -20999,6 +21044,21 @@
                       "size":  11649
                   },
                   {
+                      "path":  "Data/Local/Spn/Minimap/Minimap_World96_spn.bmd",
+                      "sha256":  "1535b1e9082bb1c4b18c242db6079cc65c61b13666f389847835c02ec2722427",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Spn/Minimap/Minimap_World98_spn.bmd",
+                      "sha256":  "e82ce95d23e5beb0c3a95fb6cd11e24e2d5f1f3c131d7e8d67ffbf785b4c3138",
+                      "size":  11649
+                  },
+                  {
+                      "path":  "Data/Local/Spn/Minimap/Minimap_World99_spn.bmd",
+                      "sha256":  "8bded1071b5adf8a22cc6c356f6badad7874f7dc22749a96ad5c38b839af0fb3",
+                      "size":  11649
+                  },
+                  {
                       "path":  "Data/Local/Spn/movereq_spn.bmd",
                       "sha256":  "7d4a84ea02cd390cac8ee57d0c51041b1cf40b433bf857d74f81b207972a9f00",
                       "size":  4204
@@ -21010,8 +21070,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/NpcName_Spn.txt",
-                      "sha256":  "847c3f80ebcfce042f49347907bdd6a9739aeb804b288944ac3b27b9a12095a6",
-                      "size":  19060
+                      "sha256":  "b5407b8c592e50fc4d915aaee8615e5aa3c29011b6430683182e64df593053ed",
+                      "size":  19089
                   },
                   {
                       "path":  "Data/Local/Spn/partCharge1/ShopCategoryItems.bmd",
@@ -27315,8 +27375,8 @@
                   },
                   {
                       "path":  "Data/MonsterModels.txt",
-                      "sha256":  "6434268ada8663fe0d07745a73f95a71c8effd496ccddeff8c6564aca5f587d5",
-                      "size":  11727
+                      "sha256":  "974f4576bb9cbde1937cd3a54bffa2bac439f200f428c8020de4359788397d89",
+                      "size":  12066
                   },
                   {
                       "path":  "Data/MonsterPieces.txt",
@@ -69499,6 +69559,11 @@
                       "size":  12686
                   },
                   {
+                      "path":  "Data/Object98/Object43.bmd",
+                      "sha256":  "f4b415ec391e44b8248f892babd5ec241977dd3c1cdbfa075e5671c352225903",
+                      "size":  24178
+                  },
+                  {
                       "path":  "Data/Object98/Object44.bmd",
                       "sha256":  "f6424eb9c7bba802d3d0214fad2398b3b880dbb2b18a29c048fbfb4a76592d90",
                       "size":  8538
@@ -69732,6 +69797,11 @@
                       "path":  "Data/Object99/Object42.bmd",
                       "sha256":  "3d239d49da5176623dfc5b98985a2691ee06341fc2f3e2ec35d9da0d1bd8d8c2",
                       "size":  25268
+                  },
+                  {
+                      "path":  "Data/Object99/Object43.bmd",
+                      "sha256":  "b18d65bf22d4c9a39f16d396cce286149ddaf57741776f26aaac887777044bbc",
+                      "size":  48252
                   },
                   {
                       "path":  "Data/Object99/Object44.bmd",
@@ -94820,7 +94890,7 @@
                   },
                   {
                       "path":  "Data/World100/EncTerrain100.att",
-                      "sha256":  "3bc791af835c7a15459a1f32ec0cfd28675d80a4407c388cd226fbc4b7eee928",
+                      "sha256":  "706b428df51d248455f6c57ea2f976954c4af31bc93e4cf840f64d9ac7ac78cf",
                       "size":  65540
                   },
                   {
@@ -94830,8 +94900,8 @@
                   },
                   {
                       "path":  "Data/World100/EncTerrain100.obj",
-                      "sha256":  "d73e45098005b1981694ac6191bbc47fb14ed32d717e3a8bbc4c5b5b64ed1a82",
-                      "size":  59074
+                      "sha256":  "478817e385221cd1cf7f175721ff682df16e0ce82fc1330ac237fc650017d9cb",
+                      "size":  59134
                   },
                   {
                       "path":  "Data/World100/leaf01.OZT",
@@ -95095,8 +95165,8 @@
                   },
                   {
                       "path":  "Data/World11/EncTerrain11.obj",
-                      "sha256":  "bb98608eddb8b7f60c223454bb6db179807e689e2e3f26b60737ef29d9cdbbad",
-                      "size":  20104
+                      "sha256":  "25ab7a2cda09a4298977d8a6359867441648ad02a434e5e087b6dd22cf98f27e",
+                      "size":  20164
                   },
                   {
                       "path":  "Data/World11/leaf01.OZT",
@@ -102615,7 +102685,7 @@
                   },
                   {
                       "path":  "Data/World96/EncTerrain96.att",
-                      "sha256":  "afe1f60ea6a349d856f1de7412d65f3286455c0305a1515fd4cbef38cf3a5c45",
+                      "sha256":  "0bbbbf1ba61b24c475dfba9807bb51b86faf2ea4136ba7fcdfcb9d794faae4dc",
                       "size":  65540
                   },
                   {
@@ -102625,8 +102695,8 @@
                   },
                   {
                       "path":  "Data/World96/EncTerrain96.obj",
-                      "sha256":  "11fe42986684a0ebf8f686663b8363cec25c35d1d1661935c13477f8389c03cd",
-                      "size":  45514
+                      "sha256":  "f9ab199f1ed86478f16e5af089e98318fd6c386c20dca971dcc2a582b19c888f",
+                      "size":  45634
                   },
                   {
                       "path":  "Data/World96/leaf01.OZT",
@@ -102820,7 +102890,7 @@
                   },
                   {
                       "path":  "Data/World98/EncTerrain98.att",
-                      "sha256":  "89d5e351fa3e4d7910eeb08aa6072553efc4b2c29ac0df379618b88881ce0d4c",
+                      "sha256":  "43eb1bf2026effed71e5ac6f796ef1e918d2d6e84046a149036cd478a55e0b0f",
                       "size":  65540
                   },
                   {
@@ -102830,8 +102900,8 @@
                   },
                   {
                       "path":  "Data/World98/EncTerrain98.obj",
-                      "sha256":  "fdb01cd97cea3d64ddbe05ec505bbda89ac065d3c93d6fb86268b798e202cf17",
-                      "size":  58504
+                      "sha256":  "a58ca20da00855f297c995e3ea38288baadd8860a4dfb133f7b87416ab03ea28",
+                      "size":  58624
                   },
                   {
                       "path":  "Data/World98/leaf01.OZT",
@@ -102870,7 +102940,7 @@
                   },
                   {
                       "path":  "Data/World99/EncTerrain99.att",
-                      "sha256":  "687e3fb3c8fbe56bd9dac4c8e8c82daf23470b864150e7e85554390b77370c18",
+                      "sha256":  "0d09c7253c96d6499eb56117208109c6585e682840613bbf3551a8ff4cd24cec",
                       "size":  65540
                   },
                   {
@@ -102880,8 +102950,8 @@
                   },
                   {
                       "path":  "Data/World99/EncTerrain99.obj",
-                      "sha256":  "bc29d57dd55b9194c09be3959e86b00356c18283d33b270d861bee4edd16547d",
-                      "size":  50614
+                      "sha256":  "45a55cdd718c50b385244b3ee6515b2f0a71ef0bfe116b420461bd1982833903",
+                      "size":  50734
                   },
                   {
                       "path":  "Data/World99/leaf01.OZT",
@@ -105615,13 +105685,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "94887ac5cdaa83a49ca0e3476cc1b911ac3c6d11aa69a05ef8e5b614a65d84e2",
-                      "size":  3309032
+                      "sha256":  "f2fd9c64457ae99e8aec02465498b1cd58788ba6c9441697badb68646d0b0253",
+                      "size":  3309040
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "1ac4d1ee6c54d586aeee6cc83d3355fa143c4f40cf92b01e0ff77229eec22369",
-                      "size":  17339880
+                      "sha256":  "acdc3154a0074a77a8a3cb1bdb97b3acf3f949288caab8ab2f0a0c32f70feb11",
+                      "size":  17354728
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -114534,13 +114604,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "2dc36a47c60c7f627d78065291d8b6513411e6859c92eeebaa84e8c304a96fb2",
-                                           "size":  3880424
+                                           "sha256":  "4e17b2f4f49f4251bc0c356eb68f45ca969c09757290f613ac9e248fe4d4f57b",
+                                           "size":  3880944
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "0169693864371d2023d2b33f0cb349b314198e0e80afbcb561f17d0d2b542aeb",
-                                           "size":  19768296
+                                           "sha256":  "0d5c5a9ea432551ee08ce352420e5bae2db2658e1345162251cbb86048dae219",
+                                           "size":  19784680
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -114573,11 +114643,11 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/dc0dc0c1db3060343c453458bbbece63506985b8e476319a687613c90623307d.zip",
-                     "sha256":  "dc0dc0c1db3060343c453458bbbece63506985b8e476319a687613c90623307d",
-                     "size":  8871882,
+                     "url":  "https://files.mu-horizon.com/zips/a74b86f9cc887e16aa0074952e3850128f309cf7421d6970cdff87fc93ac7c45.zip",
+                     "sha256":  "a74b86f9cc887e16aa0074952e3850128f309cf7421d6970cdff87fc93ac7c45",
+                     "size":  9277444,
                      "urls":  [
-                                  "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-67/client-patch.zip"
+                                  "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-68/client-patch.zip"
                               ]
                  }
 }
