@@ -1,19 +1,19 @@
 {
     "generation":  1,
-    "patch":  71,
+    "patch":  72,
     "minLauncherVersion":  "1.15.7",
-    "releasedAt":  "2026-12-02T21:38:23.5268347Z",
-    "notes":  "Upgrade patch 71",
+    "releasedAt":  "2026-12-03T00:12:34.7065083Z",
+    "notes":  "Upgrade patch 72",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/75fb154d04751aff81f3077b8faf3aee22498e64720f3ff942b374af652bf682.zip",
-                    "sha256":  "75fb154d04751aff81f3077b8faf3aee22498e64720f3ff942b374af652bf682",
-                    "size":  1823799072,
+                    "url":  "https://files.mu-horizon.com/zips/ec505ebfe2f88fd1b226d1767aa2c6595039f049bc7118ae29e8a0d8f9dba9b9.zip",
+                    "sha256":  "ec505ebfe2f88fd1b226d1767aa2c6595039f049bc7118ae29e8a0d8f9dba9b9",
+                    "size":  1823799085,
                     "urls":  [
-                                 "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-71/client-full.zip"
+                                 "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-72/client-full.zip"
                              ]
                 },
     "filesBaseUrl":  "https://files.mu-horizon.com/blobs",
@@ -105685,13 +105685,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "438c03c68e5bcf6654accbf83c730188254fad3d431976f8d935619e5ad4b4f1",
-                      "size":  3309040
+                      "sha256":  "9767d4a984f70e53557b611d520aa903a4ce66860190a4b8cf8c50790b5b00b0",
+                      "size":  3309032
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "2b9a3c3b75082c327480ce843ffce48a30eacc73147c3cac59c558e5a33880f2",
-                      "size":  17368552
+                      "sha256":  "4eb0311625926f8785a511f37fc5ca5334560316176a45831164774406157f3b",
+                      "size":  17368040
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -114604,12 +114604,12 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "a60e299053449e1bc2ac3aad0d12697f2cdee4b595e0bb51ac0f49e5184b9a60",
+                                           "sha256":  "301e9f9aad53f576bdbddf1e1a1b27736741ada35db8e9d1575ee22f5d0a1a15",
                                            "size":  3880936
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "0911433b53bfe7501449b62799546ccbafe2f19fb123b3e19c891229f8359d58",
+                                           "sha256":  "a6e7956ece0c9816cda093e9bd8f376ba97172b6cd09515dff150be0b5bee2ba",
                                            "size":  19802088
                                        },
                                        {
@@ -114643,11 +114643,11 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/050669eba07b07eeaa55480e45f0197d1494e4f882b6dfb1e64884ba6293a729.zip",
-                     "sha256":  "050669eba07b07eeaa55480e45f0197d1494e4f882b6dfb1e64884ba6293a729",
-                     "size":  8639523,
+                     "url":  "https://files.mu-horizon.com/zips/0a37790da116ff02f1cd4c1ca8feace13bc8181d320a2fe977baa6853ab72e01.zip",
+                     "sha256":  "0a37790da116ff02f1cd4c1ca8feace13bc8181d320a2fe977baa6853ab72e01",
+                     "size":  8634792,
                      "urls":  [
-                                  "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-71/client-patch.zip"
+                                  "https://github.com/muhorizongoat-source/mu-horizon-updates/releases/download/client-1-72/client-patch.zip"
                               ]
                  }
 }
