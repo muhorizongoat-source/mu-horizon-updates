@@ -6,8 +6,7 @@
     "notes":  "Upgrade patch 88",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
-                       "serverPort":  44406,
-                       "sessionTlsName":  "play.mu-horizon.com"
+                       "serverPort":  44406
                    },
     "fullZip":  {
                     "url":  "https://files.mu-horizon.com/zips/4b59e2780f71b322bac28c1aafaa82f66d8f414fa064fc837af3b9ef86bd33ab.zip",
