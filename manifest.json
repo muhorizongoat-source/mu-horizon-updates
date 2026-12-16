@@ -1,17 +1,17 @@
 {
     "generation":  1,
-    "patch":  88,
-    "minLauncherVersion":  "1.15.18",
-    "releasedAt":  "2026-12-15T03:50:06.7364473Z",
-    "notes":  "Upgrade patch 88",
+    "patch":  89,
+    "minLauncherVersion":  "1.15.7",
+    "releasedAt":  "2026-12-16T03:17:57.4481404Z",
+    "notes":  "Upgrade patch 89",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/4b59e2780f71b322bac28c1aafaa82f66d8f414fa064fc837af3b9ef86bd33ab.zip",
-                    "sha256":  "4b59e2780f71b322bac28c1aafaa82f66d8f414fa064fc837af3b9ef86bd33ab",
-                    "size":  2216978246,
+                    "url":  "https://files.mu-horizon.com/zips/4f9e7e5cfd8f8869d34faf843e78a9f8b364f6dddfdc2dacbbb663c5a0f1b5c6.zip",
+                    "sha256":  "4f9e7e5cfd8f8869d34faf843e78a9f8b364f6dddfdc2dacbbb663c5a0f1b5c6",
+                    "size":  2218642834,
                     "urls":  [
 
                              ]
@@ -2335,13 +2335,13 @@
                   },
                   {
                       "path":  "Data/gate.bmd",
-                      "sha256":  "1d8b1d580e885af03e7b38c23dea8d1532ba52b7010eb9d88af7da3318bf0f51",
+                      "sha256":  "f0f3abe649241dbc99e095e75e1b90c04946c6adaec265f0d3c02b959ca79ecd",
                       "size":  7168
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "5cdad810420721601b4b4f4daf39fa2270e46861e6eb7c1791abae88f56fc263",
-                      "size":  879241
+                      "sha256":  "4fba4f5ab73c6a7fcf25785c128e48c2eb983ee791c201524d863abb93fa12cf",
+                      "size":  879545
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -2780,18 +2780,18 @@
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSPackage.txt",
-                      "sha256":  "74625cb502db5bbc52e4c5e4947e5365859e1bc33d0b6c6369165ddbdc7a825b",
-                      "size":  23007
+                      "sha256":  "f108862382a6e1276e898148169ab7974062658b690aeb6c4877647b96249694",
+                      "size":  22824
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSProduct.txt",
-                      "sha256":  "03c9eb643fea815239def1a5679a34a84ce754524ddb049b68cb88e4efc5667a",
-                      "size":  14752
+                      "sha256":  "ab06cab8ca1d3505c0e40ff64a81438cdb5fd9cfb6fa17b8e717989785007c55",
+                      "size":  14678
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSText.es.txt",
-                      "sha256":  "f4d55118c763239b42d8fbfaf83124ddbea3ff0b5edbb60606afc92480df76ba",
-                      "size":  18411
+                      "sha256":  "5f15c7544c268487f5b2af19688ee257763c7ac3a6e034abacb45e8fbf3bf3c2",
+                      "size":  18317
                   },
                   {
                       "path":  "Data/Interface/accept_box01.OZJ",
@@ -13124,6 +13124,16 @@
                       "size":  20330
                   },
                   {
+                      "path":  "Data/Item/OfficialMaps/boss_invitationticket.OZJ",
+                      "sha256":  "d71e702d5088da330f00e3520f9ebbd84c47844935e7ef8139a63385a84cbaa6",
+                      "size":  127127
+                  },
+                  {
+                      "path":  "Data/Item/OfficialMaps/BossBattleTicket.bmd",
+                      "sha256":  "a880975defb6b59bdde51672991382c58308e753c6304938953c08810e9f23e5",
+                      "size":  2914
+                  },
+                  {
                       "path":  "Data/Item/olive.OZJ",
                       "sha256":  "8f518930e9f01427701a15f94fea56eddd50af2470b01f09bffc4b99e705262c",
                       "size":  2472
@@ -19660,7 +19670,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/item_eng.bmd",
-                      "sha256":  "9eece626c3a511e974315a4422f1538eec87c3ca2150089d6ca6dde46a09ab95",
+                      "sha256":  "c13a4d7355d25bd98db89b822ade5d5f8b6b20ca925d60d1860d63b14601c1f1",
                       "size":  851972
                   },
                   {
@@ -19719,6 +19729,11 @@
                       "size":  557056
                   },
                   {
+                      "path":  "Data/Local/Eng/MapGuide.txt",
+                      "sha256":  "27926d5a671835994233d7285f0e0169c984011aa2975c45f8d75a2dd4b66810",
+                      "size":  31431
+                  },
+                  {
                       "path":  "Data/Local/Eng/MasterSkillTooltip_eng.bmd",
                       "sha256":  "155838b69b7fb0273e7f04dcd5e849c48c3c4d8195bc699a65e3f370010f8859",
                       "size":  315396
@@ -19750,12 +19765,12 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World108_eng.bmd",
-                      "sha256":  "b1bc460db03111a03f8c98231495fc6f578a2a6000a95763b1112cc7f4e5fb22",
+                      "sha256":  "6857436705dd9e984afde0fe57a20c7c9e9fccd2f48fa4bf97fe599c758e0d88",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World109_eng.bmd",
-                      "sha256":  "4f9260f59190386f005cd5cdbbc13acb0295d84f1ef1b23fbe74ea8dc7f734e4",
+                      "sha256":  "93dd5d23729eea80abd5e4ab8324a247efcb310a28438f11d73dbb877a359991",
                       "size":  11649
                   },
                   {
@@ -19775,7 +19790,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World112_eng.bmd",
-                      "sha256":  "754a2185ac886131bc1e79570b48fe06685c81e338899058b219990d5c2af3e5",
+                      "sha256":  "ab699d64e0f7e3cc52567383e0d6d5a76f973cf5f530c877d429307175b3d8f5",
                       "size":  11649
                   },
                   {
@@ -19795,17 +19810,17 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World116_eng.bmd",
-                      "sha256":  "c7add42fd9d384f4356346549d6f31bf30b7e416c8ec004f80de6b97d87cc3e6",
+                      "sha256":  "421bc1a3da28ae3409b3157e7bde4929ac91774f52754a984ba27cde985107bc",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World117_eng.bmd",
-                      "sha256":  "cdda6104268f0a66d4613b7d07c37f112955a9846d48c4f2e3e3f78ee654796b",
+                      "sha256":  "802e0be34fc0b6973954e76a37f5eed220f66a12b22e8a02c10ea04ac7131beb",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World118_eng.bmd",
-                      "sha256":  "0d00a639da189989a3798c55f55e7e1911fcda7eaab56297b9d73a24a4f16a6b",
+                      "sha256":  "7d4063824f5b089525687127c1bc073f29f0a17a72e1187d99ecb95a1ba1dee0",
                       "size":  11649
                   },
                   {
@@ -19820,7 +19835,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World121_eng.bmd",
-                      "sha256":  "2b1a1e6ac918c8a9f5c82bee916f50cc7424221b2f2bd77f515449e6664fba94",
+                      "sha256":  "c2aeb8a66a34092f33673b1aa3d867b44f5376aee109d6ec72aa003fcb5f8e2c",
                       "size":  11649
                   },
                   {
@@ -19830,17 +19845,17 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World123_eng.bmd",
-                      "sha256":  "6c2c970c9d3674d97e2cecf5090d1c11903b53311d152c446bfdb334daa3e066",
+                      "sha256":  "f5f6b0d58340f98f2b490589dd6645485c29f33a76dcb7e595a7e7f57f5be383",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World124_eng.bmd",
-                      "sha256":  "3fc871de1aafabbc6861bb8a6daed0f6a9d88a98d869d1d6e91f3ed59a6b8cff",
+                      "sha256":  "0a07a040cf3f75c5ebe631f5c327020c34513bd43b81456445d6d725cf484af5",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World125_eng.bmd",
-                      "sha256":  "b3c0fd2cd147bcb61c196a3743ba7cf26ee477d958578d3a9ee963108faca90d",
+                      "sha256":  "8d43ca211e4827abacd2c5a221ee2430bdaca1496129ac700da3dd1a48b8d328",
                       "size":  11649
                   },
                   {
@@ -19860,7 +19875,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World129_eng.bmd",
-                      "sha256":  "e37293e8cdf30a8f5e00ca49cc8a1c25f30bc491693e70cc17d2d61abecdb457",
+                      "sha256":  "51b5efbac6109b366c1ba33b19a7227a664cd215b016dead3be36f01f15f949d",
                       "size":  11649
                   },
                   {
@@ -19895,7 +19910,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World136_eng.bmd",
-                      "sha256":  "5653243694a653f1793c815f6cb72ff90a92df6a3c58beed146a8bcb236590d0",
+                      "sha256":  "1dc35fc25dab5e9f1fefed2ff0fc380370fcdcab383dfc2aecb7234c6a063ed2",
                       "size":  11649
                   },
                   {
@@ -20080,8 +20095,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/MoveReq_eng.bmd",
-                      "sha256":  "8ba0100d6fb42daab30c63c37efc94e9745cf8ee339d87d6c268fb6dbf3f79c6",
-                      "size":  6472
+                      "sha256":  "651b97af16c981fa28a9f6155247b83542d2178cd9bf88f998c0506a48d3adc7",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Eng/Npcname(eng).txt",
@@ -20090,8 +20105,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/NpcName_Eng.txt",
-                      "sha256":  "40dee386f43cd99831567d54943f6050d9da3acf015cd68699a293815b1bf911",
-                      "size":  22594
+                      "sha256":  "549489a47042ad65b3e9acb8713afb216976c8048a4de241d094b9ef1f164485",
+                      "size":  22815
                   },
                   {
                       "path":  "Data/Local/Eng/partCharge1/ShopCategoryItems.bmd",
@@ -20220,7 +20235,7 @@
                   },
                   {
                       "path":  "Data/Local/mix.bmd",
-                      "sha256":  "f9e1d096720ef4a871243ff2ec6b2adb46619d7fb357922f610287e32a630cb6",
+                      "sha256":  "ee31edc3f9787d45ae664ee4c06403d4e36c94081e01b8add2fc0cef6ec0b695",
                       "size":  99768
                   },
                   {
@@ -20230,8 +20245,8 @@
                   },
                   {
                       "path":  "Data/Local/Movereq.bmd",
-                      "sha256":  "2aadbf6c5a5645d3dde1cdfbeb3ddaf3f68cb0b590499cb3c61af6b3249f08a6",
-                      "size":  6304
+                      "sha256":  "e7f1a1458ab2c5b66f90539ff8424c3aff146b60c4fed68e0aca8484e7153a4a",
+                      "size":  6220
                   },
                   {
                       "path":  "Data/Local/NPCDialogue.bmd",
@@ -20495,7 +20510,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/item_por.bmd",
-                      "sha256":  "aff2acc50225bfdacf72376789a32f907c1848ed2ae483151156252eb2e26dbb",
+                      "sha256":  "8eb680249044cd68d4764190eade186b8f0fa578d0e26b048063c24f809f88aa",
                       "size":  851972
                   },
                   {
@@ -20539,6 +20554,11 @@
                       "size":  557056
                   },
                   {
+                      "path":  "Data/Local/Por/MapGuide.txt",
+                      "sha256":  "3c3c73ca9d417c92a58feb40cee99ef5d10577123d70f97f51a10d8c163b0195",
+                      "size":  31763
+                  },
+                  {
                       "path":  "Data/Local/Por/MasterSkillTooltip_por.bmd",
                       "sha256":  "33e7e2db5e4895c584be203bd7a97195ca78cc5d4132ef036401062331a516a0",
                       "size":  315396
@@ -20575,12 +20595,12 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World108_por.bmd",
-                      "sha256":  "b1bc460db03111a03f8c98231495fc6f578a2a6000a95763b1112cc7f4e5fb22",
+                      "sha256":  "6857436705dd9e984afde0fe57a20c7c9e9fccd2f48fa4bf97fe599c758e0d88",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World109_por.bmd",
-                      "sha256":  "4f9260f59190386f005cd5cdbbc13acb0295d84f1ef1b23fbe74ea8dc7f734e4",
+                      "sha256":  "93dd5d23729eea80abd5e4ab8324a247efcb310a28438f11d73dbb877a359991",
                       "size":  11649
                   },
                   {
@@ -20605,7 +20625,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World112_por.bmd",
-                      "sha256":  "12d14119414b88965b3d230e15128d1d036a2cc2c705414c132bcd350a7edac9",
+                      "sha256":  "67df1c1e07e62e36c53456f18fd1ea9c9eff7a30ebae4607c33e63b3c3b7c2ab",
                       "size":  11649
                   },
                   {
@@ -20625,17 +20645,17 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World116_por.bmd",
-                      "sha256":  "bb33f6be7e15ed4daae4acab6ed03e7a6ffa84293bb6e0f59efc62c0a3415a88",
+                      "sha256":  "65499cc13e11a14464a813138e0b6d9525a54e05fe683bac79029fedb6c5153b",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World117_por.bmd",
-                      "sha256":  "84f717b59613973d19b6d004a81ecda66810be5026183bf7faf01acffe8f5223",
+                      "sha256":  "a9f432f1655b7cbaf10e9f7b54241699ec342a73a5b0eb010c7fdf1ee54b9794",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World118_por.bmd",
-                      "sha256":  "2dc23ab94e75c3f65328afd125591eced826d8622a726f86f7749e28b7fff72c",
+                      "sha256":  "c91743693d13265ced058e77850aa6db4d47cd674962fd47f0d5a4e649f8bcd0",
                       "size":  11649
                   },
                   {
@@ -20650,7 +20670,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World121_por.bmd",
-                      "sha256":  "20ea4d9c19785fae73df14cd3a88b4283819d4515c23e346a76b3f359837e8d1",
+                      "sha256":  "4164455c9e29c56e7cccdb59d899c3717362d3595ccb87c3f344ffe2fe1755e0",
                       "size":  11649
                   },
                   {
@@ -20660,17 +20680,17 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World123_por.bmd",
-                      "sha256":  "3bcaa9261212e15671ac1853d756888d75d3dddd52c5c4f2c27dc6fa32000c28",
+                      "sha256":  "2020d12346688718f83ece77b8c96d12524b9e364b6bc872bd57225d70418112",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World124_por.bmd",
-                      "sha256":  "56f1a691b03d11e1e6107ae1bcfbd88b98572a89d7dca73424a903af06a2d2e6",
+                      "sha256":  "04710b7b84293cc969a53a0e2e34b06c54b80d3d2180af446399f449fcbfedb7",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World125_por.bmd",
-                      "sha256":  "ee03f437c1cb0b70233e4e49e5ef75625cb86f66e0580788ddefa5c352fc1de0",
+                      "sha256":  "596ab53d434c2f228e81042c36af1610c6acaf18976a18afe2d1fcdbdb18b306",
                       "size":  11649
                   },
                   {
@@ -20690,7 +20710,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World129_por.bmd",
-                      "sha256":  "21a99e21a6789911a367f38ce0835899860b817c5f787eab603bea904d8b2dbe",
+                      "sha256":  "44b64b2a3374c06942a1c5fcaf483453fd3f74a3e867013e8e85c6b8267aeea8",
                       "size":  11649
                   },
                   {
@@ -20725,7 +20745,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World136_por.bmd",
-                      "sha256":  "349e5a5db10bd042683b568fbf8d09647f56f00a64be1bbb6aede715d3769519",
+                      "sha256":  "31bdff54c9f8ddbd7644892b1de8abc0a956e14b8368185c1620c6fffd804d88",
                       "size":  11649
                   },
                   {
@@ -20990,8 +21010,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/MoveReq_por.bmd",
-                      "sha256":  "859c353633bc9c6e2e1e92b3f48112776104a2d3996211400df4d37305bbc159",
-                      "size":  6472
+                      "sha256":  "e0d466f9da6fb215c822f72ad06d0800c48de1d3e84895abb678dabe7c20a5ef",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Por/Npcname(por).txt",
@@ -21000,8 +21020,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/NpcName_Por.txt",
-                      "sha256":  "1c1c6c82fd4179acc2bca927105b94e5aeabe78fdb60d386906ad0e51100b496",
-                      "size":  21800
+                      "sha256":  "7afe0304ea45056abbe07cb42c2860002aa353a539565687f26eba8ef07d30e4",
+                      "size":  22027
                   },
                   {
                       "path":  "Data/Local/Por/partCharge1/ShopCategoryItems.bmd",
@@ -21305,7 +21325,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/item_spn.bmd",
-                      "sha256":  "1bd4b39a5f2ff05871923a96e5163710d8be64eb15a5413aef53b0fe8cef6c33",
+                      "sha256":  "1f014d0efaa8ccc11744b35e29bcedabf945346cc2f000ed8c5be70d23f9a45a",
                       "size":  851972
                   },
                   {
@@ -21359,6 +21379,11 @@
                       "size":  557056
                   },
                   {
+                      "path":  "Data/Local/Spn/MapGuide.txt",
+                      "sha256":  "68094736ac477b729061e66bdae00a1ca84b7ee239c80b8463652d87eada1eac",
+                      "size":  32671
+                  },
+                  {
                       "path":  "Data/Local/Spn/MasterSkillTooltip_spn.bmd",
                       "sha256":  "5e8c3ec96d867cb68f805c5e20b773ea5b5f98f0d29c7e7ea68d3cbcd2d2c2f4",
                       "size":  315396
@@ -21390,12 +21415,12 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World108_spn.bmd",
-                      "sha256":  "b1bc460db03111a03f8c98231495fc6f578a2a6000a95763b1112cc7f4e5fb22",
+                      "sha256":  "6857436705dd9e984afde0fe57a20c7c9e9fccd2f48fa4bf97fe599c758e0d88",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World109_spn.bmd",
-                      "sha256":  "4f9260f59190386f005cd5cdbbc13acb0295d84f1ef1b23fbe74ea8dc7f734e4",
+                      "sha256":  "93dd5d23729eea80abd5e4ab8324a247efcb310a28438f11d73dbb877a359991",
                       "size":  11649
                   },
                   {
@@ -21415,7 +21440,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World112_spn.bmd",
-                      "sha256":  "12d14119414b88965b3d230e15128d1d036a2cc2c705414c132bcd350a7edac9",
+                      "sha256":  "67df1c1e07e62e36c53456f18fd1ea9c9eff7a30ebae4607c33e63b3c3b7c2ab",
                       "size":  11649
                   },
                   {
@@ -21435,17 +21460,17 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World116_spn.bmd",
-                      "sha256":  "ff40fc6aea88c111d5a471d33273602b3b9e56c554617d529849b9c986011fad",
+                      "sha256":  "1b99d16b534c52675180bd61020328654340393ae9a8151a466b2c409e2e3d51",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World117_spn.bmd",
-                      "sha256":  "6b0d7bbcdc8971c5f31f0d22244c5cb52a9cbf64c5d85655d7dc79943c3cbce2",
+                      "sha256":  "d3fd58f665bc1f2d7f2e331350d86a9bfaba32df6c35f5774bbfdc7516cd7c9d",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World118_spn.bmd",
-                      "sha256":  "2dc23ab94e75c3f65328afd125591eced826d8622a726f86f7749e28b7fff72c",
+                      "sha256":  "c91743693d13265ced058e77850aa6db4d47cd674962fd47f0d5a4e649f8bcd0",
                       "size":  11649
                   },
                   {
@@ -21460,7 +21485,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World121_spn.bmd",
-                      "sha256":  "20ea4d9c19785fae73df14cd3a88b4283819d4515c23e346a76b3f359837e8d1",
+                      "sha256":  "4164455c9e29c56e7cccdb59d899c3717362d3595ccb87c3f344ffe2fe1755e0",
                       "size":  11649
                   },
                   {
@@ -21470,17 +21495,17 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World123_spn.bmd",
-                      "sha256":  "cc86d538e0daa76425461cdeab061ce7fd44364a0b461cd1699ea7ca035efa41",
+                      "sha256":  "bd02c21ea50922114e0cce404723eccd6e92c63a6fbbb09db01b2b405f66dd56",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World124_spn.bmd",
-                      "sha256":  "56f1a691b03d11e1e6107ae1bcfbd88b98572a89d7dca73424a903af06a2d2e6",
+                      "sha256":  "04710b7b84293cc969a53a0e2e34b06c54b80d3d2180af446399f449fcbfedb7",
                       "size":  11649
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World125_spn.bmd",
-                      "sha256":  "e7412d802bc89e2f8b6ce1163bc5bf5d7eed3b41d1f09254e35a4317e3266a9c",
+                      "sha256":  "5bfa998ae4914f768d1437d06860e8a551318b871d0d9297758b45827e50b0a5",
                       "size":  11649
                   },
                   {
@@ -21500,7 +21525,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World129_spn.bmd",
-                      "sha256":  "30d27f0aa18bba7a685adc380bfc26fe0d7852913d53e98436b6c3a62deb64cb",
+                      "sha256":  "4a7764c4236e0509253d49142f0d128f45d1932d4d7acc1584809ebd81b2a02f",
                       "size":  11649
                   },
                   {
@@ -21535,7 +21560,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World136_spn.bmd",
-                      "sha256":  "51c251e8fb80f79ca6873a146b2ba343c6672b228288401afdc8e514fad8d7ff",
+                      "sha256":  "4b6686979204990139ccf93696f9ff2f0e0df1f02a3b37eb9a9d410d5a1f6c25",
                       "size":  11649
                   },
                   {
@@ -21720,8 +21745,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/movereq_spn.bmd",
-                      "sha256":  "c6ac294f49f27f518470831a7ccee3ff8f998f3ae36af6c71a674bb7c7685d84",
-                      "size":  6472
+                      "sha256":  "cf7c3fea600f732e3b884c2538afb46ab19bcae598815355991bcdff6b5fdd53",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Spn/Npcname(spn).txt",
@@ -21730,8 +21755,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/NpcName_Spn.txt",
-                      "sha256":  "5f6472c6047c1c8d34122295425a414a8fcb44d5e40c1a681824b329006153b7",
-                      "size":  22015
+                      "sha256":  "9d0786e51cd5c9a0767c62e04a239e0de69f904f8775ef2aef6e854f8226769b",
+                      "size":  22242
                   },
                   {
                       "path":  "Data/Local/Spn/partCharge1/ShopCategoryItems.bmd",
@@ -22649,6 +22674,16 @@
                       "size":  75600
                   },
                   {
+                      "path":  "Data/Monster/Abyfs00Bhamutred_R.OZJ",
+                      "sha256":  "755dd1acc7f3deae0a400a52c87d3a2d18b0fb9549c0ff490281ea5feb3b9f8e",
+                      "size":  68383
+                  },
+                  {
+                      "path":  "Data/Monster/Abyfs01Bhamutred_R.OZJ",
+                      "sha256":  "758bf465c6854e5fee206c7ae16c73b3526fe366b7fb3e8134d5559b31725eb9",
+                      "size":  40985
+                  },
+                  {
                       "path":  "Data/Monster/Ach_DevilFairy_blue.OZJ",
                       "sha256":  "9f2cb6a0659962029d626a11a930cdb5143a51ee98b1a633b85a50b123cbb161",
                       "size":  115038
@@ -23094,6 +23129,16 @@
                       "size":  92558
                   },
                   {
+                      "path":  "Data/Monster/AsaFMbody2_R.OZJ",
+                      "sha256":  "448c7d8354556022f943f1bfe003c5eac5592f92d5ef2d61f35e251fd563b2bd",
+                      "size":  33356
+                  },
+                  {
+                      "path":  "Data/Monster/Asamono3eye2_R.OZJ",
+                      "sha256":  "5266512306a9dfa2ac8a227c502dcbc80cbca782b74384cc1d19daeccba9626b",
+                      "size":  10499
+                  },
+                  {
                       "path":  "Data/Monster/assassin_dieg.bmd",
                       "sha256":  "2d728e6cffbf03a156e997d79272f8a56f91eb82f1d2bb529e24255b674b0ecb",
                       "size":  389007
@@ -23314,6 +23359,16 @@
                       "size":  16429
                   },
                   {
+                      "path":  "Data/Monster/Bbtblast2r_R.OZJ",
+                      "sha256":  "d3065b4dd0555067145a8083cca2952eef7ffb8d4c112eba58feb586987f0f7c",
+                      "size":  17094
+                  },
+                  {
+                      "path":  "Data/Monster/Bbtserufanhair_R.OZJ",
+                      "sha256":  "ab3c22e8ceeca21fdba3ddd6e74145d041eb86ed1619183164da7d8aa10bdb0c",
+                      "size":  16429
+                  },
+                  {
                       "path":  "Data/Monster/BDrillmaster_alpha.OZT",
                       "sha256":  "8e033e9ab52a271c5a6d4485249012e52e51d040424b061678bc08e0d5be5886",
                       "size":  65584
@@ -23397,6 +23452,11 @@
                       "path":  "Data/Monster/Bkt_harpy_02.OZJ",
                       "sha256":  "bc667d022e7761feb6a22779c4157c644ecd8df2c816026a79ee239f5ca13b5c",
                       "size":  88209
+                  },
+                  {
+                      "path":  "Data/Monster/BktCromsonlycan0101_R.OZJ",
+                      "sha256":  "b300c1ebb695120a006a5ca193f43074a27be4c74956459b1ecea63a5a98042e",
+                      "size":  12262
                   },
                   {
                       "path":  "Data/Monster/bladeeff2_r.OZJ",
@@ -23692,6 +23752,11 @@
                       "path":  "Data/Monster/Btk_wolf_bandage.OZT",
                       "sha256":  "d4ae0e92c7cd4f8cfdddced3bac93abb3b156aec4090b0809078c035be5f0cb2",
                       "size":  16432
+                  },
+                  {
+                      "path":  "Data/Monster/Btkbv031_R.OZJ",
+                      "sha256":  "77228387d973d940f74f8a0ab1f485438e47f291cb4f3a07e78063f4e07e2d5d",
+                      "size":  11168
                   },
                   {
                       "path":  "Data/Monster/bug.OZJ",
@@ -24257,6 +24322,11 @@
                       "path":  "Data/Monster/Dd_wizard_upper_02.OZJ",
                       "sha256":  "3a968d575f007dee86cbf63e6f93dd5ad4c244e44d33fa6148c72c49e11e1fb4",
                       "size":  9208
+                  },
+                  {
+                      "path":  "Data/Monster/Ddbosseye_R.OZJ",
+                      "sha256":  "9cb5f08c73ce66fc208af97a288f484eae9b443eb813e4ab1e8aef502e8be7ba",
+                      "size":  5177
                   },
                   {
                       "path":  "Data/Monster/deasther_boomerang.bmd",
@@ -25909,6 +25979,31 @@
                       "size":  29982
                   },
                   {
+                      "path":  "Data/Monster/Kub_sd_gemstone01a.OZJ",
+                      "sha256":  "ee903a0434856908562d271bc229c2e1704b0b21816591774d9c6b851c728805",
+                      "size":  38449
+                  },
+                  {
+                      "path":  "Data/Monster/Kub_sd_gemstone01A1.OZJ",
+                      "sha256":  "c10e06c7c64d06e40e0a0fa00ca6e8e4c39c8243177161da2b8017c5a3bdc757",
+                      "size":  37526
+                  },
+                  {
+                      "path":  "Data/Monster/Kub_sd_gemstone01A2.OZJ",
+                      "sha256":  "e960e88ee4d36c0733f3f3c4e926da83eceb9f682e5d5d22a6055f4efe3447a6",
+                      "size":  38700
+                  },
+                  {
+                      "path":  "Data/Monster/Kub_sd_gemstone01d.OZJ",
+                      "sha256":  "86a74cccd59f95ab349716821b18ace4ff508caa4ebd143d58104ee02b16e191",
+                      "size":  73639
+                  },
+                  {
+                      "path":  "Data/Monster/Kub_sdgemstone01A2_R.OZJ",
+                      "sha256":  "b243cefc67459d7dfb8bd1a2c27c85835bfb4adf95f62df0e237d2b74dbea850",
+                      "size":  24468
+                  },
+                  {
                       "path":  "Data/Monster/Kun_anaconda_mega.OZJ",
                       "sha256":  "ff9924d20ea16ef36f38018fae8a7994b1f9e6b71ea462917fe9e1ddc536f556",
                       "size":  93211
@@ -27185,7 +27280,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster339.bmd",
-                      "sha256":  "10fff98ed27a0185be8c12a4bb2ee8e2ec417c8333e5ea4eb386de87204a748f",
+                      "sha256":  "b110d09b84ab5f2b4b0e77b7609170acd1527bd46914aa052740ea9ec720cc21",
                       "size":  768575
                   },
                   {
@@ -27230,7 +27325,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster347.bmd",
-                      "sha256":  "47d603a4078426bf65611e67c6c854c32efb7f747304aba1e9b81c21e1b9d16f",
+                      "sha256":  "e3e42535b5fe28f06e23343ee296eebf234401a270832793d3381c187e0a3200",
                       "size":  155144
                   },
                   {
@@ -27260,12 +27355,12 @@
                   },
                   {
                       "path":  "Data/Monster/Monster352.bmd",
-                      "sha256":  "a6438ea12a49e69e90183f40e3af514ec2f2608759ed747b01893fb188b8c1ff",
+                      "sha256":  "cf040b605da76beb3aa24c84f209534b5566a7b30293666920dc7c2396f89308",
                       "size":  519867
                   },
                   {
                       "path":  "Data/Monster/Monster353.bmd",
-                      "sha256":  "962a2ef228cbe6b6d219d61a47f9bbda00702d2e8879707e24a3ae7a50e8ddcf",
+                      "sha256":  "50bc86c66d245bb7b43fb31961b325fdefaac3d7c49cbbe23b469fe448e2bde6",
                       "size":  470423
                   },
                   {
@@ -27340,7 +27435,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster367.bmd",
-                      "sha256":  "9dfda88dce0b9617199a7a18acbfa59e9fd3a254fcd07f79904cf4fe38bfa92a",
+                      "sha256":  "0079040100b1e04a6934bdda5b7b5adc9160fd4b8cae16e72a37f0f72b60ca13",
                       "size":  131850
                   },
                   {
@@ -27350,7 +27445,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster369.bmd",
-                      "sha256":  "9bcd2a081f28da57adac69638bee2258a49b56dd610014e73696a975e1580353",
+                      "sha256":  "3c77e9238c7409e4c2331a4b8440942ea88b0a79ebfb8d31cd0c09a0a1225cb2",
                       "size":  345610
                   },
                   {
@@ -27360,17 +27455,17 @@
                   },
                   {
                       "path":  "Data/Monster/Monster370.bmd",
-                      "sha256":  "06e638a565e5dcc2c7880ffdc311ce03f646c96a4f0d13dafa87884002119d6d",
+                      "sha256":  "6bf466275a6f7b9cd2bc1c8b4441245638ff207e4fcdff50c7e45e55c65192a0",
                       "size":  348294
                   },
                   {
                       "path":  "Data/Monster/Monster371.bmd",
-                      "sha256":  "543d3dffc4bed1ca567e180a961f8a8f1298aecf006409fd7b21ddd88a779cdc",
+                      "sha256":  "49b0ba0042c94e951a067b7268ce1675c24ed8a425b17dbe5900d05de3f9def5",
                       "size":  424056
                   },
                   {
                       "path":  "Data/Monster/Monster372.bmd",
-                      "sha256":  "7ebcf469aec9603292d46ee6ca9cb19c9b0cbbd5e9dc234876ac1ce1bd807599",
+                      "sha256":  "c5593791a024bfc47944c068b774aa510e07b7168b26fd886745c14453a818c5",
                       "size":  144696
                   },
                   {
@@ -27380,7 +27475,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster374.bmd",
-                      "sha256":  "c2e01e6075dbe10f51690242c0d917eca98606fd22434a7f7cb12b8a15c247c9",
+                      "sha256":  "b2a7be547cb1275e28682364384e8150c1a04a1ec21c407a3351688082ecaae6",
                       "size":  142066
                   },
                   {
@@ -27395,7 +27490,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster377.bmd",
-                      "sha256":  "cfbadf1773071180e5b42cd221be2cbb1d3737e143e18cb6dfcc653ba69bac5e",
+                      "sha256":  "b8ac9ed23ffb6342112e7cf1ccda17b1ebf9f06bf42535db64b617bcbae65842",
                       "size":  268886
                   },
                   {
@@ -27430,7 +27525,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster383.bmd",
-                      "sha256":  "957bc5cfbea8b2aadbb1b4cd48e5cbed974746a6087fbf5e25f142ac56498289",
+                      "sha256":  "268a8989fb4903011c556a3ea67ed07525e75aca9ff61c4d5949f9b5914e62f2",
                       "size":  202906
                   },
                   {
@@ -27445,7 +27540,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster386.bmd",
-                      "sha256":  "d9976ce1499c5709a514ffe755d34ec05206c686ffad89b38b6ea037ae0e3d33",
+                      "sha256":  "cb2430dac27ebfe68727d47a1326b4ca504519326b56db4c2ecaf561c6ba5123",
                       "size":  177700
                   },
                   {
@@ -27455,7 +27550,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster388.bmd",
-                      "sha256":  "9fa42486f48159e1d910e139892f0f855f70c4250e881b48df8fb1473605f637",
+                      "sha256":  "515a5f29e2ed1446271351bff1d83aefe6e7a6070055beafb1390ed273c425df",
                       "size":  411249
                   },
                   {
@@ -27530,7 +27625,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster401.bmd",
-                      "sha256":  "9e2f9ca6e41b866da9b143f17e9497642dbe8ac5cd3dce153def63c2f798580b",
+                      "sha256":  "a52a038a63448662808f20e4ac3325ab21c28e1e04f17a6220c22f2dc562df50",
                       "size":  550067
                   },
                   {
@@ -27550,27 +27645,27 @@
                   },
                   {
                       "path":  "Data/Monster/Monster405.bmd",
-                      "sha256":  "6d718413d857d62b84a67781f39d3530fdfa745c63297f4a85ae55978a9f8314",
+                      "sha256":  "3afc81c94a4618240cfa087e003253f96004a66f2fab457b09ff0ad7ace04c08",
                       "size":  208605
                   },
                   {
                       "path":  "Data/Monster/Monster406.bmd",
-                      "sha256":  "16a09d2b6b1831d10d58d0d630853564354292d3e43d18768a9d9c33c7b29c8e",
+                      "sha256":  "6e2287f49edf2258623c381cf00df69852d6d261604404342be2e412ef9fdf2f",
                       "size":  588943
                   },
                   {
                       "path":  "Data/Monster/Monster407.bmd",
-                      "sha256":  "1e9f7f1f5a0f3009682078485cf18487ec7d68a96c651ba98c3c7346bf95dd4e",
+                      "sha256":  "6975f7fa57215b654a77c645d1d1408ddcf6dce1a6eab92631021467f9f6195c",
                       "size":  749406
                   },
                   {
                       "path":  "Data/Monster/Monster408.bmd",
-                      "sha256":  "5ca158757e1d961a7caba5de1aab1e6b73dd06fef6f0e64a42bc861c9c39ba6c",
+                      "sha256":  "e6fc8fc0765675975b497a430f230368e85a400b858031e3c91584e6c124e9b1",
                       "size":  596167
                   },
                   {
                       "path":  "Data/Monster/Monster409.bmd",
-                      "sha256":  "e2f9d65e9a17186ff7d56acbee4702c9e09cdb57187292a0181dc8d9b354887d",
+                      "sha256":  "41c8fbe2ac80e98ad97dbf3f9d422cf79b061da20d837662898947eca84c2027",
                       "size":  376049
                   },
                   {
@@ -27585,7 +27680,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster411.bmd",
-                      "sha256":  "e476a8fe3656756006a7b8b704db4e8d03effa3b549e276eb7d3f0b7d4629c5e",
+                      "sha256":  "706fec807a760a3fd418d7aa27249e23a99da59219339e1dd544eccf8528c771",
                       "size":  493013
                   },
                   {
@@ -27615,7 +27710,7 @@
                   },
                   {
                       "path":  "Data/Monster/Monster417.bmd",
-                      "sha256":  "7f750ca0a0f5337244f80442dc700ae04db2ead8444c96da9507c9dc306b99ad",
+                      "sha256":  "36edfc3360e9ef37ca40e06e44aaf3831648dda519ea6a1a61ca4009c568851b",
                       "size":  433406
                   },
                   {
@@ -27637,6 +27732,16 @@
                       "path":  "Data/Monster/Monster420.bmd",
                       "sha256":  "ab188355d7a6ef226876e444243c8c2ef6e428c71992aeaaeebffe566d8d6afd",
                       "size":  557262
+                  },
+                  {
+                      "path":  "Data/Monster/Monster421.bmd",
+                      "sha256":  "cd4a7504fa46673d76b5e8270393999939852ddf5bbb37cefd53fb724ba23ab0",
+                      "size":  519051
+                  },
+                  {
+                      "path":  "Data/Monster/Monster422.bmd",
+                      "sha256":  "74958847e1365e02a5fb6e1405a1c1fd1e58b6128e52fe5d6d6cd7071c10eae5",
+                      "size":  71413
                   },
                   {
                       "path":  "Data/Monster/Monster43.bmd",
@@ -28204,6 +28309,31 @@
                       "size":  23764
                   },
                   {
+                      "path":  "Data/Monster/Nix_hs_icestatuesA01.OZT",
+                      "sha256":  "4a919fcdad6f328fc75de6fb6e943f9ff97d35cb13baf3eaff7ce92e4cbaf8d0",
+                      "size":  262192
+                  },
+                  {
+                      "path":  "Data/Monster/Nix_hs_icestatuesA02.OZT",
+                      "sha256":  "63f92eef93a36f8e83c6071a67db5e3f7b206e627be8a54382fbf215c198f0ec",
+                      "size":  262192
+                  },
+                  {
+                      "path":  "Data/Monster/Nix_hs_icestatuesA03.OZT",
+                      "sha256":  "69a4f0e4dec6fa7d7a0b231502cf4d802484948d80a7a8a7e88cac6ec898a505",
+                      "size":  131120
+                  },
+                  {
+                      "path":  "Data/Monster/Nix_hs_icestatuesA05.OZT",
+                      "sha256":  "b5fb01e4941fd020396a4e876ad0e3296e272c99e1d20f11c331d7e7f8e9344e",
+                      "size":  2096
+                  },
+                  {
+                      "path":  "Data/Monster/Nix_hsicestatuesA04_R.OZJ",
+                      "sha256":  "f5f510be1ef2f027f513cf5e1a87c31fe3e6dbedf21cc0d13eedd9dbd269280e",
+                      "size":  10028
+                  },
+                  {
                       "path":  "Data/Monster/Nix_NIX.OZJ",
                       "sha256":  "27204e93d1e1bf8fc5a14afe261d9ea0548f18e762d25d23b454081c2ab6a12b",
                       "size":  114096
@@ -28237,6 +28367,16 @@
                       "path":  "Data/Monster/Nix_paraka_Fire.OZJ",
                       "sha256":  "6bb04815812b567bcbcd0a85df82672fd5facaff1c06b2629425cb055db8d608",
                       "size":  22102
+                  },
+                  {
+                      "path":  "Data/Monster/NixNixice_R.OZJ",
+                      "sha256":  "3bd92e0e5621da01f6ba4681c920b3e728dbb269338e70992dea230564d1ca62",
+                      "size":  36730
+                  },
+                  {
+                      "path":  "Data/Monster/NixNixice2_R.OZJ",
+                      "sha256":  "fc4f5a0aadff11693f94a36fa0cb701936986ce725f58e0681b73f9933b81df4",
+                      "size":  25451
                   },
                   {
                       "path":  "Data/Monster/nomal_shadows.OZT",
@@ -29074,6 +29214,31 @@
                       "size":  76126
                   },
                   {
+                      "path":  "Data/Monster/Rsidrt05_R.OZJ",
+                      "sha256":  "f583de6e6a3c0dd9b0f1451ec1c17901d74f3c2fba4b785d333aa982da9ef84c",
+                      "size":  5429
+                  },
+                  {
+                      "path":  "Data/Monster/Rsikuo00renew01_R.OZJ",
+                      "sha256":  "e734895ad7b9ef0adf8de31c22fc898e9396ce38f675215b502e136f3950712c",
+                      "size":  79206
+                  },
+                  {
+                      "path":  "Data/Monster/Rsikuo01renew01_R.OZJ",
+                      "sha256":  "b818688401c3e12aa310d8c010a996215b7767485591249e47ffe4661ca6c8a0",
+                      "size":  23227
+                  },
+                  {
+                      "path":  "Data/Monster/Rsikuo02renew01_R.OZJ",
+                      "sha256":  "86e96b75fb111e7eeee7f7ec02665870e41aa3577c1092daf74aa025e92705c9",
+                      "size":  39190
+                  },
+                  {
+                      "path":  "Data/Monster/Rsistarp00renew_R.OZJ",
+                      "sha256":  "4eeb67503bad7eec869ec7bdd4c07fe4bca8896d1d7749a6d7ae4223d93bbaf0",
+                      "size":  76126
+                  },
+                  {
                       "path":  "Data/Monster/rt03.OZJ",
                       "sha256":  "524fc90bbd8e13d0e655ebc74bd2429776c5033b5887aef2564374a7c9345ccf",
                       "size":  79531
@@ -29209,6 +29374,21 @@
                       "size":  18282
                   },
                   {
+                      "path":  "Data/Monster/SccScochidassassineffect_R.OZJ",
+                      "sha256":  "fef12ac3a2022befc18be48d99bac33a2df7d0362c4528949bb689d4bde6c653",
+                      "size":  27882
+                  },
+                  {
+                      "path":  "Data/Monster/SccScochidwarrioreffect_R.OZJ",
+                      "sha256":  "59f4ae164fb5fad4eff96809b4ff4ba600df1c0d821ad3fc7d6902b49d16062c",
+                      "size":  39673
+                  },
+                  {
+                      "path":  "Data/Monster/SccScorchedMagicianEffect_R.OZJ",
+                      "sha256":  "46fb46f0b260923c4b0c201d0df0d0a517c7a079baef477ed6d99f2794f41ebb",
+                      "size":  18282
+                  },
+                  {
                       "path":  "Data/Monster/sd1.OZJ",
                       "sha256":  "261fff60900ee4c7f7dbddc61f9ff607697b947a325b0cc4d031b7adaa3253cb",
                       "size":  129067
@@ -29262,6 +29442,11 @@
                       "path":  "Data/Monster/Sde_nomal_shadows.OZT",
                       "sha256":  "9a77b9d400e5ec5a5d40a733283a3bb2dd269cb09f96cb771456bb90ee3fe400",
                       "size":  65584
+                  },
+                  {
+                      "path":  "Data/Monster/Sdeex01SapiTresleaf_R.OZJ",
+                      "sha256":  "5578557502f458f6fe303c06f576804c333ed56dca5cc7bc07b76c87e8b08fd1",
+                      "size":  41362
                   },
                   {
                       "path":  "Data/Monster/serufan_arm.OZJ",
@@ -29724,6 +29909,11 @@
                       "size":  65584
                   },
                   {
+                      "path":  "Data/Monster/Sodeyecoloreffect_R.OZJ",
+                      "sha256":  "87c211bdaf3effaf9a3caa13c9009488123d667e4da717f91bdf3892261c0b21",
+                      "size":  20918
+                  },
+                  {
                       "path":  "Data/Monster/soldier_shield_body.OZJ",
                       "sha256":  "90b74168908e8a2ce8f545c83194aefacae736b0739c793f229c13448bc4566d",
                       "size":  82829
@@ -30139,6 +30329,21 @@
                       "size":  133734
                   },
                   {
+                      "path":  "Data/Monster/TkaJointSpirit01_R.OZJ",
+                      "sha256":  "73408aaff169ed791f9f723feec0f4ccfbc803683211ed54041f49ec6ccffa4d",
+                      "size":  10176
+                  },
+                  {
+                      "path":  "Data/Monster/TkaKryptaBallred_R.OZJ",
+                      "sha256":  "e424961b6fed0406b3a7bab284ee01cc74e8ea176f9720192a06818ebf48c894",
+                      "size":  11584
+                  },
+                  {
+                      "path":  "Data/Monster/Tkamaginctextred_R.OZJ",
+                      "sha256":  "14e44f99514f379a826cb6d0ae4002a30ac0665642da98f90203110dd52a61d3",
+                      "size":  32121
+                  },
+                  {
                       "path":  "Data/Monster/Tor_firehik_mono03.OZJ",
                       "sha256":  "cf6ba21108507e377c40145912ec3db7fbbd19031ac8aeaf129f5a6773fff315",
                       "size":  16049
@@ -30192,6 +30397,16 @@
                       "path":  "Data/Monster/Tor_Stormleaper_wea.OZT",
                       "sha256":  "95e8f513b5eabf3c8eb849f2fab26213b776ab319cd0fd8aab44ac13d827da37",
                       "size":  65584
+                  },
+                  {
+                      "path":  "Data/Monster/Torfirehikmono03_R.OZJ",
+                      "sha256":  "cf6ba21108507e377c40145912ec3db7fbbd19031ac8aeaf129f5a6773fff315",
+                      "size":  16049
+                  },
+                  {
+                      "path":  "Data/Monster/TorSmokeline_R.OZJ",
+                      "sha256":  "ddbf444f8d46332312225d05f0185a5ca42a3b1ce7dc03dd3e5b5896cd3d4070",
+                      "size":  21008
                   },
                   {
                       "path":  "Data/Monster/totembody.bmd",
@@ -30525,8 +30740,8 @@
                   },
                   {
                       "path":  "Data/MonsterModels.txt",
-                      "sha256":  "67557f871b890e4aba886afc9be335429b503ca850e8d2874e0b29c24d0def37",
-                      "size":  22417
+                      "sha256":  "1165a2311785b79fe2aecfbede686e38ee263a2b41602b5b0c7005df7fa35433",
+                      "size":  23053
                   },
                   {
                       "path":  "Data/MonsterPieces.txt",
@@ -30535,8 +30750,8 @@
                   },
                   {
                       "path":  "Data/MonsterSpots.txt",
-                      "sha256":  "1aeee068ef81f06d102fee3e468ab2d90b7c0245688d2949142ae0d0a7fc9ca3",
-                      "size":  104820
+                      "sha256":  "5c69a936ab9b4b83ced13df73d09479cae5158c245c0e242bb49744791819af1",
+                      "size":  185155
                   },
                   {
                       "path":  "Data/MonsterStyles.txt",
@@ -39195,7 +39410,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object11.bmd",
-                      "sha256":  "24b429a6c42dfb3aa5de2892b0f5c97aa68c7a44fb39cf67c610e0c9ae82c9e4",
+                      "sha256":  "d887ad40dbcc454c16ef3eefdaa7b2736d56adbcaa02b6a3e764e1222fd5ca87",
                       "size":  1204
                   },
                   {
@@ -39385,7 +39600,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object147.bmd",
-                      "sha256":  "beeefabcc5ca4457f74244e9108e3b46d824cded25f5b79bcd6bda00ad7572dd",
+                      "sha256":  "89bc56780014dedc52ea369be5538686415260c86a89ed9ce40e536e330b6689",
                       "size":  1204
                   },
                   {
@@ -39395,7 +39610,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object15.bmd",
-                      "sha256":  "b21d5cd0930c9a0b1981b4b4f1c4061097590fcb40944599f953c4507d39a94c",
+                      "sha256":  "bc54d3925a5e60e75b7b42b619cbe20ffed0eeef1f95476489bdbf1d9ba25585",
                       "size":  1204
                   },
                   {
@@ -39420,7 +39635,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object16.bmd",
-                      "sha256":  "8125d89748e42534917e9212b1c2b06751455594d6e982c447fd512eb01e2980",
+                      "sha256":  "48ddc0dc2a42936c0c339a8d170a915e39c639bd390c3a795d02f51cd96b64fb",
                       "size":  1204
                   },
                   {
@@ -39470,12 +39685,12 @@
                   },
                   {
                       "path":  "Data/Object108/Object26.bmd",
-                      "sha256":  "6cdea1fdbac8a8ed847ff5f5e68f8910e0909d3fc211ae48b4e0c0b964744f88",
+                      "sha256":  "5d189e5f63ab2e4f99be0b1be7c092555ba21ad294f5419a42508d58890eef7a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object108/Object27.bmd",
-                      "sha256":  "03da32ac81077f63f3cf65a37a0ac7b676de5935527877a6687df48e9b0b042f",
+                      "sha256":  "e8c37e6cd8fbc8d0300d9671c11ec7c06a9f786f30ea540a0969e16ab2d79e26",
                       "size":  1204
                   },
                   {
@@ -39490,12 +39705,12 @@
                   },
                   {
                       "path":  "Data/Object108/Object30.bmd",
-                      "sha256":  "3b666ca9fe6981211795ede478768508c24e3996d87f5bba380004fc3405b340",
+                      "sha256":  "65d40ea034a1b157864aa43ee89b9fffaac2e964261f90e010716642bb0d788b",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object108/Object31.bmd",
-                      "sha256":  "4fed0cb4e4abad98ab54b1ebfcc0f529d4f62f6fd9dc1f2bde147f4c83f7604a",
+                      "sha256":  "010a8f1842c7dd419946ff3a4643ba208fcbb1f695a80281038c681f3e7c102d",
                       "size":  1204
                   },
                   {
@@ -39505,7 +39720,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object33.bmd",
-                      "sha256":  "14d7d524a0bea90d3485300b48352473db3e5bb67426d7b8b0a2e18b7176c788",
+                      "sha256":  "4a6059e833d8d8aa82943ddbfd6f8ab4023ad53f92e1e4396b9f7a28d60b52ba",
                       "size":  1204
                   },
                   {
@@ -39540,7 +39755,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object40.bmd",
-                      "sha256":  "f6b4f3c260cc4716071cbfe6f8b0b3c5871ab3dacb7f6311a9981f4a9356c366",
+                      "sha256":  "73b587caebdadea4e607882e52b22615e2cf0a0f7d7ee030f79e94869b9f4d81",
                       "size":  1204
                   },
                   {
@@ -39640,7 +39855,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object60.bmd",
-                      "sha256":  "4a3ab286d40aa2090492d31312251998abcad216216a4cb2a79afa04ad67006c",
+                      "sha256":  "96a1a3c0a23a77151cccb4d4519d7ecee5d9ea7f07b00e12fcc84b920012b491",
                       "size":  1204
                   },
                   {
@@ -39675,7 +39890,7 @@
                   },
                   {
                       "path":  "Data/Object108/Object67.bmd",
-                      "sha256":  "3cb74662e1030b72860a9bd65921a87d12df0cfe4dc445bd60b6b3646a2b4271",
+                      "sha256":  "2229dacb2913aa8bbcd705de47c1bf7c70d42d65bb3d18fe293f879b4f85912e",
                       "size":  1204
                   },
                   {
@@ -40435,7 +40650,7 @@
                   },
                   {
                       "path":  "Data/Object109/Object07.bmd",
-                      "sha256":  "3b3826fbfe0576d0a1e551548d0d5f11ce0c1fe3d67a387a91fdef3e6ae94b6a",
+                      "sha256":  "7df4ed2784daee481605343796f38822ba6d18eb064f3d378b566f399679c6cf",
                       "size":  1204
                   },
                   {
@@ -40450,7 +40665,7 @@
                   },
                   {
                       "path":  "Data/Object109/Object10.bmd",
-                      "sha256":  "dd4468d8f238500d1fd9819769e10658748e49900dfb8e88bd53021c0bec2dc5",
+                      "sha256":  "c4e904c791e26cd08ac161eef3f651a5f3e1cd24d35e38bb07bf0c493fde7940",
                       "size":  1204
                   },
                   {
@@ -40610,12 +40825,12 @@
                   },
                   {
                       "path":  "Data/Object109/Object130.bmd",
-                      "sha256":  "0a5c87b675c36ccedf032ec8dfb264d0ab86585d777d6fa3b4992c947f9195c5",
+                      "sha256":  "c8517df9a0560f86c030e5856d4ba6214ed6af862d71bd67b6618e3cbb572244",
                       "size":  1316
                   },
                   {
                       "path":  "Data/Object109/Object131.bmd",
-                      "sha256":  "a35582c6924893369738cbd89f78d59de9cdf8aa9417d6ef7137f62e0d009d0c",
+                      "sha256":  "09116d1a93bb5d2d9270877d90959070a613511c7c18d0254b4ea30c4661088b",
                       "size":  1204
                   },
                   {
@@ -40665,17 +40880,17 @@
                   },
                   {
                       "path":  "Data/Object109/Object141.bmd",
-                      "sha256":  "54979e40601e2f6719b91df72e36bc84382c88be50901295c49aaf67239d066c",
+                      "sha256":  "835b1c53861df20efa754b4cb69d1827bc608cd3d96dd1fd1fe78a2a145a4903",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object109/Object142.bmd",
-                      "sha256":  "8b88386af10789f4580aa8a813dd6610d7f368327b12f48513e205a1fa4bb417",
+                      "sha256":  "acfc62210e3f3da57d0f8da398e02f8a38fe8362f6717d6d355ca4e2d29d5466",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object109/Object143.bmd",
-                      "sha256":  "861919ae2f6080eb1cacfd4c8ccdced026a430f95566d5c87238fef405aea69c",
+                      "sha256":  "52b4c13ed951a72d4ebf1645981cf2443520b60857d085d709c0a60cdb952575",
                       "size":  1204
                   },
                   {
@@ -40825,7 +41040,7 @@
                   },
                   {
                       "path":  "Data/Object109/Object29.bmd",
-                      "sha256":  "fe6236ce51699f67cfed6dfeadad8967c1832a59bdf1aeeaf17849afaa7cc456",
+                      "sha256":  "1e85e174e203cd5ea352bf58c2dbcbcc3b06b1b87131a302071baf4232cd6271",
                       "size":  1204
                   },
                   {
@@ -40850,7 +41065,7 @@
                   },
                   {
                       "path":  "Data/Object109/Object34.bmd",
-                      "sha256":  "2ceb535301a68bab44db22823a3812c6cb89e21f449821b32e9560d9c475d381",
+                      "sha256":  "76cb5e142b9a6b5de35a73de9dfa1a133a36bfa15a596eba2736b555ce5db23b",
                       "size":  1204
                   },
                   {
@@ -41030,12 +41245,12 @@
                   },
                   {
                       "path":  "Data/Object109/Object72.bmd",
-                      "sha256":  "7a52f7331b7c3123c7da54079097914aa3ca67faa507fe7c480f76661bdf67c5",
+                      "sha256":  "be1a4790c7dff2fee2e63bfb8000ceef1ab4b08980271fed540e0b54612d27b5",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object109/Object73.bmd",
-                      "sha256":  "ffb7cf0fd8dcec6ef293acf4acb10783ccfab01d8b1552ce26303d16f3882ffb",
+                      "sha256":  "976c0da15c1fe266a858776b0625217d1129bd9da3af14c6ebfd039dafba55e7",
                       "size":  1204
                   },
                   {
@@ -42325,7 +42540,7 @@
                   },
                   {
                       "path":  "Data/Object110/Object53.bmd",
-                      "sha256":  "d00e98c0ae675f48ff0185fd369483e104f56b7f8f623d9d2539a5e9236efd04",
+                      "sha256":  "3cf88a75b4bc79176b774caa1bba9902180f87798adbfb88ddcd95f11405bafd",
                       "size":  660
                   },
                   {
@@ -42345,32 +42560,32 @@
                   },
                   {
                       "path":  "Data/Object110/Object63.bmd",
-                      "sha256":  "ec5f988947e9d4687fed46b6d049a6bc0739f3814dab2acd14b4ba846a0a2b92",
+                      "sha256":  "000c6368cb2b8e9b0b8b0abd0e3c91d79e318bc371e57f0c56df8820ea4a9592",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object110/Object64.bmd",
-                      "sha256":  "fe64f546b0efdfa81a139130c69bff00ea3b4daa7b1dcd0f84d897586694048c",
+                      "sha256":  "1ba02de21fed8a40dea1c4cd84017508f1ab19ede68471984b73acff36559c54",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object110/Object65.bmd",
-                      "sha256":  "74fdb911fe8e7ad281c5b0713c6d8434babb421d87e593f85006262957795293",
+                      "sha256":  "6a58e46bd1285e3767be42a239b3964215bc9c99c527bc2c0978f658488272f1",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object110/Object66.bmd",
-                      "sha256":  "10acb618d1001b2fe08a73b88785dcfb5790932c8c6e4adec7c862b7b4eb0d53",
+                      "sha256":  "521f0937da58de1fddfe5b1b3eecc5467a32a31efd983f55a343724921d49ba2",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object110/Object67.bmd",
-                      "sha256":  "d1cba89be83804a41bfffc73884b96fbc69e9ae6dcb6a84cccbfbda7b1fe25c8",
+                      "sha256":  "bb098618d22b2ba43cde803bc3bd911b209232011ad2ff0b0847b1e169425d77",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object110/Object68.bmd",
-                      "sha256":  "78a3d9c0b6ee7649b5b1e58ad37160a9360304dcddc5c02f943e66ede34643df",
+                      "sha256":  "905f7c86719fe65735983cd0a4524735d9ffc145a4e40331484b92f176c8bb67",
                       "size":  1204
                   },
                   {
@@ -42745,7 +42960,7 @@
                   },
                   {
                       "path":  "Data/Object111/Object53.bmd",
-                      "sha256":  "ba638bb091d3e368e530b319eb25e4146772df4384afc2f55e7ca315ae41c052",
+                      "sha256":  "fd3b39e057d7f40cbffbb1e6fb85463ec3de65116240e5235eaca2934df6c266",
                       "size":  660
                   },
                   {
@@ -42765,32 +42980,32 @@
                   },
                   {
                       "path":  "Data/Object111/Object63.bmd",
-                      "sha256":  "fdca59ec78eca3190f968df5328ca0ccbf75ee9207e130a69bb5b58fe4f91888",
+                      "sha256":  "3c97ed7aad179adb2714290c48ace35d8d626dde7eb5bb57da74fe9e9634bbd8",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object111/Object64.bmd",
-                      "sha256":  "3db7d746b21181c7f1b1d699222f0fab715e94da4e26208e8b301e9560d7eecf",
+                      "sha256":  "7c53218c6e43ec684bfe93c7d02dcdf375d8cda1116d21af2bc41df6be1cc873",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object111/Object65.bmd",
-                      "sha256":  "03bcfa2a8139c73763932d01bbe8d5e48f2ce7033cac05ae4f74b86e3a0cd0d0",
+                      "sha256":  "f8cf100cbe8bad4bd179ef793e3f42b32874e10d2b6e40dd278c69c42f0024c0",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object111/Object66.bmd",
-                      "sha256":  "b50b93c76e6dcab5cc6a994c4011154a3350ce5a153466027c1535883949d835",
+                      "sha256":  "f788b22c2919e860b1ebcd0d5363819e12437aed15c7e200b40a4876d35b8f1f",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object111/Object67.bmd",
-                      "sha256":  "229c341c7e8ae314fc467b48551d4fec5768421f1efa2982d44fb7ad2a1cc28b",
+                      "sha256":  "f24cafc20925f67da2a6efeda41dfa183f8ce61bc8ef54f8c55fb52caa05dfe8",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object111/Object68.bmd",
-                      "sha256":  "a7959a1bb28ce2aa834722af8aa0a72f99268b7023121bf9cecd61589ba83a3c",
+                      "sha256":  "3a19db0923a3670bd787e264ceb1d9a6f49a6acf29a9284add18c815966bb051",
                       "size":  1204
                   },
                   {
@@ -43270,7 +43485,7 @@
                   },
                   {
                       "path":  "Data/Object112/Object114.bmd",
-                      "sha256":  "f3907cd3fcccc7812502b94404a05111c62e4ccf78d022030adf736e5079e4b5",
+                      "sha256":  "2f19faf2113321fa309bff6b2343b11902debd7edc6d63ea6643f5da5bd9b2a4",
                       "size":  1204
                   },
                   {
@@ -43290,7 +43505,7 @@
                   },
                   {
                       "path":  "Data/Object112/Object118.bmd",
-                      "sha256":  "11a962a45f153c61ab52f9841fc798437f21b15e1cbb19fd45525a8968b54a1b",
+                      "sha256":  "3bb52de47c67e6e64f7b027d422bbb83a34ec121aa2afeea598272c8d7d10fd0",
                       "size":  1204
                   },
                   {
@@ -43305,27 +43520,27 @@
                   },
                   {
                       "path":  "Data/Object112/Object120.bmd",
-                      "sha256":  "f43fcf5ccb80c06821f6f291cb44c12ae8810d6ee6a3a2b4edf840bee8215d0c",
+                      "sha256":  "cb9938158256c5db5ea711073f9fb7b8ddb83cf6d138c0b5fd6d2ac58a29a85c",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object112/Object121.bmd",
-                      "sha256":  "d1c5dd802f936a242be61ad81272f996f15350ae08e5631c4514903601dbecf6",
+                      "sha256":  "2866ee4d9e0929e3b82ee74e27020f485e6ff637a9799cb5b69132a742b23248",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object112/Object122.bmd",
-                      "sha256":  "8fab479b2a7cd9e8034f8ba152e6327bf5ceb5606dc0f7432e9cade3af1aa6b5",
+                      "sha256":  "0ce76e58cd51ee617667b2de04e08f02923bdb56f497ea040dcdeeede8768d01",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object112/Object123.bmd",
-                      "sha256":  "e857a8b49fe0803df90d1eb802380aa3e5723ab3a1a622ce16034f66f61f983f",
+                      "sha256":  "5c8c9badd75b5025b486c5cf05c881aecab55abca7a9843ca9c95d4ebb2e6483",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object112/Object124.bmd",
-                      "sha256":  "fbe6367fabcb77d9d75d191d3704000e153e4d927138218237b7e8c48500a713",
+                      "sha256":  "65a5e340a49f42bbe524c01b04c5d118fa2330ef1d265300025945d25749aa47",
                       "size":  1204
                   },
                   {
@@ -43550,7 +43765,7 @@
                   },
                   {
                       "path":  "Data/Object112/Object22.bmd",
-                      "sha256":  "1ca91ccffb6c8e2d5ddd67f6eeca07e48a8231d8aeefe4efc1ad9b326cc2b6bd",
+                      "sha256":  "4f199f19cffb1692f96cf1ae1eb11d1ff4eaf02e27d5f9cfad13cefd04eb00fc",
                       "size":  1204
                   },
                   {
@@ -43730,7 +43945,7 @@
                   },
                   {
                       "path":  "Data/Object112/Object59.bmd",
-                      "sha256":  "7927751df4c9dd44686f5ec9f26445a9c324365fc6938d89937372c9534a424b",
+                      "sha256":  "30091272b4798dafa4b197b63504b11257530c532bfecd093880b38cdd512c0d",
                       "size":  1204
                   },
                   {
@@ -44775,12 +44990,12 @@
                   },
                   {
                       "path":  "Data/Object113/Object04.bmd",
-                      "sha256":  "e669d093c52d98a6f4db376e325f88247286e36fdc335fa7dc88656baea89b33",
+                      "sha256":  "5131a8db793e5cd7689f8fcd32c26a97986399ad437f521a862d05938839f2cb",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object113/Object05.bmd",
-                      "sha256":  "ab372f08a379f13a8ae94e0ffb4bc05190b4678481122fbf4939ed6d2d654c3e",
+                      "sha256":  "da0fc4acdfbd7a0d28bfc53afa037020f5954bcbceca1f14484d1ebfa75b1e60",
                       "size":  1204
                   },
                   {
@@ -45055,17 +45270,17 @@
                   },
                   {
                       "path":  "Data/Object113/Object25.bmd",
-                      "sha256":  "6622e4ca4840a54cf3ad48de0bb5e3c9c554b126d98d2e0b6071c80f2f122a5e",
+                      "sha256":  "5695b90b705033afc68e7dfedef00d5269d480deab2959b4d2547da2d8b935d4",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object113/Object26.bmd",
-                      "sha256":  "9be6002a27f04be68826e4eeb28fa1856ea1f026b44740b94dc0b97070f8c9b3",
+                      "sha256":  "ae86a9297eae7528fcdf59715c1160f9757dd5bcb46b00784563f948b0eeedab",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object113/Object27.bmd",
-                      "sha256":  "d46fce0e68a98e80f459c62f63c70d9a730d6eae7e7b0fa3b3bd8b9c7f1b5e9c",
+                      "sha256":  "c1b8b99107436f336827a5f646e00670c65a590eb3964f5b55cd270d9c1f3cd6",
                       "size":  1204
                   },
                   {
@@ -45090,7 +45305,7 @@
                   },
                   {
                       "path":  "Data/Object113/Object32.bmd",
-                      "sha256":  "8ef61ae6740d082ffba291f4b547c41812234016fd7dfa75d38bdc4ce8681eae",
+                      "sha256":  "f49915526bd0823ee6942ee21eb6cf689a4f0c2a065014c7ab479980a44956b9",
                       "size":  1204
                   },
                   {
@@ -45105,7 +45320,7 @@
                   },
                   {
                       "path":  "Data/Object113/Object35.bmd",
-                      "sha256":  "251080565cd8076874d05e7ccd48ef090da7e22dbf55a2fd75550a1b59bb8a09",
+                      "sha256":  "42a167437f1acc044c9e1b9f1c089cdee4eac6d81cf4600b1e48945da8c927f5",
                       "size":  1204
                   },
                   {
@@ -46075,7 +46290,7 @@
                   },
                   {
                       "path":  "Data/Object114/Object40.bmd",
-                      "sha256":  "65838febf0984cd355006f4707c7e21ce02ae08abaa4fc13a62e037bc94ec494",
+                      "sha256":  "3e7d0a48797dd6967db417c2b10792853bdb4a7d723ea27acefc2f1c18ed42ae",
                       "size":  2292
                   },
                   {
@@ -46130,12 +46345,12 @@
                   },
                   {
                       "path":  "Data/Object114/Object52.bmd",
-                      "sha256":  "29863f0eed4229ae2c02a2224e063eead6cffb65d61c7bc63c332a504bb9226c",
+                      "sha256":  "acab6f9c93e0f3252dcf97a3f1ad0fca8c4ef36b8a971e3a9ec6567b8cc45b43",
                       "size":  5988
                   },
                   {
                       "path":  "Data/Object114/Object53.bmd",
-                      "sha256":  "fd876f50764711453d7ebc4ec9120c1db3be1b8b2afadf7f91195707470e7292",
+                      "sha256":  "b7887fe8083415e4a0f07c43665036354d756c6fb27a834786a2deffafb84ea4",
                       "size":  660
                   },
                   {
@@ -46165,32 +46380,32 @@
                   },
                   {
                       "path":  "Data/Object114/Object63.bmd",
-                      "sha256":  "961fdd6f865c812ce91d6a8cd16f1ffdb774d84d286452ed1e6b1ffe167b6113",
+                      "sha256":  "bb29677fe5b11add9b466a79721c3126d97931702cfc73540dc832859511339a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object114/Object64.bmd",
-                      "sha256":  "92ef8eac20f5015f39830fe22a0490191199598344c80f3562050988d404a8f2",
+                      "sha256":  "3b0b442a0bfb4eae8c3a199f6fa4a3c60e93b9453cea9ca6e28c1bda3913ab4c",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object114/Object65.bmd",
-                      "sha256":  "7365b8d6888c500f03c2990ce55aaee9f0a315379bc1d8a037efe35f22b5b406",
+                      "sha256":  "3e1db86a6bd1165957664a82f5c53bb7a2546fa2534619eca8ff705524c21dee",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object114/Object66.bmd",
-                      "sha256":  "e98af3edd292197b8df8db7fd55e8a9e80b8c5868590ca3e132ed1fe7b1a33d4",
+                      "sha256":  "f6e2eb5fa2b9eabe3adbad44b26889f88013d758d66cd8553fe881295f892ac3",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object114/Object67.bmd",
-                      "sha256":  "bd9635f7ecab94d73c1dd848a9d6f09d4664156065c2ab6eb9a00c271179928c",
+                      "sha256":  "871791f835322191d478461f4de7b76630d743452bf0bec6d36197443fbb6838",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object114/Object68.bmd",
-                      "sha256":  "53d169f0de1bc264a567e76166cca1434db33bf220ef7651baaa4699f776deaf",
+                      "sha256":  "1084f0068efa9e44ca02f77c1e2ebc8235b71652aefb4e435cdf5145f48a1b61",
                       "size":  1204
                   },
                   {
@@ -46535,12 +46750,12 @@
                   },
                   {
                       "path":  "Data/Object115/Object40.bmd",
-                      "sha256":  "e48a1005f066394d2762b5e0387187642fdeccb824a67971bdb94287eb609e94",
+                      "sha256":  "efe2be37aaea033b4b34f447dbcf97ee8aa8d2a7f28776c49fa6aa1d940435f7",
                       "size":  2292
                   },
                   {
                       "path":  "Data/Object115/Object41.bmd",
-                      "sha256":  "c41bd447a2b680970e0c54e3180d8c4df84f96016b736ee7e89c03487c53ce36",
+                      "sha256":  "3e0752d88c7c7fe61c3d8827d027185be7d86827cf31428329334f245a492d3b",
                       "size":  3924
                   },
                   {
@@ -46585,12 +46800,12 @@
                   },
                   {
                       "path":  "Data/Object115/Object52.bmd",
-                      "sha256":  "549ce98676b105256f1361e76897e6bae296cafd6b2f5c3362471cc1a910a962",
+                      "sha256":  "962b7576cfd0d94c3ff1db7411d19c4e13d28e1113c352db2647aef58ea68901",
                       "size":  5988
                   },
                   {
                       "path":  "Data/Object115/Object53.bmd",
-                      "sha256":  "6e58e369307ac0ac6445e52ec68ce17da98e70e772bd5ea13296b51289a159eb",
+                      "sha256":  "4f64b6d97d8477e4e95e2c8da5f2c4065516e15327d279138fab57a6df26be4f",
                       "size":  660
                   },
                   {
@@ -46625,32 +46840,32 @@
                   },
                   {
                       "path":  "Data/Object115/Object63.bmd",
-                      "sha256":  "151bf98e0e1bb555b3e2c7cf3fb5f86127b47923d699fabe3b23cb17507883bc",
+                      "sha256":  "1d3d56c6006075d77282631e004a6c6c8bc3c469d9f773cf2e6af8d9f21b2e83",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object115/Object64.bmd",
-                      "sha256":  "0a80260a22d7d718311606ea6712fa8069e5a20f988428b4bcc2f1f7ca10230a",
+                      "sha256":  "a74dda2ddc6436ab74b0f9dcd453460b5305075f52b0634ad1d539a0cbacf19a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object115/Object65.bmd",
-                      "sha256":  "e9c68246b6fe0cbe8c8531095be402d45c6bf67a19d5354b108684957d9fd1fa",
+                      "sha256":  "273c0f0dbe8a9e55656f5574f9cd07e4fd96e3496c5b0e4fd2eafd06d2f2ad26",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object115/Object66.bmd",
-                      "sha256":  "9df06867f4344e88ccf91de245e092bfeddb6a05391a4d11312682f782779fea",
+                      "sha256":  "1248ed1c16e2a666a58f63111966a2ed99c83667ea976bc797c1721427f68e4d",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object115/Object67.bmd",
-                      "sha256":  "7a358569edb4f19254549da977b36d79acba393f6e2d7bef8ed9dcba20d55ebb",
+                      "sha256":  "5c38ea5e11b8255322f06408830de89dc06643eb778a6380c0ab56476d05cc9c",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object115/Object68.bmd",
-                      "sha256":  "da0a4e5de284b11896296b6c092edaebce013132473e34f9c082ffa5f8df7f76",
+                      "sha256":  "ce09cce7856b9cfc27a1192dc8292c2b327b6973aa96b92f654943a7701f3a2a",
                       "size":  1204
                   },
                   {
@@ -46995,12 +47210,12 @@
                   },
                   {
                       "path":  "Data/Object116/Object40.bmd",
-                      "sha256":  "bc514f10b553c9c76f82225fafd4904fd8b9c8cfeacd335b632877979d6472dc",
+                      "sha256":  "9ccfda513d257249dbecbc0ec9449ef0b46a608d0121ad671f5e200923b98a46",
                       "size":  2292
                   },
                   {
                       "path":  "Data/Object116/Object41.bmd",
-                      "sha256":  "0d3fcbbf7ca6065384923c98c743e1e38d765df08b9060c7173f532f1f700f43",
+                      "sha256":  "5d3f0c2601a6cc7072f7333cf40b564d564b85484463ba42deac555f283e102e",
                       "size":  3924
                   },
                   {
@@ -47055,12 +47270,12 @@
                   },
                   {
                       "path":  "Data/Object116/Object52.bmd",
-                      "sha256":  "cebc4e17f773205706470c3fe9e03aceaece7bebd6d2752a0280c73168e9d89d",
+                      "sha256":  "f3d9d4ee1f9e94988b956c96a15b0fa26b2d748f99f40a2774c65d9e05e7355f",
                       "size":  5988
                   },
                   {
                       "path":  "Data/Object116/Object53.bmd",
-                      "sha256":  "31166f8db95153b4b3d45e23c801de593b3fc65fa8591a07c1517615f91af1fe",
+                      "sha256":  "3bccf130be09d69fc8be5c7a1042047f8c6d0412d986485a23a5f65a746e1a7f",
                       "size":  660
                   },
                   {
@@ -47090,32 +47305,32 @@
                   },
                   {
                       "path":  "Data/Object116/Object63.bmd",
-                      "sha256":  "5c6c68eaa17eac5f2d09d851052b224c769ca271e196a5559eb61a58f31747d8",
+                      "sha256":  "b174a4732ac735f8f4576ec9212ef899ff213200e77408b643665b09366b2e2e",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object116/Object64.bmd",
-                      "sha256":  "2c5632809ae7f85b48862b66c49655c5be28c4e536d690772037d12a890f8023",
+                      "sha256":  "3973e394e576b952ea75a55b2bbfb51fc2853606010a29d4cf481630a625947b",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object116/Object65.bmd",
-                      "sha256":  "6501c9fdf4ab0034730a2c824fa770eaa28733055c685b36be45de225f2f237f",
+                      "sha256":  "cbed5f782e99178a88eb66115bffa812cabea6bb1a3b7e5a163d44ec2b9252eb",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object116/Object66.bmd",
-                      "sha256":  "49717d0224ecaee2b8aa257d99cba68b5b32dccfd453e513c407f22a60b45106",
+                      "sha256":  "ede853cb1475ce25c76ecc6d1ab9519dcbc607cecfe38b6a1204d9d91ab6d788",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object116/Object67.bmd",
-                      "sha256":  "536e7546d32fa8d37b8e0444b55373ff9b6dce3290b54ab89095e2fa5212e3d8",
+                      "sha256":  "b7561c971a1e5e7ba8b679a9f1b8272708055e2596acdbfae6d5d383b605cff4",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object116/Object68.bmd",
-                      "sha256":  "e3347a2fcd79da2e40a5c262f95f666e2ff2f8270328d96f98f6c1014af65a44",
+                      "sha256":  "aeec0510baa1df879aee916475cec615f391fdc44e400dc0b7128c71789651cf",
                       "size":  1204
                   },
                   {
@@ -47335,12 +47550,12 @@
                   },
                   {
                       "path":  "Data/Object117/Object108.bmd",
-                      "sha256":  "f13d82347aa6d9fa8aab24080dd290b64d24d133fa8291ac4ea0bd5cd7ec424e",
+                      "sha256":  "7ee137727e1e015d53db07fdd80502231e41393f4dbd808f7258f85d50cee47e",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object109.bmd",
-                      "sha256":  "e754983d751dc03ff8a6f33927e36c93259862abc7ab95a91e8044ed58b8a9d7",
+                      "sha256":  "557a809189488183021447c3be2bc4559dc083b29bde652a4f4411d5fb30fdb3",
                       "size":  1204
                   },
                   {
@@ -47500,12 +47715,12 @@
                   },
                   {
                       "path":  "Data/Object117/Object138.bmd",
-                      "sha256":  "c946f299aee7603a9732d489c87c996ff3db304d1be73d5f21be671b236d2d31",
+                      "sha256":  "ee496d837af4ba6fb03e2e1b064d18bf3742bc297def1ca6cd04d260a711c1e1",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object139.bmd",
-                      "sha256":  "48fb1dc123ea19f454ab8b50358a96416a184280956353506f4843b8c61a6ff6",
+                      "sha256":  "6c4299210cbf413b1cde8461c6a5048f3b3d477045b915327b917ae6d484cb9b",
                       "size":  1204
                   },
                   {
@@ -47515,47 +47730,47 @@
                   },
                   {
                       "path":  "Data/Object117/Object140.bmd",
-                      "sha256":  "4e5d5ba4d06e924cd0123d642511708bc74ee4ec2ae80365ad02ea45c43d81fd",
+                      "sha256":  "37260c8b1f99b0df12662c4ff90a0ff011d4259ef5505cf6f635d1c2dbc1f5cf",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object141.bmd",
-                      "sha256":  "4a60e3c37964ad3c3005717192d1185e91c3e98219c49427c8013778130971ef",
+                      "sha256":  "b1b544f6b2810342ff35d0a8b7b2c13a6c34513bdd5ff63b685628942cbadabd",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object142.bmd",
-                      "sha256":  "55b70e3068ef0f7c0722972f2a80a70af62e96d2cbab4013e993aea9dd8a526d",
+                      "sha256":  "d7621f4406c25331e51f20337147ae9e2adc6b49f5eb95cf653c123340d55249",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object143.bmd",
-                      "sha256":  "09b3d82dcb8f41e3525b88a4e750294300bb136e61c668a3b95671d1cae94d3b",
+                      "sha256":  "e6d648da598e8b84ed2156b1f1a7c68534954adde8ec26581a32f859f64d7247",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object144.bmd",
-                      "sha256":  "2c0de8e7d4b237e64bf5390e6ae61420355381a7f55ad7425ef94877cec23eff",
+                      "sha256":  "b5904bfc446d7aa0ba689426712f1723c8ae8aea8e3a7e6b3a98e33dd3528aa5",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object145.bmd",
-                      "sha256":  "5975abc5266bb2814e43662afd441fe65a373ed4f3127b71ab89127f0d89fdf3",
+                      "sha256":  "669d13328548bcd0c9b42c10b981651c0e226155102e43753335d5f80b5e29c5",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object146.bmd",
-                      "sha256":  "44d0b87a1867b6f783363c0b1fbb06049cae3e5d7ae66f739632704c1721ab17",
+                      "sha256":  "a0ea15846f9e445237ae0a64b789fdb0eccca0386e50c922bda55ee2e4fb68d7",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object147.bmd",
-                      "sha256":  "2e8c4701311e000208da597667ee516194aba81f5fc90ca17f528dff3867f5b0",
+                      "sha256":  "1c929598c5923d80e13432c98b26b053c39f7931eb3ae847535d3670721311e4",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object117/Object148.bmd",
-                      "sha256":  "8a9ee0a303bf76f30d49527fc9b3a895bcbe96e7766a32f7c93a55bb88d905da",
+                      "sha256":  "2807b3b92a963864e3a659450b159c193f701c490a323f6a2107224726721901",
                       "size":  1204
                   },
                   {
@@ -47565,7 +47780,7 @@
                   },
                   {
                       "path":  "Data/Object117/Object150.bmd",
-                      "sha256":  "6ad6b6def52a9656bb310e4cea880c70b41c60f9a52455ea3ee720da320eb2b5",
+                      "sha256":  "b44f324e5d91409ba220b8fad0bd3e543982afaad2574ec2c204309939467784",
                       "size":  1204
                   },
                   {
@@ -47910,7 +48125,7 @@
                   },
                   {
                       "path":  "Data/Object117/Object84.bmd",
-                      "sha256":  "5be13134739e15b385b9b63ac827ebd1ff3e66610342466100f8044cd30a7fd1",
+                      "sha256":  "09abf769568e7c3252210dbcf09a351665bf9af729214da6032f7f4ad83cb17d",
                       "size":  1204
                   },
                   {
@@ -49045,7 +49260,7 @@
                   },
                   {
                       "path":  "Data/Object118/Object118.bmd",
-                      "sha256":  "656e243a30035faab0e2cda1e4ba9aceb5ed616575c5f52ba62d788d1ef7efaa",
+                      "sha256":  "13d09ecdd2850d68fb6c7b2060f272163f669ac516a4e6fd100ea90498ac55b2",
                       "size":  23188
                   },
                   {
@@ -49320,7 +49535,7 @@
                   },
                   {
                       "path":  "Data/Object118/Object35.bmd",
-                      "sha256":  "5213f73c5016d9ed988854c244d7368655e7e19b8e935ca1a8b1a035c72d54e8",
+                      "sha256":  "26df509fc10893525512699fd676aa3cadabd3926f778323c1664dea68f8c7cf",
                       "size":  1204
                   },
                   {
@@ -49415,22 +49630,22 @@
                   },
                   {
                       "path":  "Data/Object118/Object54.bmd",
-                      "sha256":  "3d590bf26b4c4cdb1489554b0acdfc14b1e0fc63c39abed6d48c068200fe524a",
+                      "sha256":  "5b3f6a577e318f4f7b3d1c0dfadc6e7449c445c209661f739e4373e8769b26df",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object118/Object55.bmd",
-                      "sha256":  "cb760b4bda98aa02d2d70aa0d2b38b9785d793eb92033c96601ef96410a12d1a",
+                      "sha256":  "43c70ffd2c6e5bced05c2c29d908ae71d49da47cdfdf7810715877b54a90dd3a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object118/Object56.bmd",
-                      "sha256":  "13f9c292e245221932d2799299278cabf994e0035d69e0df6104341fc69c5d2f",
+                      "sha256":  "c8227eb9563b021f7ab60e00dd816a13c9058e0c8c6136ab5d81f23581c0d92d",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object118/Object57.bmd",
-                      "sha256":  "700b9d6fefc4f399e961def3e26d61830c026b332c14c2b1be05f9af041b7cd5",
+                      "sha256":  "ccfd438e95a3e1f07e166de6e0ff0697b7e6153461202a20027db3a674b9d384",
                       "size":  1204
                   },
                   {
@@ -49450,7 +49665,7 @@
                   },
                   {
                       "path":  "Data/Object118/Object61.bmd",
-                      "sha256":  "046b795536079723d6f81ad26f89a6ca177eb084b8097ed56dd3896178906f27",
+                      "sha256":  "e978e2eb91607693d1cb15b90268104c789bb5922fdd8f8ec42ce7efe0126b04",
                       "size":  1204
                   },
                   {
@@ -49465,7 +49680,7 @@
                   },
                   {
                       "path":  "Data/Object118/Object64.bmd",
-                      "sha256":  "2e9e8a3f4581db1fe0a1ba78520f926fde3d2871333e0994c1c4493f6632a347",
+                      "sha256":  "400df465f0cab48f661193877851b65cc3a1cb15851159ded21a2a559165e4c4",
                       "size":  1204
                   },
                   {
@@ -49480,7 +49695,7 @@
                   },
                   {
                       "path":  "Data/Object118/Object67.bmd",
-                      "sha256":  "122c1aeb98c538bb1a63852c7ce96feaebabd4c4641a42c58d156d39da63ce68",
+                      "sha256":  "00218a43dcd07ba5f44cc20d7cb18e3360d9745eafac6d0b37f89b5fffe7dcc4",
                       "size":  1204
                   },
                   {
@@ -49490,12 +49705,12 @@
                   },
                   {
                       "path":  "Data/Object118/Object69.bmd",
-                      "sha256":  "dfd1472f56839d926101feccfe903427c1ee8c64ebbc4348767c451094017418",
+                      "sha256":  "07c73eff0609fe402518549fe4bd8f9562d01aa6a2d6b49c711edc7bbc61df34",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object118/Object70.bmd",
-                      "sha256":  "9930e32b2d077fbfd80bdafdefed6a8016a6097ff56031b0fe0e773f798fa3dd",
+                      "sha256":  "51fa535a82876ed21026b059eddbc176db9c95f149235dac164e716cec3e6e8a",
                       "size":  1204
                   },
                   {
@@ -50169,6 +50384,11 @@
                       "size":  27881
                   },
                   {
+                      "path":  "Data/Object118/sdgemstone02ARed_R.OZJ",
+                      "sha256":  "4eee161b113546865a4c7180697cd5b474dd3e49e342cae291c44a97a79a3553",
+                      "size":  35234
+                  },
+                  {
                       "path":  "Data/Object118/sdsupportE_R.OZJ",
                       "sha256":  "6cdeaacea04b71543b8cddac1ce4d6d7b6fb9a0f8cd78a31bf0dae1dc93ab186",
                       "size":  22635
@@ -50414,6 +50634,11 @@
                       "size":  35129
                   },
                   {
+                      "path":  "Data/Object119/ioi01_R.OZJ",
+                      "sha256":  "69c956d8a5299df4f3cafe4dd2ade4de7ec35ebbadfcb2bd4b285779c3213e3b",
+                      "size":  35129
+                  },
+                  {
                       "path":  "Data/Object119/ks_naturered01.OZJ",
                       "sha256":  "de618642b2ad926cb3ce0b3e268e32e3cfa8c791337bc474366d7b349db31630",
                       "size":  22569
@@ -50435,6 +50660,11 @@
                   },
                   {
                       "path":  "Data/Object119/light01.OZJ",
+                      "sha256":  "1ef7b738f4a24d449d9cf33500d281b9d1aaffdbef4d01ea545f08fdee8f8020",
+                      "size":  5937
+                  },
+                  {
+                      "path":  "Data/Object119/light01_R.OZJ",
                       "sha256":  "1ef7b738f4a24d449d9cf33500d281b9d1aaffdbef4d01ea545f08fdee8f8020",
                       "size":  5937
                   },
@@ -50545,12 +50775,12 @@
                   },
                   {
                       "path":  "Data/Object119/Object23.bmd",
-                      "sha256":  "473879df4ef41dedb6d9fc790718254e4cc1e655301594ef7ac5307827c87c8b",
+                      "sha256":  "9ac53a223bfe8d5c4f646a15c509f826d49e117192c8a9080cd00f236a2bd8c6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object119/Object24.bmd",
-                      "sha256":  "2ef6d0292d79f6ad2b61be474dbf0db9213891561a82a319dbded6e3847fd86b",
+                      "sha256":  "41939639839cf53f79487a6f742a9ad8d11af066a9385d7adc933e3278ebfe6a",
                       "size":  1108
                   },
                   {
@@ -50595,7 +50825,7 @@
                   },
                   {
                       "path":  "Data/Object119/Object33.bmd",
-                      "sha256":  "12d990eb6bca4d74dc9af9a36df2e5da6c93ceaf6d5c8bfbad5417c787008fd2",
+                      "sha256":  "063eb358e6bc1dcf9fae448c8118a4408e18ead1330c9f718635e10719822a13",
                       "size":  8356
                   },
                   {
@@ -50605,7 +50835,7 @@
                   },
                   {
                       "path":  "Data/Object119/Object35.bmd",
-                      "sha256":  "7aaae8335a4f5958a4c74fcaf3dd498a149d173c38cb92f1a2eaf6aad4191f24",
+                      "sha256":  "b02871f56192b0d2d4273ecea51cbc19066223f155934f719d8d502d3586a47b",
                       "size":  146292
                   },
                   {
@@ -50620,12 +50850,12 @@
                   },
                   {
                       "path":  "Data/Object119/Object38.bmd",
-                      "sha256":  "213433293a8f40c95e5e3afea989f3befa6af6e7edc62353006ddefed057e67e",
+                      "sha256":  "28de1d53b7cf636a4329e6a514541ef0573839a765368e1fdc2bed8b70c42b59",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object119/Object39.bmd",
-                      "sha256":  "d98e84eab68120e68b6614862b74a100e75e5a5c0243abe135468ad00d929d33",
+                      "sha256":  "c945b518417cd760afd17cedc9cd6656465256391607eb22fcfc9f4d92cb0db9",
                       "size":  948
                   },
                   {
@@ -50635,7 +50865,7 @@
                   },
                   {
                       "path":  "Data/Object119/Object41.bmd",
-                      "sha256":  "d91a17e88731ea14e7a25d58935a2245a45c724cef4e2c49dc82238446907b6a",
+                      "sha256":  "186850e5175575f672a2bee4b430cb1f1579fa1c6089785827efa7a7d2fbb1b5",
                       "size":  1460
                   },
                   {
@@ -50652,6 +50882,11 @@
                       "path":  "Data/Object119/Object44.bmd",
                       "sha256":  "df40f590e390d463e0432a9a8599f0f231bc2234bf2c9eec3e8473a421cc0235",
                       "size":  32228
+                  },
+                  {
+                      "path":  "Data/Object119/Object45.bmd",
+                      "sha256":  "e0ef8605e620ed171e6f6e8b64db84847b37785dd6ad28f1e44165261e3c2570",
+                      "size":  1204
                   },
                   {
                       "path":  "Data/Object119/Object48.bmd",
@@ -50824,12 +51059,22 @@
                       "size":  21924
                   },
                   {
+                      "path":  "Data/Object119/wood052_R.OZJ",
+                      "sha256":  "e4118713eb468c2d2cadc2b5aaf143d1759aee5a19200a79a044ed25a541fe66",
+                      "size":  21924
+                  },
+                  {
                       "path":  "Data/Object119/wooda.OZJ",
                       "sha256":  "534aa9238fc0dc23eb7c2e181d301b12620a5944a2403d57f399ee210376ffd6",
                       "size":  36498
                   },
                   {
                       "path":  "Data/Object119/wt00.OZJ",
+                      "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
+                      "size":  7620
+                  },
+                  {
+                      "path":  "Data/Object119/wt00_R.OZJ",
                       "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
                       "size":  7620
                   },
@@ -51529,6 +51774,11 @@
                       "size":  35129
                   },
                   {
+                      "path":  "Data/Object120/ioi01_R.OZJ",
+                      "sha256":  "69c956d8a5299df4f3cafe4dd2ade4de7ec35ebbadfcb2bd4b285779c3213e3b",
+                      "size":  35129
+                  },
+                  {
                       "path":  "Data/Object120/ks_naturered01.OZJ",
                       "sha256":  "de618642b2ad926cb3ce0b3e268e32e3cfa8c791337bc474366d7b349db31630",
                       "size":  22569
@@ -51550,6 +51800,11 @@
                   },
                   {
                       "path":  "Data/Object120/light01.OZJ",
+                      "sha256":  "1ef7b738f4a24d449d9cf33500d281b9d1aaffdbef4d01ea545f08fdee8f8020",
+                      "size":  5937
+                  },
+                  {
+                      "path":  "Data/Object120/light01_R.OZJ",
                       "sha256":  "1ef7b738f4a24d449d9cf33500d281b9d1aaffdbef4d01ea545f08fdee8f8020",
                       "size":  5937
                   },
@@ -51660,12 +51915,12 @@
                   },
                   {
                       "path":  "Data/Object120/Object23.bmd",
-                      "sha256":  "473879df4ef41dedb6d9fc790718254e4cc1e655301594ef7ac5307827c87c8b",
+                      "sha256":  "9ac53a223bfe8d5c4f646a15c509f826d49e117192c8a9080cd00f236a2bd8c6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object120/Object24.bmd",
-                      "sha256":  "2ef6d0292d79f6ad2b61be474dbf0db9213891561a82a319dbded6e3847fd86b",
+                      "sha256":  "41939639839cf53f79487a6f742a9ad8d11af066a9385d7adc933e3278ebfe6a",
                       "size":  1108
                   },
                   {
@@ -51710,7 +51965,7 @@
                   },
                   {
                       "path":  "Data/Object120/Object33.bmd",
-                      "sha256":  "12d990eb6bca4d74dc9af9a36df2e5da6c93ceaf6d5c8bfbad5417c787008fd2",
+                      "sha256":  "063eb358e6bc1dcf9fae448c8118a4408e18ead1330c9f718635e10719822a13",
                       "size":  8356
                   },
                   {
@@ -51720,7 +51975,7 @@
                   },
                   {
                       "path":  "Data/Object120/Object35.bmd",
-                      "sha256":  "7aaae8335a4f5958a4c74fcaf3dd498a149d173c38cb92f1a2eaf6aad4191f24",
+                      "sha256":  "b02871f56192b0d2d4273ecea51cbc19066223f155934f719d8d502d3586a47b",
                       "size":  146292
                   },
                   {
@@ -51735,7 +51990,7 @@
                   },
                   {
                       "path":  "Data/Object120/Object39.bmd",
-                      "sha256":  "d98e84eab68120e68b6614862b74a100e75e5a5c0243abe135468ad00d929d33",
+                      "sha256":  "c945b518417cd760afd17cedc9cd6656465256391607eb22fcfc9f4d92cb0db9",
                       "size":  948
                   },
                   {
@@ -51745,7 +52000,7 @@
                   },
                   {
                       "path":  "Data/Object120/Object41.bmd",
-                      "sha256":  "d91a17e88731ea14e7a25d58935a2245a45c724cef4e2c49dc82238446907b6a",
+                      "sha256":  "186850e5175575f672a2bee4b430cb1f1579fa1c6089785827efa7a7d2fbb1b5",
                       "size":  1460
                   },
                   {
@@ -51755,7 +52010,7 @@
                   },
                   {
                       "path":  "Data/Object120/Object43.bmd",
-                      "sha256":  "f84f94cb7119e906ba9d93fcd8fd38c87b200e1b38d6f5867840adde9dfc5ac3",
+                      "sha256":  "28de1d53b7cf636a4329e6a514541ef0573839a765368e1fdc2bed8b70c42b59",
                       "size":  1204
                   },
                   {
@@ -51787,6 +52042,11 @@
                       "path":  "Data/Object120/Object49.bmd",
                       "sha256":  "c5f66c9081e8064f13b0f026bbc4a244b0c8c7c848dba99f5e9e13973cb06733",
                       "size":  7524
+                  },
+                  {
+                      "path":  "Data/Object120/Object50.bmd",
+                      "sha256":  "e0ef8605e620ed171e6f6e8b64db84847b37785dd6ad28f1e44165261e3c2570",
+                      "size":  1204
                   },
                   {
                       "path":  "Data/Object120/Object51.bmd",
@@ -51999,12 +52259,22 @@
                       "size":  21924
                   },
                   {
+                      "path":  "Data/Object120/wood052_R.OZJ",
+                      "sha256":  "e4118713eb468c2d2cadc2b5aaf143d1759aee5a19200a79a044ed25a541fe66",
+                      "size":  21924
+                  },
+                  {
                       "path":  "Data/Object120/wooda.OZJ",
                       "sha256":  "534aa9238fc0dc23eb7c2e181d301b12620a5944a2403d57f399ee210376ffd6",
                       "size":  36498
                   },
                   {
                       "path":  "Data/Object120/wt00.OZJ",
+                      "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
+                      "size":  7620
+                  },
+                  {
+                      "path":  "Data/Object120/wt00_R.OZJ",
                       "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
                       "size":  7620
                   },
@@ -52364,6 +52634,11 @@
                       "size":  35129
                   },
                   {
+                      "path":  "Data/Object121/ioi01_R.OZJ",
+                      "sha256":  "69c956d8a5299df4f3cafe4dd2ade4de7ec35ebbadfcb2bd4b285779c3213e3b",
+                      "size":  35129
+                  },
+                  {
                       "path":  "Data/Object121/ks_naturered01.OZJ",
                       "sha256":  "de618642b2ad926cb3ce0b3e268e32e3cfa8c791337bc474366d7b349db31630",
                       "size":  22569
@@ -52389,13 +52664,18 @@
                       "size":  5937
                   },
                   {
+                      "path":  "Data/Object121/light01_R.OZJ",
+                      "sha256":  "1ef7b738f4a24d449d9cf33500d281b9d1aaffdbef4d01ea545f08fdee8f8020",
+                      "size":  5937
+                  },
+                  {
                       "path":  "Data/Object121/Object02.bmd",
-                      "sha256":  "213433293a8f40c95e5e3afea989f3befa6af6e7edc62353006ddefed057e67e",
+                      "sha256":  "28de1d53b7cf636a4329e6a514541ef0573839a765368e1fdc2bed8b70c42b59",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object121/Object03.bmd",
-                      "sha256":  "f84f94cb7119e906ba9d93fcd8fd38c87b200e1b38d6f5867840adde9dfc5ac3",
+                      "sha256":  "e0ef8605e620ed171e6f6e8b64db84847b37785dd6ad28f1e44165261e3c2570",
                       "size":  1204
                   },
                   {
@@ -52480,12 +52760,12 @@
                   },
                   {
                       "path":  "Data/Object121/Object23.bmd",
-                      "sha256":  "473879df4ef41dedb6d9fc790718254e4cc1e655301594ef7ac5307827c87c8b",
+                      "sha256":  "9ac53a223bfe8d5c4f646a15c509f826d49e117192c8a9080cd00f236a2bd8c6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object121/Object24.bmd",
-                      "sha256":  "2ef6d0292d79f6ad2b61be474dbf0db9213891561a82a319dbded6e3847fd86b",
+                      "sha256":  "41939639839cf53f79487a6f742a9ad8d11af066a9385d7adc933e3278ebfe6a",
                       "size":  1108
                   },
                   {
@@ -52530,7 +52810,7 @@
                   },
                   {
                       "path":  "Data/Object121/Object33.bmd",
-                      "sha256":  "12d990eb6bca4d74dc9af9a36df2e5da6c93ceaf6d5c8bfbad5417c787008fd2",
+                      "sha256":  "063eb358e6bc1dcf9fae448c8118a4408e18ead1330c9f718635e10719822a13",
                       "size":  8356
                   },
                   {
@@ -52540,7 +52820,7 @@
                   },
                   {
                       "path":  "Data/Object121/Object35.bmd",
-                      "sha256":  "7aaae8335a4f5958a4c74fcaf3dd498a149d173c38cb92f1a2eaf6aad4191f24",
+                      "sha256":  "b02871f56192b0d2d4273ecea51cbc19066223f155934f719d8d502d3586a47b",
                       "size":  146292
                   },
                   {
@@ -52555,12 +52835,12 @@
                   },
                   {
                       "path":  "Data/Object121/Object39.bmd",
-                      "sha256":  "d98e84eab68120e68b6614862b74a100e75e5a5c0243abe135468ad00d929d33",
+                      "sha256":  "c945b518417cd760afd17cedc9cd6656465256391607eb22fcfc9f4d92cb0db9",
                       "size":  948
                   },
                   {
                       "path":  "Data/Object121/Object41.bmd",
-                      "sha256":  "d91a17e88731ea14e7a25d58935a2245a45c724cef4e2c49dc82238446907b6a",
+                      "sha256":  "186850e5175575f672a2bee4b430cb1f1579fa1c6089785827efa7a7d2fbb1b5",
                       "size":  1460
                   },
                   {
@@ -52824,12 +53104,22 @@
                       "size":  21924
                   },
                   {
+                      "path":  "Data/Object121/wood052_R.OZJ",
+                      "sha256":  "e4118713eb468c2d2cadc2b5aaf143d1759aee5a19200a79a044ed25a541fe66",
+                      "size":  21924
+                  },
+                  {
                       "path":  "Data/Object121/wooda.OZJ",
                       "sha256":  "534aa9238fc0dc23eb7c2e181d301b12620a5944a2403d57f399ee210376ffd6",
                       "size":  36498
                   },
                   {
                       "path":  "Data/Object121/wt00.OZJ",
+                      "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
+                      "size":  7620
+                  },
+                  {
+                      "path":  "Data/Object121/wt00_R.OZJ",
                       "sha256":  "26f24ae2609af6b8cb7de345c9d9032cd2f8df41c1b37c131ccafea93c684b4d",
                       "size":  7620
                   },
@@ -53270,7 +53560,7 @@
                   },
                   {
                       "path":  "Data/Object122/Object05.bmd",
-                      "sha256":  "c0798b4ae0906da9576dbfaba2836229fef9ba9131719286ff60b923f91004b7",
+                      "sha256":  "fd2970806e785f3c0fa1ce23c6b1a7f2df2f198aa3d923f0507098fdd84663d4",
                       "size":  1204
                   },
                   {
@@ -53515,7 +53805,7 @@
                   },
                   {
                       "path":  "Data/Object122/Object14.bmd",
-                      "sha256":  "7583015acda77fd1d770d399a24d0bf3e9fdb40ccbb0d3e3600e13893307cda0",
+                      "sha256":  "419227c1544cf29466d34c7346903df26ce904ce79cf33ac4392ecdb7ada64fc",
                       "size":  1204
                   },
                   {
@@ -53570,7 +53860,7 @@
                   },
                   {
                       "path":  "Data/Object122/Object15.bmd",
-                      "sha256":  "cdfcf624944d7e832238125e1fc085156f034310eceafe2f945b17facde66ccc",
+                      "sha256":  "ab5476cbe1b7d7da68477659486b9caa0dca523f54b9656677a078aaf4c64a4c",
                       "size":  1204
                   },
                   {
@@ -53635,17 +53925,17 @@
                   },
                   {
                       "path":  "Data/Object122/Object17.bmd",
-                      "sha256":  "39f061d5965fb0bbb8dbe960855684f470a7b6f311e63939d805a40730e7bd2e",
+                      "sha256":  "c95d72d4d089454b34d596a46e91c43bb1dd39689b582cb699a3b0e873b18845",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object122/Object18.bmd",
-                      "sha256":  "497258ce312318373fd48de409097bd312084f61d8184f134d7765da6a85c272",
+                      "sha256":  "1e8309847921551710fc83f129076828eeba32f64a49d44a5606d826465d4967",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object122/Object19.bmd",
-                      "sha256":  "a2e6f6922278a282f92f98cbad039a8f3d07850b05b6e7aa11d05e5b36448ae8",
+                      "sha256":  "8f812da28e272537c7f670989c6c5f47db521b3875747cf774b6e85d12e98bd2",
                       "size":  1204
                   },
                   {
@@ -54435,22 +54725,22 @@
                   },
                   {
                       "path":  "Data/Object123/Object01.bmd",
-                      "sha256":  "b3a75f8349fce0eade049c30d850e14febb2e68dadc8863358c456773df9f503",
+                      "sha256":  "fe09859909768e0581c92cfa89b2cc1bb3be2bef07d61e0275d187d382b0f037",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object123/Object02.bmd",
-                      "sha256":  "737b229f0520ac0cf6b28211bdeebce83fe600012ecd9bf339c3df1603f39348",
+                      "sha256":  "45c3b254f81362d559e4a18de05ef590180465a88fe58242b26c7befe06d670d",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object123/Object03.bmd",
-                      "sha256":  "5c48b90f8398374a47a607fedc5e6d14e665e6a79998670871337dc9efab982b",
+                      "sha256":  "a2b8749474127c39643e8de96ce29d0870289193a00d4e53b758c90479a90f43",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object123/Object06.bmd",
-                      "sha256":  "6075b6ee17057b5effd31963f5f65bc10f0f79ae279984b7728ee24024b3e1bc",
+                      "sha256":  "5aeb89e849d19d26edf2fc177bb379a0b5d1a67b75e1aef176b813a6148f22d5",
                       "size":  1204
                   },
                   {
@@ -55000,7 +55290,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object14.bmd",
-                      "sha256":  "9cff2ce7aa5358cd40453dace2241c5262e9fcb8a1c729937ce755c7c7672e9f",
+                      "sha256":  "41b5b4eb0449313296a4a53bf9e9090229d96936e4b326b14e220e69d234b88d",
                       "size":  1204
                   },
                   {
@@ -55140,7 +55430,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object26.bmd",
-                      "sha256":  "b8500fbd8f8e30ba5d99f004fa3209dba6cbfb5e228440a41730ee7daa5f4a72",
+                      "sha256":  "3c14f70165bdb0c3fd67f41e888525d6647e62e8325b7acbe8fe74fcf47ebe23",
                       "size":  1204
                   },
                   {
@@ -55185,7 +55475,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object35.bmd",
-                      "sha256":  "99b2e7af3cdd356800e8e994c99a780d794356074e225212aae526604f0c08a4",
+                      "sha256":  "153902ed71b03438dcb23c9d15e2db03c8316884619389e4b1f5202be2467d35",
                       "size":  1204
                   },
                   {
@@ -55210,12 +55500,12 @@
                   },
                   {
                       "path":  "Data/Object124/Object40.bmd",
-                      "sha256":  "74f920b6c1352799a0aedd763c808b551c04babd1b5e743a544d0bf4d91d304a",
+                      "sha256":  "81c4cc0cc2699a94c1b0beaa401caa0b9a7703041d651376aef9c1244a810072",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object124/Object41.bmd",
-                      "sha256":  "6bad79da2227c4b01b573df4f2ace1df035a85d88f2de9bc50adc510885839e1",
+                      "sha256":  "969dce3ddabc2c1ef4b66d7dcc8e853c4376b1458eccb32ba04fa9ccf4085f15",
                       "size":  1204
                   },
                   {
@@ -55240,7 +55530,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object46.bmd",
-                      "sha256":  "a18ebb9e141a37f943bc87bb39e9bb8ec51ce15c0417bfdcf278770a0ab9eb3c",
+                      "sha256":  "b8b7c7df775fa5285e722d54a7465416e00b4cd7e0de6fcc517034796c32a194",
                       "size":  1204
                   },
                   {
@@ -55265,7 +55555,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object51.bmd",
-                      "sha256":  "350f82f7106493187f2b934ff016cad7c9aa47f339f0e0e00e4784b78079b242",
+                      "sha256":  "53127ae6617e22b28abfc7c68d940595c63b946ec8feaed97b92275f88f4931b",
                       "size":  1204
                   },
                   {
@@ -55285,7 +55575,7 @@
                   },
                   {
                       "path":  "Data/Object124/Object55.bmd",
-                      "sha256":  "2d97d1516787350212670e3734b9bd29db2d807b32972ad97740f46e38c04e89",
+                      "sha256":  "baba8894a59200eb6821da42c91925003436005331727177a3ab10b51c521210",
                       "size":  1204
                   },
                   {
@@ -56615,22 +56905,22 @@
                   },
                   {
                       "path":  "Data/Object125/Object57.bmd",
-                      "sha256":  "0acae2363c93501c8faf28c824c5fab6c05d3595fd042e4f3ed119cd631d7c86",
+                      "sha256":  "b291f21166f2f772daebc43f589f9d561c3ea6b5334ad3acebc9c8f4df28702e",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object125/Object58.bmd",
-                      "sha256":  "f6f00a6cb6c71f4bd0dbb0c966b5bcbddd1d031790e0c2fbe02962a021a8d89d",
+                      "sha256":  "6dc353afb1d1970ed2b4a66ce1cc6b5de94ef1be78c05347f8df88c692eab0e2",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object125/Object59.bmd",
-                      "sha256":  "f1ccbeb18c60401f4a520917c38d96836d2f0c964c86920da8d6f32982773ed4",
+                      "sha256":  "6d7a57f4c9a37b647b87af6b3f4460c9ba9130829810300fa4ea92ad759e09b1",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object125/Object63.bmd",
-                      "sha256":  "7097da63731cf458fddd49bad67fd8996eb1afbf8867dbb2523481da5aa1e965",
+                      "sha256":  "8fa82f225661968b18503915a496a956ac1de37fd1f9d2d78d6830c534765b08",
                       "size":  1204
                   },
                   {
@@ -56650,7 +56940,7 @@
                   },
                   {
                       "path":  "Data/Object125/Object71.bmd",
-                      "sha256":  "c744f14912a51982b5810cf5c31cb5a1966c8711b93453a23f4ffac3477a80ae",
+                      "sha256":  "923295c453ad803cc8f092ee5464dbc8cbee629f704ddb3e2e08718574caf4ed",
                       "size":  7204
                   },
                   {
@@ -56700,7 +56990,7 @@
                   },
                   {
                       "path":  "Data/Object125/Object93.bmd",
-                      "sha256":  "a567e70105a07e403ec703a6c838e540c6d1e8ab02b9204e3f27e6d718688254",
+                      "sha256":  "617dcc8ea15d1efcb29c2a344c96ec196234d6bd45aea6a723937e5fccd899da",
                       "size":  1204
                   },
                   {
@@ -57520,12 +57810,12 @@
                   },
                   {
                       "path":  "Data/Object126/Object04.bmd",
-                      "sha256":  "fed7795405d9d9b61f4fd8627555e60b974bfc8c7ddf99e03b4916177f629c31",
+                      "sha256":  "474375ab3f429e165609863436990ed27ff3ebe69cf867019fd7fbed18fa73d6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object126/Object05.bmd",
-                      "sha256":  "c671607a8be94a2299b8fe07833ee126360fe71d2523ff14d937f0176590d41d",
+                      "sha256":  "659a2c27bc194e272c71a4e84ad7cde9139d12cb3eb6a9ebe429b1ddd26d0a21",
                       "size":  1204
                   },
                   {
@@ -57920,7 +58210,7 @@
                   },
                   {
                       "path":  "Data/Object126/Object24.bmd",
-                      "sha256":  "f5ba9a0d15be11eb045f6fd8b8cc90b0718bf9f74e6bedf6ba7feddb897619b4",
+                      "sha256":  "6ee011ede1bf74a166417eba3057d39bba0bfadc403cf09f519eef2f97c68627",
                       "size":  1204
                   },
                   {
@@ -57935,7 +58225,7 @@
                   },
                   {
                       "path":  "Data/Object126/Object27.bmd",
-                      "sha256":  "4cf85493fb39864112e2640928a07616506cce5afb53216afe563357808a35f7",
+                      "sha256":  "9f9f219787dc865d78ae51668ad039d8ba5bfcce1f8ab21dc324dda0967c7997",
                       "size":  1204
                   },
                   {
@@ -57960,7 +58250,7 @@
                   },
                   {
                       "path":  "Data/Object126/Object32.bmd",
-                      "sha256":  "ead884ac1cf0652bd31b2ee6a7f4deb37d72cf63079ae22195cda960a25edcb7",
+                      "sha256":  "c9a482187c376485cc452687cfb6f2345eec2c060a91199fa3576adec07d7038",
                       "size":  1204
                   },
                   {
@@ -57975,7 +58265,7 @@
                   },
                   {
                       "path":  "Data/Object126/Object35.bmd",
-                      "sha256":  "da40077d6bd75f692d60929be546c917675509095c0af62c1dc5aaab1897dcc1",
+                      "sha256":  "fa7f968462456825ced827975bd8d397964e5e4622e385d331aa91f341c7e43a",
                       "size":  1204
                   },
                   {
@@ -58045,7 +58335,7 @@
                   },
                   {
                       "path":  "Data/Object126/Object49.bmd",
-                      "sha256":  "a0a7bef36d5a9aaea8b5fb11610a84c5f0e29698949c01e1e09773992fa36023",
+                      "sha256":  "4ef51a811eb24448b855b21b78002e04319188adafd4af0ac230d21e3791077e",
                       "size":  1204
                   },
                   {
@@ -59170,7 +59460,7 @@
                   },
                   {
                       "path":  "Data/Object127/Object112.bmd",
-                      "sha256":  "ec27481f33f9da1a6675a0c660f9b4f6c6d59233576c74d606992e0c31414e4c",
+                      "sha256":  "d40086990efc63b686ee424188317bfcfb30997b9b9afecc95dc9689def13fab",
                       "size":  1204
                   },
                   {
@@ -59180,22 +59470,22 @@
                   },
                   {
                       "path":  "Data/Object127/Object115.bmd",
-                      "sha256":  "a9bf8b62886612f95932327f4ea9a751d5c4d8c23b721dfa0af2436171c0d535",
+                      "sha256":  "ffd9ee4a72af1d6cdbeab15f11f843cab2f0f99c943deafbfe022983c51806a9",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object116.bmd",
-                      "sha256":  "4f8ca7f59b1e08a5aba1f72a8404d7c18fb09a33439fc2882c5ff2d4af521ebf",
+                      "sha256":  "92fc16088c049db0bca1ba53592910a798be6379509bcf82bc9028e47042a3e2",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object117.bmd",
-                      "sha256":  "e107b65a77495cf489bb2891e333e36db146902e405fe8171e8b92d045e400ab",
+                      "sha256":  "09c7e157aced0cb2f1506a1be8645cb19b3a4ec568a5f8fb8ab4918864d8f219",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object118.bmd",
-                      "sha256":  "dc21b7c757027b07d78014b29ee3eb16f692169ee206cfdb42ddd19a9aceeff0",
+                      "sha256":  "23962c8964069264376bd7cc9d443084133d1881cb8f89abbe00011c2dc675d0",
                       "size":  1204
                   },
                   {
@@ -59210,17 +59500,17 @@
                   },
                   {
                       "path":  "Data/Object127/Object121.bmd",
-                      "sha256":  "d2118fc263fa324c10f086926d9b45587ec807225f56fcee05e22ecd31a84479",
+                      "sha256":  "4284f23cce0f160369872552fcc62219d5aac0f018f66a3e451024a7ac227ab1",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object122.bmd",
-                      "sha256":  "135d15b168c2f523b9dd5b40a2be6b1611b7a7bac588eaf3eb96349649b75b85",
+                      "sha256":  "f1c205de6097518a5ea68487f965c25fe4585711c68ee04fa491aed38ae4f191",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object123.bmd",
-                      "sha256":  "a0b9c3c50e19f806a9515628aa79d68a9e2e696abd86ce3069721f716e7816c5",
+                      "sha256":  "ce2550cf8b89929bc8ffcc0304945b2e0a7729e5c1e1dccde0a9bde59660ab4e",
                       "size":  1204
                   },
                   {
@@ -59380,7 +59670,7 @@
                   },
                   {
                       "path":  "Data/Object127/Object41.bmd",
-                      "sha256":  "9e07a799c6a37d24c4109c371bad95cf21671ab086a2e1b80ca4d74824b87b3f",
+                      "sha256":  "c6d4bc17ee7d38bfdceb5f67fb16dcd2197eb3fea08c950e02850b6f60892f1f",
                       "size":  1204
                   },
                   {
@@ -59405,47 +59695,47 @@
                   },
                   {
                       "path":  "Data/Object127/Object46.bmd",
-                      "sha256":  "aa73474b32e2f907948311f9d434456637018e5aefcda97ce205b574bdcec720",
+                      "sha256":  "bf490b586d5e86c14ed5060890a04e67f90a69733a346f72eef421e6c00840c6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object48.bmd",
-                      "sha256":  "daddc8bcf5f9048e6f40573abfcc7c2fe1493a1bb9f0c3a76456ed33381a8d6d",
+                      "sha256":  "30f0cbeaeb30c689dcd74fa1b4adc4f007086ab805e050bde4546928c396950e",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object49.bmd",
-                      "sha256":  "ff58012d11c18d005c9d24cabdbaa4fdd7d60cc2df6ec08b4d75ab274e264bc1",
+                      "sha256":  "0c1ee92e35a23933d370fb7d1f967129b5cef406e0bd40cef62121affa3c5d09",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object50.bmd",
-                      "sha256":  "182075370aad0a85ca0e44279849d7482919b32463b6abe3d88fd70eaa2620ed",
+                      "sha256":  "b83e3e28d26cb04e11ceb2b3d90872ad3dde8b3d5e390ebbe0d553cd8000b626",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object52.bmd",
-                      "sha256":  "cb320b4fdffe4393f7937fad78ddd28dcca29a80b8efd4fceef276ac7097eab2",
+                      "sha256":  "749b3867ffff48ad51e89d817080d07307393a232829a757632696851291d681",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object54.bmd",
-                      "sha256":  "c2f82cae13383117a39c11606845b7a8cf7cf62bbe3fa26c7f9339f7075d6dd9",
+                      "sha256":  "833c2103453ca10c47008382904db4bcdbf7082ce83a5465230acda40a42e2e2",
                       "size":  2532
                   },
                   {
                       "path":  "Data/Object127/Object55.bmd",
-                      "sha256":  "b3a0f78ff583657cf092d0d63257fcc98ad0f2c8e3bded59c2f967e80f1aa865",
+                      "sha256":  "5e93f6d9dcc340c7685df2d9f74e56bd3da78f1171afac1d1b3c4c5d2255c3f3",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object56.bmd",
-                      "sha256":  "ef1aca023d077f70e627e1fd36d78ef1fed69543f9a2612ce25187dbebad0c51",
+                      "sha256":  "43ab6f47dde39219a8ca209ab0a00ebb8af57c0e65789190d0b261c801da1c3d",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object57.bmd",
-                      "sha256":  "d6bb64ddfc556d64a79846514a9f9470ea34aa83fbd756a7bc45ed766edc0abe",
+                      "sha256":  "92ebe4f9bb88a57ccd01467729fad87215fd5d108424f9af66c44826df2e90bb",
                       "size":  1204
                   },
                   {
@@ -59490,17 +59780,17 @@
                   },
                   {
                       "path":  "Data/Object127/Object66.bmd",
-                      "sha256":  "12c536c0074c500eb6a3a4dd4fc2f50bcb3321323817a57683e032ed976ef5fa",
+                      "sha256":  "2bea1009587244cedc2b20cd1e0f78b4de30eb02b15a9b959360abe7493b5af8",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object67.bmd",
-                      "sha256":  "26d470b5cf822f4241938970a19df8ac732a26810c201a544ebeabd376fc3bc1",
+                      "sha256":  "8600142a0bb3cc5a21e578915f7485bb7f32eb65c078cac89699c25cb67f015b",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object127/Object69.bmd",
-                      "sha256":  "2bb26e60ca1eabf16f474cc292f84ff6eb8007578835410fad7f941e9a2d9b0c",
+                      "sha256":  "5b5b77ba858036717f87abda9df2456ece7044bb988aeecc832fea1d5bcc2a2f",
                       "size":  1204
                   },
                   {
@@ -60385,12 +60675,12 @@
                   },
                   {
                       "path":  "Data/Object128/Object127.bmd",
-                      "sha256":  "d6d3e33b1c9d895c5db4e4e6f1bb0cbd50097aa58c81b986254ba3232a27b769",
+                      "sha256":  "b4aafe1129721538b53c84bf2f6689d7a760e467df918c3b766c73f4292baa13",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object128/Object128.bmd",
-                      "sha256":  "d0e022ac98cf2ce5d065e17f996761ddc5ac62c82e0c41393df5622929eccaed",
+                      "sha256":  "83d3f0ba60602e8305ed3c6b3f6ae8c85c4e1d38cf1926778983f1e5458c625c",
                       "size":  1204
                   },
                   {
@@ -60440,7 +60730,7 @@
                   },
                   {
                       "path":  "Data/Object128/Object137.bmd",
-                      "sha256":  "b737757b461a3d7a6718b47986d34aeb193644a915b5695eb0825aa701d7677e",
+                      "sha256":  "52c8849c574d7d37b8b89d7ac18459335073be69491c7a924234cf74e6e49641",
                       "size":  1204
                   },
                   {
@@ -60475,12 +60765,12 @@
                   },
                   {
                       "path":  "Data/Object128/Object143.bmd",
-                      "sha256":  "18434f955dc02902f2d08462bc29eb917ff703ea0e50a325070026a997c1a4b6",
+                      "sha256":  "155e026fc6312a5671528e292e452cd17993776ec7717c13e71d81b8e79983c2",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object128/Object144.bmd",
-                      "sha256":  "8f4e04f82b37c1e1d0eefa4480eb0bf028541d92860aa440346955dfe90b0f22",
+                      "sha256":  "07a5647d2e3a648ae08b94dd6d7e51153c1e0a228bf03833f8e999b158b427fc",
                       "size":  1204
                   },
                   {
@@ -60495,12 +60785,12 @@
                   },
                   {
                       "path":  "Data/Object128/Object147.bmd",
-                      "sha256":  "f30772c2a296b9079890826193d316363a30d00cb588905d1b4c598cbed6447b",
+                      "sha256":  "eaa471df6408914d23209f95d6bdd5debe3e2120aa71b2a195cc044f84d5ca94",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object128/Object148.bmd",
-                      "sha256":  "0efefece2322092896cf907ed8ffccb1b055816d8bc7e84e57e686f312eb0adc",
+                      "sha256":  "3221ba59c65af933933a717329791b47b4d0941ee51222fc04bab2037122e5ad",
                       "size":  1204
                   },
                   {
@@ -60935,7 +61225,7 @@
                   },
                   {
                       "path":  "Data/Object128/Object89.bmd",
-                      "sha256":  "cbc200bd1889f119bba5053115b0f398f56e413249ea31399581fc380b0648c7",
+                      "sha256":  "465cd25e629efe3027f1bded7452c75a778038d9517680d5ae76d2e013067f5c",
                       "size":  1204
                   },
                   {
@@ -61820,7 +62110,7 @@
                   },
                   {
                       "path":  "Data/Object130/Object101.bmd",
-                      "sha256":  "a50739ad29ade008ccfc449a445f2c139dd2e8ddc28b732117ed9c695eb7230f",
+                      "sha256":  "26f3a1c293d5f3a9f0ca91b195ab758761f768b61a5315939f746e9cfb5150fc",
                       "size":  1204
                   },
                   {
@@ -62100,12 +62390,12 @@
                   },
                   {
                       "path":  "Data/Object130/Object82.bmd",
-                      "sha256":  "8344ebe9f6b3d74ca0d30798968ac32347fb84f50d005e2da69f3ff60637154c",
+                      "sha256":  "d213f0aa571ebf9f7a0784402ec9576f3888fcad8699f5528264ba3270c8c818",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object130/Object83.bmd",
-                      "sha256":  "b76f1e4e80e9c06120f7d3292a7c6f734f2a6a9cb53627a29bdde000b0fbceae",
+                      "sha256":  "0fb17c7b132c06e5300d4249a8b8fd6b4b60b07322f104522c8c33343cb56300",
                       "size":  1204
                   },
                   {
@@ -62160,7 +62450,7 @@
                   },
                   {
                       "path":  "Data/Object130/Object96.bmd",
-                      "sha256":  "a2944c09cb174bce7e51948fed075f11751a42671f8448c52f7e4af1d0136592",
+                      "sha256":  "5e1aa6ceb4a24ddb83c28a36b9b3ce1a04643a0ae00b9814036748059056193f",
                       "size":  1204
                   },
                   {
@@ -62625,52 +62915,52 @@
                   },
                   {
                       "path":  "Data/Object131/Object01.bmd",
-                      "sha256":  "37d888779121ad7c600e5cdd19a36df98c07b01273b11f710ea4d32b8d433a56",
+                      "sha256":  "4a1b8c4c0e3ece36edbb40975fff6b118b9d93d16a87537585027d7c33459c66",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object02.bmd",
-                      "sha256":  "3ccd168ba3dd6c8da4596f9cad1eb2587b33cfba796122f306894cc23d352e5f",
+                      "sha256":  "beeb3cb70ef68d99d04ad957915406979b4bc42c4964780d97d0118881eddccc",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object03.bmd",
-                      "sha256":  "6ff7457e531864d07b58f946099cea82280d363b0dc200d8dd62a777ce321dd3",
+                      "sha256":  "723191e7a95eb22b15f4b0fc64febfd8275388528da73ac6b1210f14d92eb1c4",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object04.bmd",
-                      "sha256":  "f2770f3c4594d5b18162f83eaedf041e579696e7f6a537e1a5bd9ba25b75cee3",
+                      "sha256":  "dd55407b5d3e484413e4202c343390cd985da3c5790319dae34f51ba3314edb9",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object05.bmd",
-                      "sha256":  "08189a5e25261350124ceb3fdf22eeda38d816f291e9245e19e7a9cabca725c7",
+                      "sha256":  "76498b7fd9f5a40ab108280e6b8c29ae0b616d1ecfb33fda4d3ee01e3426abe6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object06.bmd",
-                      "sha256":  "23017a49b99423a63d86ce88e5a4c4cdd5fafa9d0b4b49b962e92ebd010fb3df",
+                      "sha256":  "ef4dd40a891f01f2fd21a887fbb2db1b67e3e11e6b263fd8d57dbfc46a4371e6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object07.bmd",
-                      "sha256":  "e73473e7c68fe629a07babf7c69300e09d7aa41926a339fdb0314f831ad0a45b",
+                      "sha256":  "cb77d17aaf3ca129765ee3cb3c23dc6162b95050e58f50dda491babc816cba13",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object08.bmd",
-                      "sha256":  "fa14f57fa74a4fd65e5d80201f41f527f477aaecabe33f71afe9ed1a16034b89",
+                      "sha256":  "257d212ec0b8f07e7196964cb29b0ec7130efac2751dbf5f780ce615677a6fa2",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object09.bmd",
-                      "sha256":  "bfb90e336b24a4ecab26111585f4d89db690b9164d3866f338ecb29a7f900978",
+                      "sha256":  "a5c591c64a28c78b4772d7849d4575ee536124479e27e234579714d360bae91f",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object10.bmd",
-                      "sha256":  "167b98d7e01c129e627f3aeb9c45c09ee83ce3c8c4993673cfb59b456b9ce7a1",
+                      "sha256":  "34f49204caf2edc6d7d7e59726ab8d63e0b558c57479549b046c183c85a3439b",
                       "size":  1204
                   },
                   {
@@ -62680,12 +62970,12 @@
                   },
                   {
                       "path":  "Data/Object131/Object101.bmd",
-                      "sha256":  "bccff57450da3385998b6d910dbededf4536bf5208357181f36dde59eeed1267",
+                      "sha256":  "f67bd6dddafe747dcf710a96ce0e6c0cedc4210f525c6c6bb1a676c16bcbe037",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object102.bmd",
-                      "sha256":  "6af4189e3a2c5e36d617fe43797f801dda10674919d7ab7ef2783246516bed6d",
+                      "sha256":  "79d1bc73fa63039035a83be0babb29a60b2663fc1a5a94d16175f98f1a03b14d",
                       "size":  1204
                   },
                   {
@@ -62755,12 +63045,12 @@
                   },
                   {
                       "path":  "Data/Object131/Object115.bmd",
-                      "sha256":  "e7081c2f8a65a2ecf833959612e8f428c643d5fb540d9ea4fbe8d3c53763efb0",
+                      "sha256":  "4e7a09d1a410b6bccd7a991c35079fe42f349e46f653c01a7177c864acef3620",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object116.bmd",
-                      "sha256":  "5935985ec4113b619176b8425b041028485c0b56e406b46558b0f9825a6a18b2",
+                      "sha256":  "7fe8cbc373421de1d6a6b3c9d182bd2d085df2da667acdc07d2ee34718ca567a",
                       "size":  1204
                   },
                   {
@@ -62775,7 +63065,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object119.bmd",
-                      "sha256":  "607d223412a15dbe63667a8ca381c5aceaad786b5dcae8684abb0dee43d97cb8",
+                      "sha256":  "11892d109dc756b3a47b7d2dfe0084e61df39f6973e7ef05925200bae8b0152a",
                       "size":  1204
                   },
                   {
@@ -62785,7 +63075,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object120.bmd",
-                      "sha256":  "fc51a18cbaab00297ff2627fc66dcd483e514d9a28b9d568f7b3555b524f88c0",
+                      "sha256":  "28ba4427b369df264b53d0935e781e318eed5ae9692f395b6a24547036a1fd61",
                       "size":  1204
                   },
                   {
@@ -62815,12 +63105,12 @@
                   },
                   {
                       "path":  "Data/Object131/Object126.bmd",
-                      "sha256":  "0e963dc8421e6eae14922993510d2716c71c0b2ad179c6e70172e6bed001cd3c",
+                      "sha256":  "43253bf4a9516f2a83529e5f9fcb2bc49931b0778f30377801ef5db8cd2540af",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object127.bmd",
-                      "sha256":  "535beca6195890d0b19be67cbdcd6be5315a9e59b8b271dec566dd7a0c291523",
+                      "sha256":  "5b31e685247af97f8d86a263c71f4a029f9c8b0eaa3c7dc816c2335f2196f346",
                       "size":  1204
                   },
                   {
@@ -63275,7 +63565,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object71.bmd",
-                      "sha256":  "9d36c1c1527ef3a6355e54a19006b2aa961a5e32e9eedb1f1123ea58c05f15b8",
+                      "sha256":  "6733179b69654ee5aaf2c453a7ba2b5e8e312b746379a9d134e1936f0c308c38",
                       "size":  1204
                   },
                   {
@@ -63310,7 +63600,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object78.bmd",
-                      "sha256":  "7cdc202c1e70c3c3fc9fd6836491c2559ceb40d0bd6fd189c528522016afb20a",
+                      "sha256":  "4e41db63fcce0a64788e1a153d6c18cc9c79e9d7eef7ef9b25cd7299beaac968",
                       "size":  1204
                   },
                   {
@@ -63330,7 +63620,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object82.bmd",
-                      "sha256":  "e9da2649763f2848e5b150a646a01cbe77dd339c792bf1edc96b7ee2c0a0da32",
+                      "sha256":  "f07f4235b332ed8cfb40e6dad72ce969287d2cf5361d5cf7a365e6b2546db183",
                       "size":  1204
                   },
                   {
@@ -63345,12 +63635,12 @@
                   },
                   {
                       "path":  "Data/Object131/Object85.bmd",
-                      "sha256":  "7219ba38e7448cea9efa891469b3f03f13afba43befb17f814719132b07f3247",
+                      "sha256":  "d73b688b0206600345ab47ced0a9a8dc93b3d078ec8a887a168578c6e6727d05",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object86.bmd",
-                      "sha256":  "1bb1ba1917d61be8b91584e88c98d5a7a6d3027ed9a7eec947ad1ec4c63a594b",
+                      "sha256":  "dbf47752601747c7b227f0b2e253db85d4786844ff9b4655ba29a2d4698e2df3",
                       "size":  1204
                   },
                   {
@@ -63360,12 +63650,12 @@
                   },
                   {
                       "path":  "Data/Object131/Object88.bmd",
-                      "sha256":  "75f580a14de30ea57d0ecd455e666dca35661bd0af0bae9524d2ed2c20093f85",
+                      "sha256":  "1ee0eeecc9339b4befb5b0a1b847213907914f554829d7c86179f53287b6239a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object131/Object89.bmd",
-                      "sha256":  "d0facd89a63cd840c2049c38ea885055d2f05c0eccf4a460539f828eaed53bc5",
+                      "sha256":  "fa24f9d3619067d172f8e78b3d6e9aad85e18bd18a277b07a1918d7780d0d16b",
                       "size":  1204
                   },
                   {
@@ -63410,7 +63700,7 @@
                   },
                   {
                       "path":  "Data/Object131/Object98.bmd",
-                      "sha256":  "c5b2a063c50089521bde0b3f1686081329560bb10874f047d11ba4fa7a3e01ac",
+                      "sha256":  "1017bcefd58e082fc53340279402f0abeee7f1b70498ed43618a8497b9c8a035",
                       "size":  1204
                   },
                   {
@@ -64690,12 +64980,12 @@
                   },
                   {
                       "path":  "Data/Object132/Object08.bmd",
-                      "sha256":  "e6bf037763a0d7f9543140a080c05c4de078dc013ab8ecd4a4ed0b2ef78425c2",
+                      "sha256":  "ff78c1c7aa44113b1d646de301aad4e44f2645062b3f624f28b8750eafa908ee",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object132/Object09.bmd",
-                      "sha256":  "7f1df42a774e99bb0bf702039a47e0f0ba2474c8333ae6ad9d97ee39b1ba5674",
+                      "sha256":  "8af2941fc6dc47bd5fb312da1f6cd8e2bb89acb605ee27293152df846d7404f0",
                       "size":  1204
                   },
                   {
@@ -64770,7 +65060,7 @@
                   },
                   {
                       "path":  "Data/Object132/Object112.bmd",
-                      "sha256":  "edc1860dc63f5f379d52fa1e90d0af4df71fba8ab6bd1b9dd16ba98c6c5baba2",
+                      "sha256":  "293d406cd3413e4c87efb0a791832d9042b60868353d2450e0f45c38dd8764e2",
                       "size":  1204
                   },
                   {
@@ -64785,12 +65075,12 @@
                   },
                   {
                       "path":  "Data/Object132/Object115.bmd",
-                      "sha256":  "b9331b1fec3932d71bf79aafbcb4b2d57fe3229c22f276ad59a698be0b7c33b3",
+                      "sha256":  "b00b208e94db34ee510f7ab9738beceb45f08188b64033059eb6eb1c63814ed8",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object132/Object117.bmd",
-                      "sha256":  "16187cb9c9a58f4e2f7c79a11a1df6dfc505e3eb1b83904d268888e7f7c95b5c",
+                      "sha256":  "d4563303e685fab206ceddc8994a9801cdff6cb927beeac1087a0fc99f4dcf9b",
                       "size":  1204
                   },
                   {
@@ -64800,7 +65090,7 @@
                   },
                   {
                       "path":  "Data/Object132/Object119.bmd",
-                      "sha256":  "86a67f6178763a35d3d8ae0def49dabc5d3ca9b14b15044be92c7ee3f85d7d8f",
+                      "sha256":  "61d436fe7edee7e83a74e5d1a18d2b80f6ec58523b88731bd7e2d83b3470e5bc",
                       "size":  1204
                   },
                   {
@@ -66530,7 +66820,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object102.bmd",
-                      "sha256":  "75cdaad5a2445ea0117b4df95df6fa6502a6aecdab1cc7686c7b57e96ac771bd",
+                      "sha256":  "bdcdf1e8533153157f43fa226c974f4ff2fcd6745f65937d6ab008523548ad1f",
                       "size":  1780
                   },
                   {
@@ -66540,7 +66830,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object104.bmd",
-                      "sha256":  "abbde64ec54de9be82862c6fe0a936dde6f2d75ca85e63787d538a256a78026a",
+                      "sha256":  "8c77f1f0bb59cd70493a4747b41459e4e15c9c3412950f8d2f9f514546e6e930",
                       "size":  1204
                   },
                   {
@@ -66780,7 +67070,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object149.bmd",
-                      "sha256":  "227d9113cdee3542828af6d41e06b8120c42da74146520144bae6512e9bd1a61",
+                      "sha256":  "25fae6263326b8d81fe055dbb8f12d18217058f1c19fca9d566b1c3d0892afc4",
                       "size":  1780
                   },
                   {
@@ -66960,7 +67250,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object42.bmd",
-                      "sha256":  "280a50fab1e194fb43c67b8620b4219e6b29d72bcb17dca7b438f8e36ae88b9f",
+                      "sha256":  "2898c30c377ddadb494a8ff1e0732e5a3cdcd40e4fe424950585bf28573a3fc5",
                       "size":  1204
                   },
                   {
@@ -66985,7 +67275,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object47.bmd",
-                      "sha256":  "c7dbb12571d96bb096dff4b50f56f75d1f19161c2ceeb5364c53e7c531a8270c",
+                      "sha256":  "86af1a4fbc66caeaee7fb41a923d4ad3ad4aec378985651d92f9f2f5ab5f70a1",
                       "size":  1204
                   },
                   {
@@ -66995,7 +67285,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object49.bmd",
-                      "sha256":  "a0c58de702656d3b6757a52b0f1a9b650281c707e47d27309891a2042b6a739d",
+                      "sha256":  "048f3b161ffc52a154302300003547c8eae4261e7ad751d9ce969c992078b1b9",
                       "size":  1204
                   },
                   {
@@ -67015,7 +67305,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object53.bmd",
-                      "sha256":  "db4f800abf02b10301f5d0d2e3668ae21c411085790db09e02939e5eed3d135a",
+                      "sha256":  "abc505beac78833ada045f9c0f630cead19018f2e7e05740325438aaf7e2b642",
                       "size":  1204
                   },
                   {
@@ -67045,7 +67335,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object59.bmd",
-                      "sha256":  "357b21678d74831a2f5c655bd68d2bd0a47489aba202c7e3c1a1e96a65dcbbf4",
+                      "sha256":  "a7edacfad8445976638234cedab271b2a7b039ab8c9fc3507fd27a6e25783d5c",
                       "size":  1204
                   },
                   {
@@ -67065,7 +67355,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object63.bmd",
-                      "sha256":  "a151ef865b1c2bea421557c43ee60a91ffe0d6e9e467754117a770684f96ac33",
+                      "sha256":  "b69ccd9edd3f4ce33f39c6a02e93d4c90ca0c54c0f645f957cd7706d87fa4943",
                       "size":  1204
                   },
                   {
@@ -67155,7 +67445,7 @@
                   },
                   {
                       "path":  "Data/Object133/Object81.bmd",
-                      "sha256":  "5d8e60bf38b25f9b6eb999e3462ad0cab315ed0f9406f7cc57b6229a2b6a37ad",
+                      "sha256":  "b56427a8329d3847d48372f2c77d969bebac1af0f2713bcddad695a6b7eb2bd2",
                       "size":  1204
                   },
                   {
@@ -67165,12 +67455,12 @@
                   },
                   {
                       "path":  "Data/Object133/Object83.bmd",
-                      "sha256":  "a90112350f73ec9d92725d8ea63e7945c240e21ad75e0ae926887e5cf448fffa",
+                      "sha256":  "6ed62c6783ddae11ee01d8f62c26be30b16c80d9c8702298830f91b199699e2b",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object133/Object84.bmd",
-                      "sha256":  "b6ecd5be89e3de10d3c81bb32b638acb74ae64a5dfc43abff814894563a855e3",
+                      "sha256":  "8c77f1f0bb59cd70493a4747b41459e4e15c9c3412950f8d2f9f514546e6e930",
                       "size":  1204
                   },
                   {
@@ -68135,17 +68425,17 @@
                   },
                   {
                       "path":  "Data/Object134/Object01.bmd",
-                      "sha256":  "f4938806b848ade9824f0194785c30e5861b0bfbf0cf320ef73d2c3f220a5a95",
+                      "sha256":  "321e84fb9f035947197d258ee6250b57aaf5484b257e62b5cbad62241dc5bd9e",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object02.bmd",
-                      "sha256":  "7e60813ad00570d3860e5a57d0acd2c36792b77b0dfadfab09ff42f5cdb1eb78",
+                      "sha256":  "7a29cc8dcbcf2861eb26e5b9dc35bab2555e285aa1a4ddc41471cb7254ace66f",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object03.bmd",
-                      "sha256":  "543a4f827301d60399fcaa38120d88032008e1b0726eeffd3754bff3ff5ac4f6",
+                      "sha256":  "4a8aabfe7957dd50a0567af49480a24b30fdae687b9566be51e7948c5d753802",
                       "size":  1204
                   },
                   {
@@ -68160,7 +68450,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object06.bmd",
-                      "sha256":  "cb0df3904c0ca2daa0a25d907c4d89cac2a30bc843c27983ac6474131e4b9eeb",
+                      "sha256":  "debba9af5eb935442b82638c776a62de77f0359f0ee145c484895b240eec81bc",
                       "size":  1204
                   },
                   {
@@ -68180,7 +68470,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object10.bmd",
-                      "sha256":  "5f513e81507c9bd22ddbc86975abdfce68aef9e6220d602cd089c5d6586f1b11",
+                      "sha256":  "568c707af487c85348398f2a4be74fca21951d232107931f03dc47a605d45410",
                       "size":  1204
                   },
                   {
@@ -68195,7 +68485,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object102.bmd",
-                      "sha256":  "e0af11af0b5c8743c5d46e2b2b5b81fa844f7c72e6dc07d68592e5c652bf4b7d",
+                      "sha256":  "067b807000ec1e4701e1840e209be4e196ee5c9e80199711492991258dbd8200",
                       "size":  1204
                   },
                   {
@@ -68280,7 +68570,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object118.bmd",
-                      "sha256":  "693399d35ee73d87d1f61b33faae3f2fb521f567ea2b2a600dd4628b88a6e661",
+                      "sha256":  "47d351be1bfda08d251f0b598427fbc6bb28c229ef7129278485ef51440216ec",
                       "size":  1204
                   },
                   {
@@ -68345,7 +68635,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object13.bmd",
-                      "sha256":  "567c35e9fecc1519b8f6906dea122993b14aec62dec1b95df3710c6c0d4345e4",
+                      "sha256":  "c8c0f624ea05c91ecd3c06588f7bfce8641c4d7d247f536234ab073e0e7173ac",
                       "size":  1204
                   },
                   {
@@ -68460,12 +68750,12 @@
                   },
                   {
                       "path":  "Data/Object134/Object150.bmd",
-                      "sha256":  "a93829ec26c06e5e87e49a48288dece5cc57172c6c0f7d6a6377f4744b98a5f3",
+                      "sha256":  "9b75b9ddd9ed4748891f75b5c24ab1b61f986764f36d82ba94f23a652474bce6",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object151.bmd",
-                      "sha256":  "9f34f654179f75efaf040ffe49a8b8d2ec87d63f9c9071bb7c4d3c2caa8ac23f",
+                      "sha256":  "90ea92733f886516c25e7b611abc2d6cefc0e4f3d9185c59db44956beaeeed72",
                       "size":  1204
                   },
                   {
@@ -68475,7 +68765,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object153.bmd",
-                      "sha256":  "8fa5d3ee3cd48f702acf84a7c4192c2241a6335da7d933dd5e184aa21cb65df6",
+                      "sha256":  "1c0857017fb192887836c64ec0e646f41bd535d344126dbea8dc424502667b81",
                       "size":  1204
                   },
                   {
@@ -68485,27 +68775,27 @@
                   },
                   {
                       "path":  "Data/Object134/Object155.bmd",
-                      "sha256":  "0b6d68b692eb9946fec0e434dc4738cdd011c8dbd23d44010cd4aed9132ea9bb",
+                      "sha256":  "5658583bc1872bd5bc86b86c35168b0171a9d69bbde3560de39eb63239684e34",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object156.bmd",
-                      "sha256":  "3de56e3a6da072248af25b9027c9cdf8172f24380f5cc441d5de9246957a46b2",
+                      "sha256":  "684dd81d96b39d826fa19eac1f6887f332b558565dd17aa9d3d5440ba8cc1ac1",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object157.bmd",
-                      "sha256":  "7cb00b934183f7c8c60f5952c605dbcb786688a4e5f1b6ceaed1c3ed7ebd49af",
+                      "sha256":  "6041f418fd08f68cc6cdddd82fa2f7a409cb68315e2d24cff75a657fa4db97a8",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object158.bmd",
-                      "sha256":  "9fa7ee2b4974600d842c5e5b197eebf2a89e3b82f0b8318ec4595a158f0bb3ba",
+                      "sha256":  "348390a3c3736c9a914cf10dfa845dc66b04f1534776f5f3520fb6bb2b2f633d",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object159.bmd",
-                      "sha256":  "9b43b3a0cff01eeed8f99d80fe17200744b8adc4b18edacbed841472ce05d82f",
+                      "sha256":  "bb2d19c92c1c469663b486cd2345945859849b750d2171dfe85fad25a412bfba",
                       "size":  1204
                   },
                   {
@@ -68515,7 +68805,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object160.bmd",
-                      "sha256":  "dd37d83e15964e2bec2859e91952914b68de99a0e65e296acbacfc5e6c87294d",
+                      "sha256":  "142bb3242450d8f02647b127ae6df30f706bc141eccf795791ee991f9065e88c",
                       "size":  1204
                   },
                   {
@@ -68535,12 +68825,12 @@
                   },
                   {
                       "path":  "Data/Object134/Object20.bmd",
-                      "sha256":  "205b05f1ae2232079ec497787dda060998c06fa38ef87f8fde9d8eaf0488b717",
+                      "sha256":  "e357b6936246a996458b366a1bc6b6ffdd2ff6b9ada04e040d2f98f2c8043066",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object21.bmd",
-                      "sha256":  "2929af728f6d632eed6e47108542cee1e7bb61946abf8b538d7b4bd9d92b0419",
+                      "sha256":  "794424115a401034ce5dbe38df0a43295e1eddb9a0113393af887d12136f4633",
                       "size":  1204
                   },
                   {
@@ -68640,12 +68930,12 @@
                   },
                   {
                       "path":  "Data/Object134/Object41.bmd",
-                      "sha256":  "4e018b73510701b7fc844a220c5bd7a90e5be9bd9bb904d7148dfa01fffd7019",
+                      "sha256":  "45250de65b8397b3e294546a942ba4c6eccb30bb2c1c40e027f5c57ceeb80ef3",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object42.bmd",
-                      "sha256":  "4b6a0e5a0ce711270266cf7ceb0170ad873c8f2c33a9e108878db493a0be0c1a",
+                      "sha256":  "338d881f6575c362e57a94297153ae51cf962d6bcc4ce983dd8b7545470e9564",
                       "size":  1204
                   },
                   {
@@ -68685,22 +68975,22 @@
                   },
                   {
                       "path":  "Data/Object134/Object50.bmd",
-                      "sha256":  "ec3d73f84a1811cede25c3558ef9b7f325449a074c53562f14d1ce0b65fb7b2f",
+                      "sha256":  "512cadeffa987c68676e1e27d21d29dcaddceaeebc94a4086f81b788629b9af4",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object51.bmd",
-                      "sha256":  "acfd99a3028b6af41e2d26fcd83114980f33b0401e430b6e7ccfb6706be81859",
+                      "sha256":  "277ef9f3e0967695577ff08f8bdb0ed9e69f161be3182ab8d7edf4a6dc6c7a4a",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object52.bmd",
-                      "sha256":  "d0edda2a236005bf0b8b8fe781ef9c2877aafb841d71421fe322bc0d5cb1ac67",
+                      "sha256":  "6d7eedf726ff0713334412bea5da40070f0a542084755cdd0f2698fa1bbe6587",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object53.bmd",
-                      "sha256":  "0ac7430b58b7ed707969ebcfc1956b860125f94cb2b472b5cd2ce70f614082f9",
+                      "sha256":  "6ba652685d060771915a88d135c66928a0827ff4296a823ced2d3072b59289db",
                       "size":  1204
                   },
                   {
@@ -68720,7 +69010,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object57.bmd",
-                      "sha256":  "2b5ae40601e0b5b679bf12fff5a40828203891a48e8b52f080d87c4358db6686",
+                      "sha256":  "baf181daec14e2a2cea12d13e575cca20e837f57d8e74585fba2e5ac013c324b",
                       "size":  1204
                   },
                   {
@@ -68740,17 +69030,17 @@
                   },
                   {
                       "path":  "Data/Object134/Object61.bmd",
-                      "sha256":  "11243be206ce1540b03158a2f9d3a99431f693a13daa8e5672d8a7301519fedf",
+                      "sha256":  "87ceeb5ddf0ffa53b528a44c0a867b8fa6e42d055b544c16db5f268760211cdb",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object62.bmd",
-                      "sha256":  "c4b4988e1c44bc19a33e9a958d4ea44a2cd0f9998f9db78b49c0b23946b79acd",
+                      "sha256":  "5537127911202b4b1fba7186ea6d131afc78c4b0f9762082a599dadd00945e4b",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object63.bmd",
-                      "sha256":  "677c3bddd92952b0deac7d81760a0e941f0ac1db88ecead30e7e92238d7c8513",
+                      "sha256":  "a84b9b96570b2c1c933e16a2e549533ebd198a2f27ba706db2a69f4c872519c5",
                       "size":  1204
                   },
                   {
@@ -68765,7 +69055,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object66.bmd",
-                      "sha256":  "0b1ac45033dd364431dc54ca7840d68cad694938a3ecf89f21279c2d8bad7fa7",
+                      "sha256":  "4904174233583d958a091ce29c83cd86b015d640ec33d8b4df1fb1565d8cf752",
                       "size":  1204
                   },
                   {
@@ -68900,7 +69190,7 @@
                   },
                   {
                       "path":  "Data/Object134/Object93.bmd",
-                      "sha256":  "b06ffcab1ae6c4a68e1fd537c96f1fe3c0707e14d4dafc0fa0964baed3bb280c",
+                      "sha256":  "14f97366dcd0c994c78dd045d981651b582b8c5c6112807d0a04dc5c28946136",
                       "size":  1204
                   },
                   {
@@ -68915,17 +69205,17 @@
                   },
                   {
                       "path":  "Data/Object134/Object96.bmd",
-                      "sha256":  "2305ec073d75f8c01347dfc32b80e94d72d9a834f777787f8a5b6cb944c358c9",
+                      "sha256":  "769821da340fcb37e12777f5928ba0ad7da296c8b1274369f3291823d5219676",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object97.bmd",
-                      "sha256":  "24cb09c80a3e1cf482ee15453ea915e795691a1cd656444c89fe534190036834",
+                      "sha256":  "b8b23eb96548ff9387d9032c1907f0259f063cda910fefac0d5892820cc61896",
                       "size":  1204
                   },
                   {
                       "path":  "Data/Object134/Object98.bmd",
-                      "sha256":  "4c872d2253af93b34c777025373abf9557b71ec7a7dc6f23fc1105b8020e7201",
+                      "sha256":  "e1a482d63a5c2e7b8b5253e6c0a05a3cbb60485045e1cab52c226f60cc179dcb",
                       "size":  1204
                   },
                   {
@@ -70260,7 +70550,7 @@
                   },
                   {
                       "path":  "Data/Object135/Object116.bmd",
-                      "sha256":  "6b36b3d9c82928972db0f751564fda20467c46c35d4c962fc98706ad8e852934",
+                      "sha256":  "40f8638e49a2d8854d463b27eddc34310506828cb8630605f3fc1ba82d9f79bc",
                       "size":  1204
                   },
                   {
@@ -133710,13 +134000,13 @@
                   },
                   {
                       "path":  "Data/UniqueMods_Eng.txt",
-                      "sha256":  "652ebcae08c33019dd55d67b0606990f3c79af803004c516ca5d144a4971296d",
-                      "size":  15129
+                      "sha256":  "4e5b008a4d36a8379db751d26709ec178d05c50e9947315cb79b832519eb1ded",
+                      "size":  15224
                   },
                   {
                       "path":  "Data/UniqueMods_Spn.txt",
-                      "sha256":  "d9fa8feb720c4f827e4ea77aa9a1512b8a920a807182914a90a88b934c94f5b0",
-                      "size":  15719
+                      "sha256":  "bd54e7cfc99254970c2d80045d4a1ff314fc68212b7ec6058e42cb966edd9f82",
+                      "size":  15832
                   },
                   {
                       "path":  "Data/upscaled.txt",
@@ -136650,7 +136940,7 @@
                   },
                   {
                       "path":  "Data/World119/EncTerrain119.obj",
-                      "sha256":  "2a155a6ad2d36ad0c5386128d501ceca8b5702d5f570f6df208f32fcc8f271f2",
+                      "sha256":  "28f2e4a6e6b2671f58b7d832d33002bed8df0fa6deb8cb2d7f1f7b98800532c4",
                       "size":  117124
                   },
                   {
@@ -136885,7 +137175,7 @@
                   },
                   {
                       "path":  "Data/World120/EncTerrain120.obj",
-                      "sha256":  "0bd04f4e779451fb7b96cfb5f39eaea5b8c11af334f75b5f287ac974088eec85",
+                      "sha256":  "ae117fae64990dd0d745ae67efb4fcf64413dedea7b78c600df44d0a08ced217",
                       "size":  176194
                   },
                   {
@@ -149690,13 +149980,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "4c14867ed1784ad7d7fa41d4f20b765bb45edeb8f7f88fc908af72c31ffa9ceb",
-                      "size":  4213736
+                      "sha256":  "075c9672c15020e4e873190de9e08ae78154cab16546a5afc1f89adefc43cf1b",
+                      "size":  4199912
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "f6ea376169c83727d8179c0eaf928f38ba13e19edf9ab01d79558e0f55e313b8",
-                      "size":  17729512
+                      "sha256":  "95c442fdd963cd9a05de704a0d77b0f3ea96f255f747ae33c7ebc370644fba3f",
+                      "size":  17810920
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -149824,7 +150114,7 @@
                       "size":  124768
                   }
               ],
-    "launcherUrl":  "https://files.mu-horizon.com/launcher/1.15.19/MUHorizon.Launcher.exe",
+    "launcherUrl":  "https://files.mu-horizon.com/launcher/1.15.15/MUHorizon.Launcher.exe",
     "variants":  [
                      {
                          "key":  "hires",
@@ -158644,13 +158934,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "f13c3c6cadd3aa810250890d9b2ab6e26c90c6dd603e1c4a209b461cf186b65b",
-                                           "size":  4932584
+                                           "sha256":  "1115400ef1b8fabd2c270e48ea32f44fd15631e6f0f3725605c01ea0e2bff554",
+                                           "size":  4916712
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "c46a6b20e4fdf7849bacd54175fa4f0910206c38f3a9665b9bb8990ceced8b85",
-                                           "size":  20224488
+                                           "sha256":  "17d52201150f0062ed54b8a5ccac0e0eaf7d983f3ada881006b7b07dfbe1ef37",
+                                           "size":  20320232
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -158683,9 +158973,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/d7674f4da29f80ac84d222ed9da8470f942cfdcd02435fd9eb2450d3a1c1fe4b.zip",
-                     "sha256":  "d7674f4da29f80ac84d222ed9da8470f942cfdcd02435fd9eb2450d3a1c1fe4b",
-                     "size":  353350010,
+                     "url":  "https://files.mu-horizon.com/zips/fbcd443439f31d0d0542b9fc397d8811a7260e1bebb45d5660c5c0451ff843b2.zip",
+                     "sha256":  "fbcd443439f31d0d0542b9fc397d8811a7260e1bebb45d5660c5c0451ff843b2",
+                     "size":  14775677,
                      "urls":  [
 
                               ]
