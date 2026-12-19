@@ -1,17 +1,17 @@
 {
     "generation":  1,
-    "patch":  91,
+    "patch":  92,
     "minLauncherVersion":  "1.15.7",
-    "releasedAt":  "2026-12-19T19:15:44.0792811Z",
-    "notes":  "Upgrade patch 91",
+    "releasedAt":  "2026-12-19T21:26:34.5814098Z",
+    "notes":  "Upgrade patch 92",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/511f0dbdbd32a81a1a404a2611c40b6c7622166dfbaa28b2982b78aefa575f66.zip",
-                    "sha256":  "511f0dbdbd32a81a1a404a2611c40b6c7622166dfbaa28b2982b78aefa575f66",
-                    "size":  2227051367,
+                    "url":  "https://files.mu-horizon.com/zips/e699ec199219f1c92364e2c818e5eb61af8e6b823e439219a5f836969662ad5e.zip",
+                    "sha256":  "e699ec199219f1c92364e2c818e5eb61af8e6b823e439219a5f836969662ad5e",
+                    "size":  2227053159,
                     "urls":  [
 
                              ]
@@ -136235,7 +136235,7 @@
                   },
                   {
                       "path":  "Data/World108/EncTerrain108.map",
-                      "sha256":  "d4db205f2b701219f8806c13a93f4355a4d56a8eb7bc312bd9604da32e1c0c86",
+                      "sha256":  "fd3337335ee3eb969755d9b36d7eda80e7729ea38e035a5d3d70678dca026d42",
                       "size":  196610
                   },
                   {
@@ -136415,7 +136415,7 @@
                   },
                   {
                       "path":  "Data/World109/EncTerrain109.map",
-                      "sha256":  "e3e4039561183a4e6dd528c91af4f1fbeeca60109ab98cb40cf434d0d64057d7",
+                      "sha256":  "335fb7ffbc70bf9bf09fc917688a032e329503fdf996d91d778cbea112e08311",
                       "size":  196610
                   },
                   {
@@ -136660,7 +136660,7 @@
                   },
                   {
                       "path":  "Data/World110/EncTerrain110.map",
-                      "sha256":  "2b718c089a22938dd7b6c400a38c1f2175553e5d472bfb8a3231333d099888e5",
+                      "sha256":  "4ba9f69750fce211082e8aa74e0e249b3fb2242cd8f0b1a5cad6d1f774ad89bf",
                       "size":  196610
                   },
                   {
@@ -136840,7 +136840,7 @@
                   },
                   {
                       "path":  "Data/World112/EncTerrain112.map",
-                      "sha256":  "a669ffb9b43aee3601b11bfc078b4de6bcb6f96b48619fa176997101d5e6e56d",
+                      "sha256":  "e0db572576c35aaf692ae52965263aa9d986db734fdfdd52a9e9991fa1d909e9",
                       "size":  196610
                   },
                   {
@@ -137030,7 +137030,7 @@
                   },
                   {
                       "path":  "Data/World113/EncTerrain113.map",
-                      "sha256":  "67afbf88cd6d5ceb85f56b158c6e9516319f2de052721cda08809fb46e544774",
+                      "sha256":  "3e79114d4b0b4a5cdc53136df16414e81b1f1e4a672718a15d725f0904323dee",
                       "size":  196610
                   },
                   {
@@ -137295,7 +137295,7 @@
                   },
                   {
                       "path":  "Data/World115/EncTerrain115.map",
-                      "sha256":  "be5924d5df5d00a81ca88e3c270a1651567f74d05d3b74c0bc19cca117f3850a",
+                      "sha256":  "1bc7b2a4a7b89d6e6406593b2b5cbb77eab43e714f5ceea65845e39eec158b3f",
                       "size":  196610
                   },
                   {
@@ -137415,7 +137415,7 @@
                   },
                   {
                       "path":  "Data/World116/EncTerrain116.map",
-                      "sha256":  "88c3d0e98c2a81fe013f59cfeb4538f87d068ed490f55fd8a8d198485d5dfb19",
+                      "sha256":  "71293578f493f923cd12f7241f4871551724982896b821c04cb84c9c1e2be53e",
                       "size":  196610
                   },
                   {
@@ -137645,7 +137645,7 @@
                   },
                   {
                       "path":  "Data/World118/EncTerrain118.map",
-                      "sha256":  "e15ddb26664e2713555c27272983b0cb080fb0b9f7a8415d2d58651571103261",
+                      "sha256":  "6becfa4757d7b4e65ba41b2cc8f64618a642e36467a4f2e2a319b9aa674c7192",
                       "size":  196610
                   },
                   {
@@ -138015,7 +138015,7 @@
                   },
                   {
                       "path":  "Data/World120/EncTerrain120.map",
-                      "sha256":  "69ed24364a6f93da6b849c2260f0c205dcff635553ac704082a556f9134bd057",
+                      "sha256":  "9fd713b9ddc0b7e9033ae287e13261d5dc4e2ea905a68ab9d8d7dca0d178c712",
                       "size":  196610
                   },
                   {
@@ -138045,7 +138045,7 @@
                   },
                   {
                       "path":  "Data/World121/EncTerrain121.map",
-                      "sha256":  "1e02b4475520071cd870f417047b5b32747c4adba381b5d92869a60d3cd0b292",
+                      "sha256":  "b07e2d8a792ba825e8ba28cc666a48370a67cede402f389a865c17b4c1c8c455",
                       "size":  196610
                   },
                   {
@@ -138080,7 +138080,7 @@
                   },
                   {
                       "path":  "Data/World122/EncTerrain122.map",
-                      "sha256":  "e20483242e27c775cddb102fb43fca38544c92db3d3d58d58fe83fd0599a42bc",
+                      "sha256":  "53965adf154d244cb236a9302befe8a92135c52ea8610d68615be9a905f57ee3",
                       "size":  196610
                   },
                   {
@@ -138370,7 +138370,7 @@
                   },
                   {
                       "path":  "Data/World124/EncTerrain124.map",
-                      "sha256":  "97bc1d1b4498dcae28e3e286e9f293e3c1f78a4edf6a452dc89a32ecef706637",
+                      "sha256":  "fa81609734f56453b10b5ac6f2600bb4be67a73154567aa7bbe64250e6902cc8",
                       "size":  196610
                   },
                   {
@@ -138885,7 +138885,7 @@
                   },
                   {
                       "path":  "Data/World128/EncTerrain128.map",
-                      "sha256":  "3700f95b877f20e16de0eb6977b03cb1d8e0c663e37f42ae02415f17ff0223da",
+                      "sha256":  "ce8d2966a763cf81b566b01d5055d70739ffbd9a5a0d390401615150a7b7afe9",
                       "size":  196610
                   },
                   {
@@ -139375,7 +139375,7 @@
                   },
                   {
                       "path":  "Data/World131/EncTerrain131.map",
-                      "sha256":  "fa22b85bca2dc33b7a5efb0b762126b22c462baf9a73bae2284ac889fb3384c1",
+                      "sha256":  "7385f959352e2c2fd971fa824b87b1598b847834c338ba4bf740426be590ca35",
                       "size":  196610
                   },
                   {
@@ -139585,7 +139585,7 @@
                   },
                   {
                       "path":  "Data/World132/EncTerrain132.map",
-                      "sha256":  "e695de0fdb27529ae5cce46483432c47b9bae8caea8ace9fd05bbd1662abd9f5",
+                      "sha256":  "77c9b993012fa64dc4eb1d907f107ae603fc176773a79be69a616b69bef2d0da",
                       "size":  196610
                   },
                   {
@@ -139785,7 +139785,7 @@
                   },
                   {
                       "path":  "Data/World133/EncTerrain133.map",
-                      "sha256":  "7ff1b298f8ff288b273838e4e0682d6abaea1f5342576dd7f53bd0b334cc03f0",
+                      "sha256":  "30ce0c3b3c1e07df540d86f4c1ea551beb2f03c453f87596793e8fdb1cd418d1",
                       "size":  196610
                   },
                   {
@@ -139955,7 +139955,7 @@
                   },
                   {
                       "path":  "Data/World134/EncTerrain134.map",
-                      "sha256":  "dce2e29030ba8eb8c03450c578d24de6a327efeb88e98eb9c71ed8e8891ecfba",
+                      "sha256":  "eafa86fbcec52c3754372d15c373e7426655eb797e5c370520dfb999ba823a72",
                       "size":  196610
                   },
                   {
@@ -151030,13 +151030,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "269b5722eed5bad258b854c1b3280cf0b134e3cb8525d5356ab322035e484392",
+                      "sha256":  "cf1f4f392c5a32a06d0bbf2b51accf55fc7b82c3e720a5953493f9dd93648409",
                       "size":  4199400
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "d683538b01729ce8d3610cd31d870ac66aa116c7509354109cdb4f296407b078",
-                      "size":  18114536
+                      "sha256":  "96966a6a57ed0a36af8f103c604883c1219853fd3d915ede07c3a5a90da466ce",
+                      "size":  18122736
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -160414,13 +160414,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "144e61741eb99f44f09c7cfe32696921be8f2d9548a5257bcde33dfe1ddeab33",
+                                           "sha256":  "5db1a64869ba31d1c73e2d34c5b66399d92f5b198f96768e62730de9b7a9ae46",
                                            "size":  4915688
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "599ffc56b259d84697997ec6ece91351b7f989f35f4a49fac2f59e3aa6f6abc7",
-                                           "size":  20676072
+                                           "sha256":  "b18abe2f430b611d7b020392a83cdb877a14e4a150a90613a51ac4f08e66708f",
+                                           "size":  20683760
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -160453,9 +160453,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/bf65db928b9b711e5b20f3930a601683c4dc108296123bb450ce3ef79356c449.zip",
-                     "sha256":  "bf65db928b9b711e5b20f3930a601683c4dc108296123bb450ce3ef79356c449",
-                     "size":  16338240,
+                     "url":  "https://files.mu-horizon.com/zips/7302fb8988c55e877b0b4ccee012b6604fd154168850adc3585708fecdd56ead.zip",
+                     "sha256":  "7302fb8988c55e877b0b4ccee012b6604fd154168850adc3585708fecdd56ead",
+                     "size":  11158948,
                      "urls":  [
 
                               ]
