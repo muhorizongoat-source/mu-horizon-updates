@@ -1,17 +1,17 @@
 {
     "generation":  1,
-    "patch":  92,
+    "patch":  93,
     "minLauncherVersion":  "1.15.7",
-    "releasedAt":  "2026-12-19T21:26:34.5814098Z",
-    "notes":  "Upgrade patch 92",
+    "releasedAt":  "2026-12-20T20:05:14.5057696Z",
+    "notes":  "Upgrade patch 93",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/e699ec199219f1c92364e2c818e5eb61af8e6b823e439219a5f836969662ad5e.zip",
-                    "sha256":  "e699ec199219f1c92364e2c818e5eb61af8e6b823e439219a5f836969662ad5e",
-                    "size":  2227053159,
+                    "url":  "https://files.mu-horizon.com/zips/90e999ddba8ea48d8ec2104cb3b504e9dd5e94889f754bcaf617e335612f742f.zip",
+                    "sha256":  "90e999ddba8ea48d8ec2104cb3b504e9dd5e94889f754bcaf617e335612f742f",
+                    "size":  2296650395,
                     "urls":  [
 
                              ]
@@ -2340,8 +2340,8 @@
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "9e164a2b8ce3628495db4587229ee10ec53c724d0cb249b0d864cc3f1ace0ac7",
-                      "size":  1101236
+                      "sha256":  "6470d3446b338bb20ddf8e5c9ec00f3b03a19e549c2da3023eac731007e25ea8",
+                      "size":  1107243
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -2785,8 +2785,8 @@
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSPackage.txt",
-                      "sha256":  "c036ca83145b085f233e3ca39b4618db1d3ee386b41e1947202516a7de1acf74",
-                      "size":  23181
+                      "sha256":  "f75f0dfc7ba248a406de61108f213668d6594c033522db6337b07ad69f86b77f",
+                      "size":  23524
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSProduct.txt",
@@ -2795,8 +2795,8 @@
                   },
                   {
                       "path":  "Data/InGameShopScript/583.2026.001/IBSText.es.txt",
-                      "sha256":  "3ec2b74ee653de8ad673565d9f61e5ca60adcb77ebe423a6c95fe03c96e67e2c",
-                      "size":  18713
+                      "sha256":  "0398b5f8d1fb30f219448e200a61a6fd6f9419be9c90da3a1bca34a161c335f9",
+                      "size":  19317
                   },
                   {
                       "path":  "Data/Interface/accept_box01.OZJ",
@@ -20240,7 +20240,7 @@
                   },
                   {
                       "path":  "Data/Local/MasterSkillTreeData.bmd",
-                      "sha256":  "77eadb0268c2b5411c9638b57233d404af8b7ddc3c0feaf6e313f335f999c77a",
+                      "sha256":  "cf91d824a839ba9c21787c309692f147b52af2accae63430253354a286245934",
                       "size":  12292
                   },
                   {
@@ -104914,6 +104914,11 @@
                       "size":  35168
                   },
                   {
+                      "path":  "Data/Object84/bons.OZJ",
+                      "sha256":  "0ed1d9cb1c8da9e0f128d51a607a7b4ecab8ee89bfdab67917ba0e7116542ec5",
+                      "size":  27799
+                  },
+                  {
                       "path":  "Data/Object84/boots_11.OZJ",
                       "sha256":  "1d0c65b09bbadb843f6efaf90d21cb1b2f6c2e2db9a400e07398490917aa3957",
                       "size":  13144
@@ -134855,8 +134860,8 @@
                   },
                   {
                       "path":  "Data/upscaled.txt",
-                      "sha256":  "00e27af88d38aa7e034af5236bb26fe2903336fe74133eb35dc74401d5d03b50",
-                      "size":  3066
+                      "sha256":  "33d446688b29c2cf732c0b8cdb15ad17fc8f572e1d101720327ddd0f3b65cb10",
+                      "size":  5541
                   },
                   {
                       "path":  "Data/Video/class/dark-knight.mp4",
@@ -135120,8 +135125,8 @@
                   },
                   {
                       "path":  "Data/World1/TileGrass01.OZJ",
-                      "sha256":  "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
-                      "size":  70432
+                      "sha256":  "758418fc38e507ca12e54da77ca1125591afd492bedf426a1fe8135c2c480f54",
+                      "size":  232128
                   },
                   {
                       "path":  "Data/World1/TileGrass01.OZT",
@@ -135135,8 +135140,8 @@
                   },
                   {
                       "path":  "Data/World1/TileGrass02.OZJ",
-                      "sha256":  "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
-                      "size":  31235
+                      "sha256":  "f3d4dd3f3d6449624e89504678767214fbf9e7a373ebcabe29c9ccc534d1b456",
+                      "size":  154379
                   },
                   {
                       "path":  "Data/World1/TileGrass02.OZT",
@@ -135150,8 +135155,8 @@
                   },
                   {
                       "path":  "Data/World1/TileGround01.OZJ",
-                      "sha256":  "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
-                      "size":  96282
+                      "sha256":  "4f47336ea14e0d715cf00750c77d016981686716125f724dc95e2b9af4348e8a",
+                      "size":  202382
                   },
                   {
                       "path":  "Data/World1/TileGround01.OZT",
@@ -135160,78 +135165,78 @@
                   },
                   {
                       "path":  "Data/World1/TileGround01x.OZJ",
-                      "sha256":  "b15ed7bebee7e2b91e8e8d79023698e84ebca23689920636fb34748f20166217",
-                      "size":  15123
+                      "sha256":  "74090d077aad659a57d50581158d108175e312b90581fcca2a6e0939fd9e143a",
+                      "size":  195933
                   },
                   {
                       "path":  "Data/World1/TileGround02.OZJ",
-                      "sha256":  "bef15eec12f1d9bddf3320815d829cbcb016bdbbdc1267aea4d84c170fcef1d2",
-                      "size":  24054
+                      "sha256":  "df345adc2a0727acf181bfb6e5892252897e664f151fa43c042d6e7b2258d09d",
+                      "size":  120590
                   },
                   {
                       "path":  "Data/World1/TileGround03.OZJ",
-                      "sha256":  "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
-                      "size":  34562
+                      "sha256":  "3f4aa60cdaa361aa3d2a7afb635e5d650b45ec25acf711968913d4945b488d6b",
+                      "size":  161015
                   },
                   {
                       "path":  "Data/World1/TileGround04.ozj",
-                      "sha256":  "b5029e68f47f18ec6a0adb3a8a6f1888b3c591eab5e554d5123bc835d536da64",
-                      "size":  65508
+                      "sha256":  "1d52834ff101785e6399dfd67ba2ec57ef63d5807937ae018c489aa1a2153f5f",
+                      "size":  75304
                   },
                   {
                       "path":  "Data/World1/TileMgrass.OZJ",
-                      "sha256":  "ee41537bdddb7579dbccb51201152de47fc072b6d41ab0e8067149c40e918fc6",
-                      "size":  15123
+                      "sha256":  "74090d077aad659a57d50581158d108175e312b90581fcca2a6e0939fd9e143a",
+                      "size":  195933
                   },
                   {
                       "path":  "Data/World1/TileMstone.OZJ",
-                      "sha256":  "3d44e5acbeccbf8aa0ab112365d0bc110cb9c1e334fd2f0bfb39aef90511af13",
-                      "size":  13348
+                      "sha256":  "b77cc6486269badb17889307f385075d7a9a92f8939abfb8ffcc9c853ff62d6e",
+                      "size":  157243
                   },
                   {
                       "path":  "Data/World1/TileRock01.OZJ",
-                      "sha256":  "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-                      "size":  100444
+                      "sha256":  "dc486a04a726a2cfc52d8c6ff86ca6b93c22a72c96e6dfeef6f6ea8d636b52f0",
+                      "size":  226632
                   },
                   {
                       "path":  "Data/World1/TileRock02.OZJ",
-                      "sha256":  "b5562672143ef291d3a2c8629a82edcd60c0c17a077e7453c48d7685aaecf95e",
-                      "size":  31573
+                      "sha256":  "08777abd958cfed03d01ae1e5fdfc7a814ad670a6366414cc8d273771941a2c1",
+                      "size":  226368
                   },
                   {
                       "path":  "Data/World1/TileRock03.OZJ",
-                      "sha256":  "df4f04a9c73eaa36489879119e4640278c44f53e040463611849592791de19d6",
-                      "size":  70736
+                      "sha256":  "9210aa93ff7c44aac8c9b7d2d12bee0f6d643ff211e64dc422405176f7b59546",
+                      "size":  152809
                   },
                   {
                       "path":  "Data/World1/TileRock04.OZJ",
-                      "sha256":  "16a7e64d2585e777f1b9ec9dbd596d3d6a103f1287cdc4435d5d764ea28e80eb",
-                      "size":  75307
+                      "sha256":  "2b8a256d2957b0d79c5498a7eb4081e877fe0402ae345b4a939363b4c209064f",
+                      "size":  81634
                   },
                   {
                       "path":  "Data/World1/TileRock05.OZJ",
-                      "sha256":  "7a214a7e1503513e2b68c5a4f8ffbdbf098913a70449ccc91110c756ef304605",
-                      "size":  99229
+                      "sha256":  "08370f546d5cbb676462894231c1228bab149291161e0afb8ec6702e539935d5",
+                      "size":  197482
                   },
                   {
                       "path":  "Data/World1/TileRock06.OZJ",
-                      "sha256":  "fd643db9572401c886b6aaf977a1aa9bd66665db87b5cc923c5976752730b65c",
-                      "size":  12347
+                      "sha256":  "517636070c80f5897aa874d7fc2c8ba911de7573e7c295329ea7ca101c489279",
+                      "size":  124171
                   },
                   {
                       "path":  "Data/World1/TileRock07.OZJ",
-                      "sha256":  "c1cc7d393b168b1b6281ea16345b9bdeaf37c00046e42a4e3761519e77d87078",
-                      "size":  79096
+                      "sha256":  "af1cfd003c143f65cd4c8a29de4472dda217846edd5d3b626d2792dac48df17a",
+                      "size":  117874
                   },
                   {
                       "path":  "Data/World1/TileWater01.OZJ",
-                      "sha256":  "fbe5beb16a959113dcae9d27cff13788e6e7fc9ff6e612ec923552c19e9aaee8",
-                      "size":  63000
+                      "sha256":  "34e66e159c9129333192ed5e54ef1a7995b628bac3da60b75aba57d3488a7ca2",
+                      "size":  119124
                   },
                   {
                       "path":  "Data/World1/TileWood01.OZJ",
-                      "sha256":  "1de7ad384b990f907e762420d3f0cbd9f66a3eb096c482e8eb5283a3d61b4c5e",
-                      "size":  34393
+                      "sha256":  "3294c510cbf924ca63c0bbf9b9c894f08234eb4f7e62ce27f85ac5c854feab10",
+                      "size":  281423
                   },
                   {
                       "path":  "Data/World10/(Server)Terrion10.att",
@@ -135880,7 +135885,7 @@
                   },
                   {
                       "path":  "Data/World105/mini_map.OZT",
-                      "sha256":  "5993a934fe62265789a391a12dfcaecebce7783aaea1fc41a907864b1bffa91b",
+                      "sha256":  "898d788cfdb3507c66cb1f7e978a5403fd4de93056326a7941e0f2c1a46347fa",
                       "size":  4194352
                   },
                   {
@@ -136020,7 +136025,7 @@
                   },
                   {
                       "path":  "Data/World106/mini_map.OZT",
-                      "sha256":  "396c8a65cb7979cda32f090de275af49d050269aec8187ef40dc7c901bb67eb3",
+                      "sha256":  "c6db877bbbc33eec6dec067b3c223789b30006743439688e7e5f4b71b69a44bb",
                       "size":  4194352
                   },
                   {
@@ -136140,7 +136145,7 @@
                   },
                   {
                       "path":  "Data/World107/mini_map.OZT",
-                      "sha256":  "d61528018e49114f90d874080e61d82d1a5efeadde841c7c00f1bf98103fe728",
+                      "sha256":  "219cb0bdcf8d30b1ac34b23f954a07529fb2e1163b3ce8418122827ca5329eff",
                       "size":  4194352
                   },
                   {
@@ -136295,7 +136300,7 @@
                   },
                   {
                       "path":  "Data/World108/mini_map.OZT",
-                      "sha256":  "c4a01b00b7188e0c09b133ac4a9de79debbcc7f4ce5fa54dd25d929f30212008",
+                      "sha256":  "2563e122a8fb1ad8f543eeec880bf0afcfe049589f028daa2cc84d93d8b30966",
                       "size":  4194352
                   },
                   {
@@ -136475,7 +136480,7 @@
                   },
                   {
                       "path":  "Data/World109/mini_map.OZT",
-                      "sha256":  "459e02a46ad5d093641bd94c1ef5133e69d719a86684bbd6333cb3d216545aac",
+                      "sha256":  "aa53adf00952116a77ddcb73cf123af48260dd96a5e783e976f0653ba00dca10",
                       "size":  4194352
                   },
                   {
@@ -136680,7 +136685,7 @@
                   },
                   {
                       "path":  "Data/World110/mini_map.OZT",
-                      "sha256":  "01bc24e6bc64a36a646c034f3f9662a9d609a33e809015332cccf451341c55be",
+                      "sha256":  "e75d3b500665a21e1761a0f0d315ea29191a89d7215a7795d788840385e220dc",
                       "size":  4194352
                   },
                   {
@@ -136770,7 +136775,7 @@
                   },
                   {
                       "path":  "Data/World111/mini_map.OZT",
-                      "sha256":  "dedbcecc2a5e57a3946e5b1f43501a5df6bcb75fbac6c185e4ef28c5dd923c93",
+                      "sha256":  "ceee97b3943220b17edee392e9d57a7d836bf7db7b4a103ea25c413c81f1403c",
                       "size":  4194352
                   },
                   {
@@ -136920,7 +136925,7 @@
                   },
                   {
                       "path":  "Data/World112/mini_map.OZT",
-                      "sha256":  "1e52db7259ce56bd0f5266d7bf4cf501266ce3f2a7a1055028581336655690c6",
+                      "sha256":  "07171040b49bacd785375f72537b1939cf02c2c86ba553fb8e56fbc0da59ced6",
                       "size":  4194352
                   },
                   {
@@ -137060,7 +137065,7 @@
                   },
                   {
                       "path":  "Data/World113/mini_map.OZT",
-                      "sha256":  "e1431e949cf592dc78b9cf35ccbcab6e294d22cf8ac2bcb6540ec7fb0708c68a",
+                      "sha256":  "0fc9d45281c8b06b768cf5aa4a5ab21d726087454e5775785e1fd658d2af55f0",
                       "size":  4194352
                   },
                   {
@@ -137195,7 +137200,7 @@
                   },
                   {
                       "path":  "Data/World114/mini_map.OZT",
-                      "sha256":  "83c9c4c308333a5b6cc8f8c8c11b2a55f07ed09c11bfdab399b7e78f555ee427",
+                      "sha256":  "e5131779d0f147f7e0ab216cbdff2b8a891a8c29fe2c68b87cf7e51601460753",
                       "size":  4194352
                   },
                   {
@@ -137290,7 +137295,7 @@
                   },
                   {
                       "path":  "Data/World115/EncTerrain115.att",
-                      "sha256":  "ec6b50bebed8f98de944a611cddbab93a5c74c8b0f891650885b46ed66422d5d",
+                      "sha256":  "9ecbbf1e2f6cbf965251394bee52300beabbec79895999b760a0cb104a147431",
                       "size":  65540
                   },
                   {
@@ -137315,7 +137320,7 @@
                   },
                   {
                       "path":  "Data/World115/mini_map.OZT",
-                      "sha256":  "03902d44ae225e3f4de2bc5254bd3036e994c076ff23aea3f1bb75e01259a9ba",
+                      "sha256":  "47d602b2617342a451db9059767703a6a0632f72c379669103cbabf9111d224b",
                       "size":  4194352
                   },
                   {
@@ -137425,7 +137430,7 @@
                   },
                   {
                       "path":  "Data/World116/mini_map.OZT",
-                      "sha256":  "85a0b5560398479346a23524be28ab90c42866c77b61fa599725b555ed867837",
+                      "sha256":  "5dd4f0880b2cd527f619d0c34c001d97594744f30057474d5d38a8bb3a46a225",
                       "size":  4194352
                   },
                   {
@@ -137535,7 +137540,7 @@
                   },
                   {
                       "path":  "Data/World117/mini_map.OZT",
-                      "sha256":  "cf39aa6db5acf3472ea5538384a42867f1a70097b3702482d7662c2f82913e8f",
+                      "sha256":  "2b64de65a08154acc2f922a48875f2511fc016763112317efb18587efada03dd",
                       "size":  4194352
                   },
                   {
@@ -137670,7 +137675,7 @@
                   },
                   {
                       "path":  "Data/World118/mini_map.OZT",
-                      "sha256":  "9e1fc30f77b7f18d84e89069636604ac19debea67bafcf081da95e5c39304630",
+                      "sha256":  "021d0c1afc28d395fd821c688d003e97e6aed552480307b25f65afab91cce477",
                       "size":  4194352
                   },
                   {
@@ -137790,7 +137795,7 @@
                   },
                   {
                       "path":  "Data/World119/mini_map.OZT",
-                      "sha256":  "b00d819c684b18b8e4fd21e8e8adcb82f53844e343ea0e45a979cb84d615ee6d",
+                      "sha256":  "95f0cad9d19a06e1b01d4a83be7896f45841000e7c26b299c89ac39d2e174810",
                       "size":  4194352
                   },
                   {
@@ -138025,7 +138030,7 @@
                   },
                   {
                       "path":  "Data/World120/mini_map.OZT",
-                      "sha256":  "b1daec7541fbf141b92eea1c0cc7759b6278004b1e95ee99445d177198547a26",
+                      "sha256":  "f6bb032a5161f8f9b9939a3849910dad8a18c4f2b78c75042c4f6dccfe7e7124",
                       "size":  4194352
                   },
                   {
@@ -138055,7 +138060,7 @@
                   },
                   {
                       "path":  "Data/World121/mini_map.OZT",
-                      "sha256":  "9acbdbef78082f723f9e1ec53aa14111f6ee6ea25817a2f4b282629329e46f34",
+                      "sha256":  "e93b795d7a4f7094c82bfd066a80ead3a4d3c0dcbc3ef581a97c5ab5585c8ea2",
                       "size":  4194352
                   },
                   {
@@ -138165,7 +138170,7 @@
                   },
                   {
                       "path":  "Data/World122/mini_map.OZT",
-                      "sha256":  "e643435a46c6589ccf2701ef2535f684cef04b7a63d193b4abcc26b9a9b8787c",
+                      "sha256":  "7453174c45c14ec31c15363456a3217510102a2b901411e0315b45da6c4e88d8",
                       "size":  4194352
                   },
                   {
@@ -138270,7 +138275,7 @@
                   },
                   {
                       "path":  "Data/World123/EncTerrain123.att",
-                      "sha256":  "66e1c82a3c6d866c9be3d5c0566d3b8aa63b9527ca1af391d1cc03fec9d40189",
+                      "sha256":  "3b2f36db3412abf476083586b264022b9eba1cfc3469f0fe061332f18d17e449",
                       "size":  65540
                   },
                   {
@@ -138285,7 +138290,7 @@
                   },
                   {
                       "path":  "Data/World123/mini_map.OZT",
-                      "sha256":  "9ee5eb53012a03a743cd7cfe32bb5b23b05a97c0323048748418d14d41677dfc",
+                      "sha256":  "a6d84b7d03b79e93f2d095815d21be1c9486dbc927c68b8e8058e2cef467fd3a",
                       "size":  4194352
                   },
                   {
@@ -138390,7 +138395,7 @@
                   },
                   {
                       "path":  "Data/World124/mini_map.OZT",
-                      "sha256":  "d72cf6acba327f74ea4fd05c17f9424d3ef8fc9248eb4e9e1758c58a3f3259f4",
+                      "sha256":  "1f7a9f9b6133e5f8cbfe61b68542eec391cd9931e5f11e52814afa540af96f68",
                       "size":  4194352
                   },
                   {
@@ -138515,7 +138520,7 @@
                   },
                   {
                       "path":  "Data/World125/mini_map.OZT",
-                      "sha256":  "750949fc3584584d75d9fb2900e39a2204e5c98cd33122c0320546a4070761da",
+                      "sha256":  "25d507d519a8c2fadbfaf46f05d81705d53b5459b8305f60bf1dd1892592da72",
                       "size":  4194352
                   },
                   {
@@ -138660,7 +138665,7 @@
                   },
                   {
                       "path":  "Data/World126/mini_map.OZT",
-                      "sha256":  "323636732bfaf891008cc79a27ccfdafcedc328b25e163bc6f7b82c5ce1d57bf",
+                      "sha256":  "384e442b7152ce263047c3753beb2ae77c3527c3a5a61830a5818945621d633d",
                       "size":  4194352
                   },
                   {
@@ -138805,7 +138810,7 @@
                   },
                   {
                       "path":  "Data/World127/mini_map.OZT",
-                      "sha256":  "01340cd38a63d4c2efdf4e38f8cf7358b1c4a7cd938ddfbfd6c1d30b56f05134",
+                      "sha256":  "62ab67bf76bc85160f02bbf084f521b22f7be5ed4eaa5b192b7d6295c75b4ccc",
                       "size":  4194352
                   },
                   {
@@ -138880,7 +138885,7 @@
                   },
                   {
                       "path":  "Data/World128/EncTerrain128.att",
-                      "sha256":  "e2f785117fa128f858be02d53491b2e2e37bd823f8bc02c2547ea0577f80bbec",
+                      "sha256":  "9f1093ed1c7836f1435a6c325b63218876229f34836f196ac33704d91fd72f5f",
                       "size":  65540
                   },
                   {
@@ -138975,7 +138980,7 @@
                   },
                   {
                       "path":  "Data/World128/mini_map.OZT",
-                      "sha256":  "16e12a6f9f2d6b97f24add6998f94b3b3ffcf18684351369825b1c9a81d1ce67",
+                      "sha256":  "812b523d4de4a75c4bfd36eb5e41d5006187cb8a0f6ad4cc4531eb1ee2e59406",
                       "size":  4194352
                   },
                   {
@@ -139130,7 +139135,7 @@
                   },
                   {
                       "path":  "Data/World129/mini_map.OZT",
-                      "sha256":  "94387b2136f38e74f569a823a2f538856e2901f567e98015b51512100b147178",
+                      "sha256":  "ac09018b8eb83ee1f0209ba944f5b8056ff0c5bc8ef206a5b0c212be73ab3c6b",
                       "size":  4194352
                   },
                   {
@@ -139290,7 +139295,7 @@
                   },
                   {
                       "path":  "Data/World130/mini_map.OZT",
-                      "sha256":  "9bb3752aaa3e0c814062fa9b1aecf1a26b7d755f8a288e468a3ee9e3f5b36da8",
+                      "sha256":  "aac645e00eee1cf5abffd56684d47ae86d1e3184ee292b9e05c9eebf30e70436",
                       "size":  4194352
                   },
                   {
@@ -139370,7 +139375,7 @@
                   },
                   {
                       "path":  "Data/World131/EncTerrain131.att",
-                      "sha256":  "bfbbd4133df16dafbd97ec2ef2425deb74b99a6c86b7acd63b7abf34a0cc3feb",
+                      "sha256":  "200b0d25a40f4bf4826471372e5ba4c619408c3217255a216b9dd3d1145f4340",
                       "size":  65540
                   },
                   {
@@ -139470,7 +139475,7 @@
                   },
                   {
                       "path":  "Data/World131/mini_map.OZT",
-                      "sha256":  "960d0bbfeb102083bab0073a68217bc8f262f893c5c2aa5049088f555ad2ec9a",
+                      "sha256":  "3260cc50743f65f846aeaea99de38cea3d946a9a75c3a7338b2c5fc67673f0c5",
                       "size":  4194352
                   },
                   {
@@ -139675,7 +139680,7 @@
                   },
                   {
                       "path":  "Data/World132/mini_map.OZT",
-                      "sha256":  "c752b0f8507fbf748f83c5795bd4a0ddc3dbfde33643dad26696b98706c1bf1b",
+                      "sha256":  "8bfd248727cf48bd2e3c6efa13bbb616b9ac09287a323098a0cce63da7b5e7ed",
                       "size":  4194352
                   },
                   {
@@ -139845,7 +139850,7 @@
                   },
                   {
                       "path":  "Data/World133/mini_map.OZT",
-                      "sha256":  "1753ba214b268dd0d7f4554deef429a08c34f2cd7202c4ed6f4640d2d1d436c1",
+                      "sha256":  "31c210925b8b862f5b3e4f2c924945c3bbcc3664748c80296b297dc6c1d316fd",
                       "size":  4194352
                   },
                   {
@@ -140100,7 +140105,7 @@
                   },
                   {
                       "path":  "Data/World134/mini_map.OZT",
-                      "sha256":  "ac0a4a574d897f88d0e92989cb1242b1260731a1bc8cc706040d790cfb6aa049",
+                      "sha256":  "430fc01a288dc04fd78ec3e1e1959261de19bc45a52b2c55f0b2d943a269bb6a",
                       "size":  4194352
                   },
                   {
@@ -140305,7 +140310,7 @@
                   },
                   {
                       "path":  "Data/World135/mini_map.OZT",
-                      "sha256":  "4ddda091250bb919cc50e216d3589ba7ae272220a386e2379ed26c25c0fce8f8",
+                      "sha256":  "954e378b7fc9165bb49f5095544b131edca09826d228c6418976c0c016a9efed",
                       "size":  4194352
                   },
                   {
@@ -140400,7 +140405,7 @@
                   },
                   {
                       "path":  "Data/World136/mini_map.OZT",
-                      "sha256":  "0dafc2c4a4be32d915b10b217ed28b7034112d1a0d2ed59a324e1116e7e96cf8",
+                      "sha256":  "29b724b761bc51b2ea5b4af68d2b5d066d2b94e92aa7f87bd199f09e1210a501",
                       "size":  4194352
                   },
                   {
@@ -140490,18 +140495,18 @@
                   },
                   {
                       "path":  "Data/World137/EncTerrain137.att",
-                      "sha256":  "13a125f2fd6407c42db5230eb43c7c6d6dd771470e951fb081427283bbc67343",
+                      "sha256":  "c83a77f5727c21de7774bd80130caf5f3f18f1e3f25d24fd06b9ba306c2717d5",
                       "size":  65540
                   },
                   {
                       "path":  "Data/World137/EncTerrain137.map",
-                      "sha256":  "042657328e799333769a50f5e2428155957e21e00336a6e36620089d2a6d0714",
+                      "sha256":  "349c04922a2c85a8a5335ff8eb7c0e3bf5aa442c0684087a3204db2472024157",
                       "size":  196610
                   },
                   {
                       "path":  "Data/World137/EncTerrain137.obj",
-                      "sha256":  "359c66edca57830e7ccbd2bda22b47143c7d3566b334fa24a02193da34c3f1a6",
-                      "size":  29584
+                      "sha256":  "a755ff37ee2a9726c36c0499277d6e67ffbcfae73110ef03a8a0ab70fb5493a4",
+                      "size":  45754
                   },
                   {
                       "path":  "Data/World137/mini_map.OZT",
@@ -140510,13 +140515,13 @@
                   },
                   {
                       "path":  "Data/World137/TerrainHeight.OZB",
-                      "sha256":  "1a3884a6842283ead8b0d59b5128a036557b9d5287456eb92840f80ab59517ed",
+                      "sha256":  "b600a5c5b3681aa6e19a543f8fec02f3e0d70a8a8a8f9cfbd4381e184c860d3f",
                       "size":  66620
                   },
                   {
                       "path":  "Data/World137/TerrainLight.OZJ",
-                      "sha256":  "f9fa33dd034cd4d88a0e5534308284950c54bd1ffad19da530e3c3ffe03f05b1",
-                      "size":  28904
+                      "sha256":  "40ef0df695f28cae7fad3afc296ac39178c7030c299df2d9784dc91bf4cc66e0",
+                      "size":  13220
                   },
                   {
                       "path":  "Data/World137/TileGrass01.OZJ",
@@ -141060,13 +141065,13 @@
                   },
                   {
                       "path":  "Data/World3/TileGrass01.OZJ",
-                      "sha256":  "6a4051b92f269803fc04ddf9a0309e33824190f2a6a28b4fe54060c049e4b41e",
-                      "size":  62949
+                      "sha256":  "8607dcb3abffc612ac2e37364049d7e26371e228ab34891afe3f589c4404cf2b",
+                      "size":  156898
                   },
                   {
                       "path":  "Data/World3/TileGrass02.OZJ",
-                      "sha256":  "365930f41af37e607921c1fa5f240e2d87e4ffc8604c5c47d57b598bf35080a5",
-                      "size":  19711
+                      "sha256":  "07b345ffbd04535f3476a0a3b90173632b1e1933b6760d483a71ec4142ecd555",
+                      "size":  101129
                   },
                   {
                       "path":  "Data/World3/TileGrass02.OZT",
@@ -141075,63 +141080,63 @@
                   },
                   {
                       "path":  "Data/World3/TileGround01.OZJ",
-                      "sha256":  "ab4c61246488603fa48ecf9858cf3d1f4c3c094603cc4b0f277576a503565fc6",
-                      "size":  85394
+                      "sha256":  "b399e0a894dc8680fa748385e8a120e9fa6b9ef51524bb1b7bb03cb9bc4c7992",
+                      "size":  190454
                   },
                   {
                       "path":  "Data/World3/TileGround02.OZJ",
-                      "sha256":  "cfe167cfb014f283cf07aac03c2815fd638aade53bd71faec78fe1fee1c96f94",
-                      "size":  23048
+                      "sha256":  "9682026c484a306733abd76bbe12ea1e09f748908fc6cde3f652c6869075c3bd",
+                      "size":  108901
                   },
                   {
                       "path":  "Data/World3/TileGround03.OZJ",
-                      "sha256":  "b0fe5f12aa62879756e14db9dab447debd9046b980873b2dc1fb29ec29d5ddaa",
-                      "size":  31099
+                      "sha256":  "3d1952a445b022f68264f5972998d3d6bd6da1581a3cbe9e5e1eb65258780ab7",
+                      "size":  191571
                   },
                   {
                       "path":  "Data/World3/TileRock01.OZJ",
-                      "sha256":  "b38ee66f77cb3c420c4fff71a120124a98ea53d4d7185ff3c57f2690d12846e7",
-                      "size":  57217
+                      "sha256":  "a392de92912536784a44eb69d24864563af5c24ee405fd2f9f3d86d3599388fa",
+                      "size":  86372
                   },
                   {
                       "path":  "Data/World3/TileRock02.OZJ",
-                      "sha256":  "23bda42a938dbbe3ab1aa53a993ef9393d400b742364a410a3836f3e8b3c212d",
-                      "size":  20736
+                      "sha256":  "e60a879022cc19c855f5eba84808ee5d99f83b91ce22853e2a6a031adb5fc09a",
+                      "size":  123684
                   },
                   {
                       "path":  "Data/World3/TileRock03.OZJ",
-                      "sha256":  "016fe2c5fcc82b76d43d29d39cc71ace7e2afd219a27fece33b58a9e0f025996",
-                      "size":  22319
+                      "sha256":  "0e609311b2e67326e23243248983360006a3f81cf80c5f95df1ff9fb424be4cd",
+                      "size":  136700
                   },
                   {
                       "path":  "Data/World3/TileRock04.OZJ",
-                      "sha256":  "6ec5ba7c7b2d8985a0d0f0307710fa66eb384c6fb8491b3ceda9c007252653df",
-                      "size":  21248
+                      "sha256":  "edc867ffe082589853770d19f982f34eb9cb2fed3180e458744dbf43f7c79462",
+                      "size":  99803
                   },
                   {
                       "path":  "Data/World3/TileRock05.OZJ",
-                      "sha256":  "2b8686979fe0421d61a36a82bbcfe46d5eb5a606918e6d50cdf31ad0022aa204",
-                      "size":  89205
+                      "sha256":  "85dffb30ad4be82c2e9e6ecf3a79c8eea3e2981a71db7fe051d5d03238ceabb0",
+                      "size":  150482
                   },
                   {
                       "path":  "Data/World3/TileRock06.OZJ",
-                      "sha256":  "fd643db9572401c886b6aaf977a1aa9bd66665db87b5cc923c5976752730b65c",
-                      "size":  12347
+                      "sha256":  "517636070c80f5897aa874d7fc2c8ba911de7573e7c295329ea7ca101c489279",
+                      "size":  124171
                   },
                   {
                       "path":  "Data/World3/TileRock07.OZJ",
-                      "sha256":  "7aa3d6a6375be817a416961938c9d552da6907892b4b0f4c1ad5d13fd003bf85",
-                      "size":  92612
+                      "sha256":  "dd6b670579a29f82cc6fa9becc7518141b2750ceedd98e55b0a23a54d56388b1",
+                      "size":  162734
                   },
                   {
                       "path":  "Data/World3/TileWater01.OZJ",
-                      "sha256":  "cd4d23dbb7fd0599d0f4fe30bf86b3b34cb9fb013c3faf4d5ee5676204643a8d",
-                      "size":  68447
+                      "sha256":  "cadeb915e3d26df5d32e54e8e853c417f42aa094486c901dba4a0dc2810994a3",
+                      "size":  131926
                   },
                   {
                       "path":  "Data/World3/TileWood01.OZJ",
-                      "sha256":  "e2e7d762d471b4e5514383ac83632a95e9824e9a6c82bb2371296d38c902302d",
-                      "size":  29630
+                      "sha256":  "a60cdda923184b79e2852b40bb000c9d701aa97c6f38a962a8f22ce0b7a4e03d",
+                      "size":  134278
                   },
                   {
                       "path":  "Data/World31/(Server)Terrain31.att",
@@ -142235,8 +142240,8 @@
                   },
                   {
                       "path":  "Data/World4/TileGrass01.OZJ",
-                      "sha256":  "90f90657c66532b27ff53cfcedf39a73c4828adbcc0b025ff04a992041c9add5",
-                      "size":  107044
+                      "sha256":  "c35a66e9dfec09200480a1839e522edb283e8d690263a0cad9039a6b0fc1a859",
+                      "size":  236563
                   },
                   {
                       "path":  "Data/World4/TileGrass01.OZT",
@@ -142250,43 +142255,43 @@
                   },
                   {
                       "path":  "Data/World4/TileGround01.OZJ",
-                      "sha256":  "16cfa7cc41e1e2612d8ff30ab0721ea50085e714b19fb5576d493df20239222a",
-                      "size":  31299
+                      "sha256":  "efeb47632d3a8d8707ddd789d9014900ef1c64e36aedfec5ab1075c59eedf125",
+                      "size":  128953
                   },
                   {
                       "path":  "Data/World4/TileGround03.OZJ",
-                      "sha256":  "e0d226798e483d9c20aecab0dfb5605d14e630e5de0048144d1c6891341d77c4",
-                      "size":  31566
+                      "sha256":  "3d2506f750e410367037746e4f647465443243ef84fe2ce194a6321e172a6f60",
+                      "size":  209467
                   },
                   {
                       "path":  "Data/World4/TileRock01.OZJ",
-                      "sha256":  "65ecc414a60598a59ed3e7d10b360dbd81778501434da3c04a8faba196b67937",
-                      "size":  34497
+                      "sha256":  "665727d0650a284c347878fa4a307c16d3f16a44436da187aeb0754afa22676c",
+                      "size":  130123
                   },
                   {
                       "path":  "Data/World4/TileRock02.OZJ",
-                      "sha256":  "03cee3f7df0935aee0a1896bfe55d763cde7bb3c35bb12687b3c18770a4089ef",
-                      "size":  68804
+                      "sha256":  "838b5f4b08f905d0d312bf05cf18a508a66ce3c83b8e574944845e05c26fb5bf",
+                      "size":  148670
                   },
                   {
                       "path":  "Data/World4/TileRock03.OZJ",
-                      "sha256":  "052945c8cd5bb2124ecc9a5f296f53e8b4ffffa73123889853207996e1134333",
-                      "size":  98142
+                      "sha256":  "5c45a102a30e96c8ac0f020e4baa730094d59d50e7ba05e3da71f271b0642ae7",
+                      "size":  198381
                   },
                   {
                       "path":  "Data/World4/TileRock04.OZJ",
-                      "sha256":  "1919dee46e11ab244a862fab3a3c193d8fdd315858270a8d28b61c3332cbbdba",
-                      "size":  90784
+                      "sha256":  "c89ed69f52f6bafb0936f2ae753ea4c3349f08a2ea0ff9fc719c780892131d87",
+                      "size":  197928
                   },
                   {
                       "path":  "Data/World4/TileWater01.OZJ",
-                      "sha256":  "afd75cc700520ab8597441ef1ede1efe4bfa091a9cd6a631880439b49c8dec98",
-                      "size":  102525
+                      "sha256":  "91bb9365efe0bb7ef0a89f26c80ee6bcd54ae68e1ab160e989612068b71d052b",
+                      "size":  222617
                   },
                   {
                       "path":  "Data/World4/TileWood01.OZJ",
-                      "sha256":  "f5848b39883176492111f6d330a8249e289e4d7299fa3cc9ce2d9c9c98a4b891",
-                      "size":  33226
+                      "sha256":  "cfe8dd39f80bd1e82d32a7a0229289bf09009545499fd98ff2a7dde300c788f5",
+                      "size":  190871
                   },
                   {
                       "path":  "Data/World40/AlphaTileGround02.OZT",
@@ -143835,7 +143840,7 @@
                   },
                   {
                       "path":  "Data/World6/mini_map.OZT",
-                      "sha256":  "c77fde30018a67c9a5be2f4ac166f2010a33d48c65d66c4de077bb9e08eb0388",
+                      "sha256":  "ff11f61dbfdc8b2fc08d3940ea1891d2ec7756664e6b2513f4766d4532b87f88",
                       "size":  4194352
                   },
                   {
@@ -143975,8 +143980,8 @@
                   },
                   {
                       "path":  "Data/World63/TileGrass01.OZJ",
-                      "sha256":  "98ecf28168d5ace3acee1920c1183bf0db3362af2b091e6aded062a2defe714e",
-                      "size":  99870
+                      "sha256":  "098425fcbcfacf762376bf243da0d89054c50ff25764a6dfcb3fd74e39331f25",
+                      "size":  224650
                   },
                   {
                       "path":  "Data/World63/TileGrass01.OZT",
@@ -143985,8 +143990,8 @@
                   },
                   {
                       "path":  "Data/World63/TileGrass02.OZJ",
-                      "sha256":  "da42ed054b8d40638c9c98f342763d05105c783e426f95833b71b8d6f4fc3a06",
-                      "size":  45042
+                      "sha256":  "2a5630831987cf6282bb8ecf9078a0be9e778598b04bb69579bf25d90a2a4fda",
+                      "size":  222647
                   },
                   {
                       "path":  "Data/World63/TileGrass02.OZT",
@@ -144000,63 +144005,63 @@
                   },
                   {
                       "path":  "Data/World63/TileGround01.OZJ",
-                      "sha256":  "f9241e87804fcd8e2fef52902068d8890b508ca0e96f8b4b190544d9dede505e",
-                      "size":  75137
+                      "sha256":  "1471eaddad22e6643e8c195f729bca978c0e743c34f7ebe7bed6238805d99a9d",
+                      "size":  157012
                   },
                   {
                       "path":  "Data/World63/TileGround02.OZJ",
-                      "sha256":  "ed0687c48526b0bbd8a4ea60fe5d82497445ce40eda2bfdd73155a86536a3825",
-                      "size":  114361
+                      "sha256":  "84e27d552e0cce54a369a84a5b4f57224b522dc0534a0177d2c767c446e6a5ce",
+                      "size":  207923
                   },
                   {
                       "path":  "Data/World63/TileGround03.OZJ",
-                      "sha256":  "bd6fa96f4b3aa6f7e967cb71e5b3638c4709dfc91d08b7e767c3ba91c13ed447",
-                      "size":  132248
+                      "sha256":  "4357a7952dce2cd7093d9f9e0f0564d9ec49c1a864eef2c2465dfef179202477",
+                      "size":  218113
                   },
                   {
                       "path":  "Data/World63/TileRock01.OZJ",
-                      "sha256":  "dc6bf10f9e4cc344ae491cbed7ee4ad63125d10d012dbc1dad292e20cbc91f1b",
-                      "size":  100496
+                      "sha256":  "69880db59fd84f8a48efeaac24a5623d7d4fcbb15c564016f4b05047a1c89dbc",
+                      "size":  177862
                   },
                   {
                       "path":  "Data/World63/TileRock02.OZJ",
-                      "sha256":  "3d844e63eb65ccbc8cfafd4180970c689356c4041c4204453c1a9d1aeac522e9",
-                      "size":  58803
+                      "sha256":  "1333dc188b0dcdeb6724878b8f1317cbd12100cd5bcd2c38f112d95921ff3deb",
+                      "size":  153759
                   },
                   {
                       "path":  "Data/World63/TileRock03.OZJ",
-                      "sha256":  "b75f5af747c8fa71ffce683a1ff9320777bb58b1af64431c63664ea9fb438902",
-                      "size":  79949
+                      "sha256":  "2c8c341a204fda53f4e417a3f8fe2cc3c4ad248b2b7ae3530335be6f9320c9f1",
+                      "size":  120839
                   },
                   {
                       "path":  "Data/World63/TileRock04.OZJ",
-                      "sha256":  "5dc00e003972c6a8e2f0ef29e515d7eb457441da057b23a36b406beaa77c94d5",
-                      "size":  90711
+                      "sha256":  "a5bf2001839158dc2ff3d5603343dff5b5e43a0a493e096a3595b4c1197b357b",
+                      "size":  128285
                   },
                   {
                       "path":  "Data/World63/TileRock05.OZJ",
-                      "sha256":  "337199380ab6a33486124d57c47982f6956d40f8a2a88b0ceb0e31f7b0713370",
-                      "size":  92703
+                      "sha256":  "97deda6f2e417972cf6fdf28673617c0cf0f72621b8ce347be844b37c135f91c",
+                      "size":  144559
                   },
                   {
                       "path":  "Data/World63/TileRock06.OZJ",
-                      "sha256":  "2b2de371d40059b2a59558690ab2394162c5cb04941b750de279015bb5ae9420",
-                      "size":  16530
+                      "sha256":  "7834a25169e8665a4e1a80cfbbc7bafe6bdd6feb173cabee048a5cc9d022addb",
+                      "size":  312545
                   },
                   {
                       "path":  "Data/World63/TileRock07.OZJ",
-                      "sha256":  "7aa3d6a6375be817a416961938c9d552da6907892b4b0f4c1ad5d13fd003bf85",
-                      "size":  92612
+                      "sha256":  "dd6b670579a29f82cc6fa9becc7518141b2750ceedd98e55b0a23a54d56388b1",
+                      "size":  162734
                   },
                   {
                       "path":  "Data/World63/TileWater01.OZJ",
-                      "sha256":  "07ef44761898d4ef1be04852bb1bf65b5d9b326380e39ab8f960b849b561ab8f",
-                      "size":  33398
+                      "sha256":  "048a9582290d5fe62789da676ab4451ff009396f47977aa0e6ef1776d696c14d",
+                      "size":  74501
                   },
                   {
                       "path":  "Data/World63/TileWood01.OZJ",
-                      "sha256":  "ab59f486862462ddfef5a3112f9ca14f199febd5ae19429546e8724654331ffb",
-                      "size":  94412
+                      "sha256":  "46420e82d3898360b2d66eadbbece913ced9b6dc2158b35ad621e93471ca9812",
+                      "size":  135637
                   },
                   {
                       "path":  "Data/World64/EncTerrain64.att",
@@ -146795,12 +146800,12 @@
                   },
                   {
                       "path":  "Data/World84/EncTerrain84.map",
-                      "sha256":  "11f1413a5285d184779d056ba4a4b886cc4da0a7b7f00356306d5477d45f3770",
+                      "sha256":  "d594e125e9d12644e5b504f65dd38ff11e7c10c599b1c435e03c15b82d1189a3",
                       "size":  196610
                   },
                   {
                       "path":  "Data/World84/EncTerrain84.obj",
-                      "sha256":  "3b5ecb4470aec6b336eb559cd8669bb062908367769eb6932cb43a70c4f7e34f",
+                      "sha256":  "f2ecda6df31dd343131fa7efa370cf35814238b8efcaba21f5b1bb5976b1e20e",
                       "size":  108634
                   },
                   {
@@ -146885,12 +146890,12 @@
                   },
                   {
                       "path":  "Data/World85/EncTerrain85.map",
-                      "sha256":  "eca432bfac3000d8ad515e172fd804d4660d6c01b26e18b79cebcbef151cc335",
+                      "sha256":  "a7ccc20a7b06514c241f6e78e867497796e00b9f3bb53844c32509948844489b",
                       "size":  196610
                   },
                   {
                       "path":  "Data/World85/EncTerrain85.obj",
-                      "sha256":  "52ae4408c3627d3dfdd6aa161e1bb6cb2774c17c9a4a742d7716a5cc551b04cf",
+                      "sha256":  "ac47d2d17a014ac0d822d7dfb4fc26040fb4f2966c7ee37f47d151b3173ac0ab",
                       "size":  85654
                   },
                   {
@@ -146990,12 +146995,12 @@
                   },
                   {
                       "path":  "Data/World86/EncTerrain86.map",
-                      "sha256":  "c5a4e0bf542063fdeeeefed1126bbb750141143b6144b610478b484fd01dea22",
+                      "sha256":  "1716db4daa42804b440607b34bdad43f3ab348117e3503136ee525db631fe809",
                       "size":  196610
                   },
                   {
                       "path":  "Data/World86/EncTerrain86.obj",
-                      "sha256":  "d65fd90d65dcfc0c7dc81749e94fefc98b1e9a55e5a38b0f7db7ab663f704092",
+                      "sha256":  "2368c01d2f232cd0916ef3b2746f9694cda8059c1fe45e39ecb355921611e3b9",
                       "size":  90604
                   },
                   {
@@ -151030,13 +151035,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "cf1f4f392c5a32a06d0bbf2b51accf55fc7b82c3e720a5953493f9dd93648409",
+                      "sha256":  "ae6bb1f4d40bc17a9935ad3ad3bf4e4e4de151b3b101046cda90fc78312df99b",
                       "size":  4199400
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "96966a6a57ed0a36af8f103c604883c1219853fd3d915ede07c3a5a90da466ce",
-                      "size":  18122736
+                      "sha256":  "28afe65d40e39a33a1c828e531699bcfb5136f603fc4fa1caf4c146186eb5e56",
+                      "size":  18170344
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -151045,8 +151050,8 @@
                   },
                   {
                       "path":  "MuHorizon.CrashReporter.exe",
-                      "sha256":  "8f76b7f7e58c9e40469d54f1b897245423f2db4fe51d34e88d296345a9d79c06",
-                      "size":  110635216
+                      "sha256":  "7efd49efe6afe9f71343d39e92fb09eb988c4871b332cd5df1d773d641733c28",
+                      "size":  110639312
                   },
                   {
                       "path":  "ogg.dll",
@@ -155423,6 +155428,1051 @@
                                            "size":  2816
                                        },
                                        {
+                                           "path":  "Data/Object1/angel_stone_statue.OZJ",
+                                           "sha256":  "d63071ee5f613ed145a9fb910c1373eb5b44bc1e920922fc59251621a611d209",
+                                           "size":  27375
+                                       },
+                                       {
+                                           "path":  "Data/Object1/apple.OZJ",
+                                           "sha256":  "9eb1d8793b8dcb1912364e00f90cc3d09de8472ac119ba297641ddc3d8c1273d",
+                                           "size":  1082
+                                       },
+                                       {
+                                           "path":  "Data/Object1/badge_02.OZT",
+                                           "sha256":  "d13dfddccb4fb5edec2e4c058b8809327e85a2621957b6cc03b074f183bd2e09",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/badge_03.OZT",
+                                           "sha256":  "301f5cf471098f9d38bd62c89cf6c5b3ab8478c5e654ad4badca10731e17aa6c",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object1/bird.ozt",
+                                           "sha256":  "5ddb8cc096551db39a2a8cb42a009c84119a78fd8abbf2ed59260df19ae5208b",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/bookshelf.OZJ",
+                                           "sha256":  "0c9f8b5f5aca586441dbe8fcb39f116df993916460094debd1902830a7f3ca71",
+                                           "size":  56858
+                                       },
+                                       {
+                                           "path":  "Data/Object1/bottle.ozt",
+                                           "sha256":  "575175244fe509e4b902b6ac529a9480bc38f7cac1f20ebc87a0e19d66af87f7",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/bridge_01.OZJ",
+                                           "sha256":  "abe0ba05b37a44c144f360ce6e86eb57c1b7951ca4ed33ea56340283f51051c1",
+                                           "size":  80124
+                                       },
+                                       {
+                                           "path":  "Data/Object1/Butterfly.OZT",
+                                           "sha256":  "9ad07c15caf48f7c1136bc028116551363ec11f2ca3a3492989ebbd4954455d0",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/c_wall04.OZJ",
+                                           "sha256":  "76835f93440cafa092bc78f44f46f680531e374b857033512cae7139f1a954b7",
+                                           "size":  38084
+                                       },
+                                       {
+                                           "path":  "Data/Object1/c_wall05.OZJ",
+                                           "sha256":  "8b8ac8487e16deb623e71920e95ae64ba7dd4f404c993df18a4691f1528bc18f",
+                                           "size":  39284
+                                       },
+                                       {
+                                           "path":  "Data/Object1/c_wall06.OZJ",
+                                           "sha256":  "3afff7b3541d0628067e44a14896db090720f0ddbcebaeecdf7a437d750765f9",
+                                           "size":  41857
+                                       },
+                                       {
+                                           "path":  "Data/Object1/candle.OZJ",
+                                           "sha256":  "6c66d16be9ec72a537f9d5416f4c011b93ec6869c812d1df1f50a3a1cef9e828",
+                                           "size":  6015
+                                       },
+                                       {
+                                           "path":  "Data/Object1/candle2.OZJ",
+                                           "sha256":  "709e0898b0f103063c0c9b84d0501360a9bc4771ccd0ec89079b5ef7c780b054",
+                                           "size":  1286
+                                       },
+                                       {
+                                           "path":  "Data/Object1/chair2.OZT",
+                                           "sha256":  "199bdedc3e3b448004168371f2df2b7121400c4f8c3ef55544cc68a564de4847",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/copra_gate.OZJ",
+                                           "sha256":  "4dc57c5a04f200781bf90142b6db69a206750214d117523deb8135225d5a1b48",
+                                           "size":  30119
+                                       },
+                                       {
+                                           "path":  "Data/Object1/desk_big.OZJ",
+                                           "sha256":  "4fd5f045247173d76176d1b192481eaae8d777e049d64f0ae5dd9a9d36c40d8a",
+                                           "size":  60796
+                                       },
+                                       {
+                                           "path":  "Data/Object1/doorknob.OZT",
+                                           "sha256":  "7b96cff74bd3213b5398bb43b10227d860de389b2ddba4cb936ce3b1c3747f41",
+                                           "size":  4118
+                                       },
+                                       {
+                                           "path":  "Data/Object1/drum.OZJ",
+                                           "sha256":  "4ff3f681c5a9f71277e0f37ca101fdea5755857ee5a38862167e1fb4b5690762",
+                                           "size":  33423
+                                       },
+                                       {
+                                           "path":  "Data/Object1/fire_01.OZJ",
+                                           "sha256":  "f654d39c96d89e11a48a02209721f95690f53c547019a9bcd3031713e05b4fc4",
+                                           "size":  3415
+                                       },
+                                       {
+                                           "path":  "Data/Object1/fire_02.OZJ",
+                                           "sha256":  "c7214c31e50466008641817a660f3f62b7fb3910c8fe228d2b4f18b6d38aed6d",
+                                           "size":  1942
+                                       },
+                                       {
+                                           "path":  "Data/Object1/fire_light_01.OZT",
+                                           "sha256":  "abccf5bd0c4bf5e0cb3ef001958b37a0a7a454f5da12fd4f0036f062b5171c9c",
+                                           "size":  9238
+                                       },
+                                       {
+                                           "path":  "Data/Object1/fish.OZT",
+                                           "sha256":  "1d9635078ab8eec224aac98f1116667ff0b633feea5d0bfa40d31cba9d700fb1",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/grass_01.OZT",
+                                           "sha256":  "89feb5e98c93725ce2a95a255e392e839c0bc49ac3e606a4ce745ac253ea52bc",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/grave_01.OZJ",
+                                           "sha256":  "f66ece7b25cb8849024dc259db7a236b135b1363924a03c604487ebd40faa006",
+                                           "size":  28783
+                                       },
+                                       {
+                                           "path":  "Data/Object1/grave_02.OZJ",
+                                           "sha256":  "c78fdcbd4bbcf17c5fbd3465c99f57bb63e9cc6717e19796d824c15ccb5ef45a",
+                                           "size":  39280
+                                       },
+                                       {
+                                           "path":  "Data/Object1/horse_drawn_01.OZJ",
+                                           "sha256":  "bc3f327dd9bc40ea1ea780a0a49c71920c9257eee59652823fe1554d1a5e7619",
+                                           "size":  93321
+                                       },
+                                       {
+                                           "path":  "Data/Object1/horse_drawn_02.OZT",
+                                           "sha256":  "909b4104106cf37c8bd52c0c4df278822a67347824cd3d7742605eb2af0edbb3",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/horse_drawn_03.OZJ",
+                                           "sha256":  "c7739bd476227b802e847ce757f1a03c82d446d6f9df3b29775303841b872cc5",
+                                           "size":  6591
+                                       },
+                                       {
+                                           "path":  "Data/Object1/jar_01.OZJ",
+                                           "sha256":  "514dfadd96c39e432e994f5ff0644db3be16476990092b060d89301ea5f8fd7e",
+                                           "size":  25654
+                                       },
+                                       {
+                                           "path":  "Data/Object1/joint.OZJ",
+                                           "sha256":  "e70f52ba8e0274b854356acc3c4c2986a69ad68c2f797c7d7e57fa3b034d4e0a",
+                                           "size":  3508
+                                       },
+                                       {
+                                           "path":  "Data/Object1/light.OZT",
+                                           "sha256":  "33fc7d77dca5009564a2a0f9ba40797c2bb025b1f172b71bf6996229801112cb",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object1/light2.OZJ",
+                                           "sha256":  "5c41a69d929c8910a3fca1e1922cacd6811d1d88f76cdad844c898903a104e14",
+                                           "size":  1503
+                                       },
+                                       {
+                                           "path":  "Data/Object1/light3.OZJ",
+                                           "sha256":  "28b2c132fa366e178af55a2e25b63af67d1665888feb3d2064d506f726810a9b",
+                                           "size":  2143
+                                       },
+                                       {
+                                           "path":  "Data/Object1/merchant_moster_a01.OZJ",
+                                           "sha256":  "f48cbc0ad4d0f9e64c688fc3aa56c59d265d35f231a3f105c366df6f13920210",
+                                           "size":  60884
+                                       },
+                                       {
+                                           "path":  "Data/Object1/merchant_moster_a02.OZT",
+                                           "sha256":  "830b39f31d7dd30e2de8c1e062567b0fbc139500ad685c42a95cbe4aed247b7b",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object1/merchant_moster_b01.OZJ",
+                                           "sha256":  "8c1f0082254b37e9b741d3809f06d18f3d38a65ea84fdf47b15ae17359e853c2",
+                                           "size":  33080
+                                       },
+                                       {
+                                           "path":  "Data/Object1/mushroom.OZJ",
+                                           "sha256":  "fb965a1dd0edf4a37c36d9f9ba951d10a783c9235cf0fdbb3b166b45ef5d835f",
+                                           "size":  3568
+                                       },
+                                       {
+                                           "path":  "Data/Object1/notice.OZJ",
+                                           "sha256":  "4c1568799a8e0a31eb9e92a9b218276c76862a765e290dff94b95d9315090560",
+                                           "size":  11005
+                                       },
+                                       {
+                                           "path":  "Data/Object1/plate.OZJ",
+                                           "sha256":  "f63e483ebe584b235e2c1b8a2ec936ae6f61d057aa007ac0879904e1f285f32a",
+                                           "size":  2638
+                                       },
+                                       {
+                                           "path":  "Data/Object1/plate2.OZJ",
+                                           "sha256":  "3560c95ae30852190853c978c23c2b877df7f61210548b6de00085ef56244f64",
+                                           "size":  3555
+                                       },
+                                       {
+                                           "path":  "Data/Object1/pot.OZJ",
+                                           "sha256":  "2174be4937d6ba324d89d2fa49e0c8a8a01aac9c303be7ced85a504d0daa515b",
+                                           "size":  4623
+                                       },
+                                       {
+                                           "path":  "Data/Object1/pot2.OZJ",
+                                           "sha256":  "ffc1e962f69b3db7c5ec7dd95600a761e3b406a1824bdf79b3258dcc2993f5ca",
+                                           "size":  3880
+                                       },
+                                       {
+                                           "path":  "Data/Object1/pot3.ozt",
+                                           "sha256":  "7f43e12ee5c27a5a972b7d005e64a0cb9732e9eaaeb71a9d5cb25d492e872143",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/reagon_waterspout.OZJ",
+                                           "sha256":  "a3b60f292f9cf26a01413ca18f1d24cb9f4d58ee8b07f878ff5b0aeb33c85d15",
+                                           "size":  25179
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship01.OZJ",
+                                           "sha256":  "ec75de0c9f00bd72561dec67e45abefe068e24375aaf76342334d8c42431c345",
+                                           "size":  39944
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship03.OZJ",
+                                           "sha256":  "23474cf2ab14870e3d708a09817289d9dc9c3bc50f14dfff7d5d58e606e00ad1",
+                                           "size":  7235
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship04.OZJ",
+                                           "sha256":  "2802fe64a34395e2cc5e7e4e85fe9b90cc1170d9c9afdcc0edb075a706da31c9",
+                                           "size":  22053
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship05.OZJ",
+                                           "sha256":  "3d195a46d8917765c7c4786aaef6e829696f390a9f973b356d19ab04c2d26360",
+                                           "size":  2588
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship05.OZT",
+                                           "sha256":  "93efc59309031e0ec5daa341bb0309ce1d2de46f8b8de5449f74dec269c52dda",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship06.OZJ",
+                                           "sha256":  "c9ee71dfd6e049e8267d69a2f7f266845c8706f6b2b0860acbcdb9e31d48ad39",
+                                           "size":  1398
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ship07.OZJ",
+                                           "sha256":  "94701484bef0b47dfc261350a7277d7c7c0d645f7d883a437cb37b9f40fb8210",
+                                           "size":  62773
+                                       },
+                                       {
+                                           "path":  "Data/Object1/signboard.OZT",
+                                           "sha256":  "113a0a15ad58c97361fc5b277b1b76468e17864713b357b43a610fbb1788323c",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/steel.OZJ",
+                                           "sha256":  "d24b644bbbfdaea1538401371c379fc245324f00101f1a5d12669e423857fd55",
+                                           "size":  2620
+                                       },
+                                       {
+                                           "path":  "Data/Object1/steel_barred_a.OZT",
+                                           "sha256":  "441dd149f6573274c92a183b72896c2e9c5daac06dcf09b8c51ab6fbee20c549",
+                                           "size":  131094
+                                       },
+                                       {
+                                           "path":  "Data/Object1/steel_barred_b.OZJ",
+                                           "sha256":  "23ac3eb653834ec54a8d742c83d4c01968ae86f7df0afe5564c8aff6a2101562",
+                                           "size":  2876
+                                       },
+                                       {
+                                           "path":  "Data/Object1/steel_barred_door.OZT",
+                                           "sha256":  "35c033aad9110019b9821a7a16f539eaf21e335c8e0b47e9fc71e62587fe86f2",
+                                           "size":  131094
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ston01.OZJ",
+                                           "sha256":  "2f9a21aeced7471c4599d3cb1893b73a5aae848d6d301697d82b46caebec8ef0",
+                                           "size":  41519
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ston02.OZJ",
+                                           "sha256":  "1b8c127a181a71f0101f812a6a837cb95201c53658284123d373034802ead0a6",
+                                           "size":  48649
+                                       },
+                                       {
+                                           "path":  "Data/Object1/ston02.OZT",
+                                           "sha256":  "00f0ca2d1c97fe9ecbac34fe97e1f76fd9aa984388b8ebb4b397281073b838f8",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/stone_statue01.OZJ",
+                                           "sha256":  "e98036e115f3f411a5fa52ea9af83bbc681974f09ca077fc229d8023fb5ecebc",
+                                           "size":  30885
+                                       },
+                                       {
+                                           "path":  "Data/Object1/stone_statue02.OZJ",
+                                           "sha256":  "4df28462650a8538cae9baa803b41e844c2112ccddf97543025d151c444877fa",
+                                           "size":  27080
+                                       },
+                                       {
+                                           "path":  "Data/Object1/streetlight.OZJ",
+                                           "sha256":  "9a4e9693a8ccef0e97bcca3f60d454c7f154934d9baca9fe806fada85e20793d",
+                                           "size":  11071
+                                       },
+                                       {
+                                           "path":  "Data/Object1/streetlight_brightness2.OZJ",
+                                           "sha256":  "76f08e3dd38b98386550af603aed569abb5e0a4c83d251a29ee545e3a00eddc0",
+                                           "size":  2940
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_01.OZJ",
+                                           "sha256":  "089cfbb15f63fd5fa7810932db4cada3e302b6ec6b72e1d6568c3c02986bd0c2",
+                                           "size":  13998
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_02.OZJ",
+                                           "sha256":  "5ab221b2b0ca0e886ef884ef596c53ff34b252770a9bb465189fbe66b56c06a4",
+                                           "size":  6746
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_03.OZJ",
+                                           "sha256":  "fd6868e2467535cfa05a1bc671db27f56ae8b05e48048f58511ceaeab53a8325",
+                                           "size":  12840
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_house01.OZJ",
+                                           "sha256":  "f6c905e775abb5489611476091dae533985c284e63235084ddd29f57de926f06",
+                                           "size":  64959
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_space01.OZJ",
+                                           "sha256":  "dec7ab46c33a054d762be8ce7efd0f0c02569ff0bbd4abba5be42b222089315e",
+                                           "size":  3055
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_ston01.OZJ",
+                                           "sha256":  "df0a42156af6b1f5542dd4442db9397b13d4d26f1a36af29181331e8774d86af",
+                                           "size":  36855
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_ston04.OZJ",
+                                           "sha256":  "ef394a4c6cd7148c7c33094072944a934f20cc1524810a275e4d231470d2834f",
+                                           "size":  37519
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_ston05.OZJ",
+                                           "sha256":  "356783b12b93102a13bc947a82c137be63597320c8c964e2176c902efd02278a",
+                                           "size":  32872
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_ston06.OZJ",
+                                           "sha256":  "d3f93709b47cb52cef41f199c0816e01ac6893b533e869a9a01ee4a21864658d",
+                                           "size":  56626
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_ston07.OZT",
+                                           "sha256":  "31feb774236df68ab1cd24124d9f9caf5c4dbadb30f40169c615e2adf8b4407a",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_windows01.OZJ",
+                                           "sha256":  "8c30bb59f170bef47d9599733ff6fbc3b03f004382d3041822e2cb418cfd06d7",
+                                           "size":  11150
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_wood01.OZJ",
+                                           "sha256":  "bdc64c307de83ef7687aded4fe7b922124f4d7679e2a877d5ff821b312846e4a",
+                                           "size":  35415
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_wood02.OZJ",
+                                           "sha256":  "32d6c102c164fd51360f96f206272b0814c0a569679b9d100b896fbe66bc137b",
+                                           "size":  40307
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tile_wood03.OZJ",
+                                           "sha256":  "47aa5a6a461a8d865b0e5c7dbf2c768843c6a8686479134f50ade577eeb9a6aa",
+                                           "size":  27582
+                                       },
+                                       {
+                                           "path":  "Data/Object1/TileGround03.OZJ",
+                                           "sha256":  "0e908a64b5fce72564f9ac6b000faea68ad1fddc9815aeea0ca1fec87da35008",
+                                           "size":  32966
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tombstone.OZJ",
+                                           "sha256":  "36ec8790a324fd1336c35d7539cc460544017039d03cdb6422441e7a7ba005ad",
+                                           "size":  28700
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tombstone_big.OZJ",
+                                           "sha256":  "3433ac048077d08697824eb7aaec6f4ddad36a701443007d49df3680765fc219",
+                                           "size":  36929
+                                       },
+                                       {
+                                           "path":  "Data/Object1/treasure_chest.OZJ",
+                                           "sha256":  "dc831a529f67647a82e83b5dad131fd6c3abbe7a61aa4c47c380faf67a1143d8",
+                                           "size":  37309
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree.OZJ",
+                                           "sha256":  "dcf225b861b2925bd1c9392713944e422000a8a166e05124d529f60f5e71f74e",
+                                           "size":  55754
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_01.OZJ",
+                                           "sha256":  "3e2a832804a3f169563db69f1dbd4c3444e84577dff611eef120cc83d3a74886",
+                                           "size":  21770
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_01.OZT",
+                                           "sha256":  "7f54458922b79fe5a55f780583508c1aa52eba26cca9b9d4d343c738a39d2f5e",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_02.OZJ",
+                                           "sha256":  "5b179fbf56ee41ff0cd7a085dd9c488018d91a65434bf4768472b96f491d0ffc",
+                                           "size":  27302
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_02.OZT",
+                                           "sha256":  "dd03dc5322cc0ba0484ab2d2670d4072832eeb2c7948817fea41d253f5b24654",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_03.OZJ",
+                                           "sha256":  "7402cd9fadf8b885ff131e4b74715e6e94be76032ce0ce30536891295d441934",
+                                           "size":  18624
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_04.OZJ",
+                                           "sha256":  "40cab2a89b3bb23030eb2d01892174db6b62469309b3e63d688732073025306c",
+                                           "size":  3656
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_04.OZT",
+                                           "sha256":  "dbd5af21d42aaa6d8154f50617389c660f932a7a0370bbe65e1f573a1ce7a369",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_05.OZT",
+                                           "sha256":  "7f03780fbab0bb4a58957989160da7c4d7f1888827dd5886a63e1e2d2fcef05c",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_06.OZT",
+                                           "sha256":  "6e12f5d7e2f49f31c4c2e5bd73c84eb49ca938b5a08921e91fb143eb90a7e7a8",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_07.OZT",
+                                           "sha256":  "82d62ef64cf98b804cd2ed4f5e4409621ed9f9d56956bd013dd533918fc6363e",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_08.OZT",
+                                           "sha256":  "5ec14e3724f239e0ad35851dfc5c4ef5e18eaa703872c5610766252fd67b71ea",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tree_09.OZT",
+                                           "sha256":  "13606167401214976cf0175004bae3692bd850523990e94ef05f341d16284cd1",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object1/Tree_a.OZT",
+                                           "sha256":  "188b3d23047e0406b0f3368e9877a45c7bdf079604ef60128a00cca132ce240f",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object1/tub.OZJ",
+                                           "sha256":  "877a00559e4ec38fdb1e835a2dc28b8cd38ea24aa8b32270fe9d79d31423f6ca",
+                                           "size":  15915
+                                       },
+                                       {
+                                           "path":  "Data/Object1/well.OZJ",
+                                           "sha256":  "3328940089d63b626f0917d345e1a875e0288b01a26fc5f3d66c60264c1e217b",
+                                           "size":  53793
+                                       },
+                                       {
+                                           "path":  "Data/Object1/winecup.OZJ",
+                                           "sha256":  "e67c97233a11e0f6a121f1223866339fa8bf4f5b27ad29ededfc860b2a7deb87",
+                                           "size":  3830
+                                       },
+                                       {
+                                           "path":  "Data/Object3/apple.OZJ",
+                                           "sha256":  "9eb1d8793b8dcb1912364e00f90cc3d09de8472ac119ba297641ddc3d8c1273d",
+                                           "size":  1082
+                                       },
+                                       {
+                                           "path":  "Data/Object3/art.OZJ",
+                                           "sha256":  "8d880ff5603746b13c613df849a7f1ace6aa1863eba784803f79e35e5ec1a966",
+                                           "size":  17282
+                                       },
+                                       {
+                                           "path":  "Data/Object3/aurora.OZJ",
+                                           "sha256":  "7393d43ed898773e4fe9db8c418d8be31bd729f111970b756bbb106c631c7d26",
+                                           "size":  11459
+                                       },
+                                       {
+                                           "path":  "Data/Object3/badge_01.OZT",
+                                           "sha256":  "025dc1f8a8c99ae4a08359f4e7da744970913c3fbc96747021d2a33aa5085fee",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/badge_02.OZT",
+                                           "sha256":  "d0e4939efb559ba6a5eb6fe27bde477c9c7a6268c7eaa749a238568dab28a398",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/badge_03.OZT",
+                                           "sha256":  "8483dba29a8fcae4cde0915d08211f3fe2412cc5655d48b673b88aa6b309a62b",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/blockhead.OZJ",
+                                           "sha256":  "7953bae0382aa8f47c19a9e9b41146a011f331fafefe3f4a92b6bb33e175d701",
+                                           "size":  6012
+                                       },
+                                       {
+                                           "path":  "Data/Object3/books.OZJ",
+                                           "sha256":  "d73edd769a799ef99a291e8f4303ddd848f76412822ca918f652664266017233",
+                                           "size":  3729
+                                       },
+                                       {
+                                           "path":  "Data/Object3/bookshelf.OZJ",
+                                           "sha256":  "ea55a7bb3e9df1f9216efdffd539610a7735f2b32c51f89ee5689a39c18b642e",
+                                           "size":  38764
+                                       },
+                                       {
+                                           "path":  "Data/Object3/boots_11.OZJ",
+                                           "sha256":  "727c9f89792da6d83124ff6f35aa0a787c2abf7fda15ab83422eae8b1612b1ab",
+                                           "size":  14971
+                                       },
+                                       {
+                                           "path":  "Data/Object3/bottle.ozt",
+                                           "sha256":  "6c3854488ef2c2a013c9b822c76afb91e2afa116c4f39433fa76f80372c6b08f",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object3/bridge01.OZJ",
+                                           "sha256":  "e3f71475869b1fb36e7d9ec5fcffffa2e35afd607bdb56caa5d5b46820ecb291",
+                                           "size":  5956
+                                       },
+                                       {
+                                           "path":  "Data/Object3/candle.OZJ",
+                                           "sha256":  "6c66d16be9ec72a537f9d5416f4c011b93ec6869c812d1df1f50a3a1cef9e828",
+                                           "size":  6015
+                                       },
+                                       {
+                                           "path":  "Data/Object3/candle2.OZJ",
+                                           "sha256":  "709e0898b0f103063c0c9b84d0501360a9bc4771ccd0ec89079b5ef7c780b054",
+                                           "size":  1286
+                                       },
+                                       {
+                                           "path":  "Data/Object3/chair.OZJ",
+                                           "sha256":  "22d5ad2ac37516a0e7227bb33655f011aca55fa44288acf5ff2fc355f1029014",
+                                           "size":  9685
+                                       },
+                                       {
+                                           "path":  "Data/Object3/chair2.OZT",
+                                           "sha256":  "8810bec5380f1b02496cbc94f8771f00666c417ddbcc78d802784a367fd26148",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_01.OZJ",
+                                           "sha256":  "315813950ce29002326b8072126659b43014703535f06ffca92e47378f5f263a",
+                                           "size":  36994
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_01_a.OZJ",
+                                           "sha256":  "7beacbce9bd382ca0e5042c13f4461fb5641d0b353bd5e25b80266c78d392efe",
+                                           "size":  9331
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_02.OZJ",
+                                           "sha256":  "87dadac463e8a76709763a97e7d1a69102a783f5cf90ba6e994cf4df92867b9e",
+                                           "size":  112298
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_03.OZT",
+                                           "sha256":  "bc419e5538038927f7bf6356d26b5036315b835a692e432fb093fd471acbd2d4",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_04.OZT",
+                                           "sha256":  "84743dd9d996d5f623c16b9732e6e26f0fd127e3d8398dd78230b70761f3f239",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_05.OZT",
+                                           "sha256":  "fd671f85e9a1903e891ed4246ca848aa4ac70aee5d3855e9489f85a043534be9",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_06.OZT",
+                                           "sha256":  "d875145e4c71fb98db020191a34c4c5ed23d98672ee117e9fb715fe17afe4e61",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/cho_wedding_07.OZT",
+                                           "sha256":  "f3c5d80e686cfb664275ae30a242c8af9288e300c5bb46dfd3b1d748b5b79424",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/deer.OZJ",
+                                           "sha256":  "d73f356eaa0bf1071e2ddc51e5d0acf4eeb47132b9d692054d7fe2f8fd68e732",
+                                           "size":  24650
+                                       },
+                                       {
+                                           "path":  "Data/Object3/desk.OZJ",
+                                           "sha256":  "7b40961d44ab81038295afa03569bbe7b6781722dc43535686697257645e95a3",
+                                           "size":  31568
+                                       },
+                                       {
+                                           "path":  "Data/Object3/desk_big.OZJ",
+                                           "sha256":  "658dcf8bca2a51402043f40c56a5403f1a93563a6332d642617115a344bcd41b",
+                                           "size":  32432
+                                       },
+                                       {
+                                           "path":  "Data/Object3/devgate1.OZJ",
+                                           "sha256":  "522c9615b3f4cbaaf7102941b7345b81b4d86219e987314f0e2212a74a7b9cd9",
+                                           "size":  163578
+                                       },
+                                       {
+                                           "path":  "Data/Object3/devgateice.OZJ",
+                                           "sha256":  "9a3683cc94b7b986105ab365e7d9441ed2daa7d62a35c654596a6d37f1c10e3a",
+                                           "size":  77285
+                                       },
+                                       {
+                                           "path":  "Data/Object3/devgateice_R.OZJ",
+                                           "sha256":  "de0df7c516d1c88703b221452352f19e5d383cd4ead8f012bddb1ba3816f7d3a",
+                                           "size":  12382
+                                       },
+                                       {
+                                           "path":  "Data/Object3/dog_g99.OZJ",
+                                           "sha256":  "c197d49618d903e10d9f335f051f3fb1ed89c2e3fc2a667d903432fe2c70a2ab",
+                                           "size":  27756
+                                       },
+                                       {
+                                           "path":  "Data/Object3/dog_g991.OZJ",
+                                           "sha256":  "8f1dc216ad8c9598c3f77699083d263d938e57dd1a06e07424762f68623db452",
+                                           "size":  27177
+                                       },
+                                       {
+                                           "path":  "Data/Object3/drum.OZJ",
+                                           "sha256":  "efcd538e5fbac661d4997e32d2ff16a9ccbb4551956077602c02297e6ac06a9a",
+                                           "size":  35149
+                                       },
+                                       {
+                                           "path":  "Data/Object3/drum2.OZJ",
+                                           "sha256":  "66d5a536bb2afe936c536e2670b89d559672dfc1c92a17fb65db62fe508c7e11",
+                                           "size":  13504
+                                       },
+                                       {
+                                           "path":  "Data/Object3/drums.OZJ",
+                                           "sha256":  "e498e525344e410a5703e17608fb8b8424aab125879cc6977efa9ff993930e44",
+                                           "size":  33445
+                                       },
+                                       {
+                                           "path":  "Data/Object3/feather.OZT",
+                                           "sha256":  "42ee1d59a42a027b25e644f24a59c2bac167f92e0c3c07921ec353082c0a2239",
+                                           "size":  4118
+                                       },
+                                       {
+                                           "path":  "Data/Object3/fire_01.OZJ",
+                                           "sha256":  "4ce313bf87a1382266d6e2837fab4cd2beae2c3f969e38ba89def92f21e88ca3",
+                                           "size":  8746
+                                       },
+                                       {
+                                           "path":  "Data/Object3/fire_02.OZJ",
+                                           "sha256":  "c7214c31e50466008641817a660f3f62b7fb3910c8fe228d2b4f18b6d38aed6d",
+                                           "size":  1942
+                                       },
+                                       {
+                                           "path":  "Data/Object3/fireplace.OZT",
+                                           "sha256":  "6c515342a154b59f8c7754fb9aafd6c47f7049d037428d81b8a3c36a3913d145",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/fireplace_down.OZT",
+                                           "sha256":  "ba2f7aca701f6721d0a8ae149f6ab2fd102adbd6ba7255ff88703f214718adf6",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/giftbox_blue.OZJ",
+                                           "sha256":  "87c89fb49f2907d09c5d9e9d947648fc05155cbce18408bc1f79bf167109143c",
+                                           "size":  31053
+                                       },
+                                       {
+                                           "path":  "Data/Object3/giftbox_green.OZJ",
+                                           "sha256":  "514117b295b4336b5fa038e69c9d5c398ea6c26106399ac9ff1cce7ee6f35fad",
+                                           "size":  30148
+                                       },
+                                       {
+                                           "path":  "Data/Object3/giftbox_red.OZJ",
+                                           "sha256":  "f6dcf4e4609b960882f631617d9cd01651338d86f9a4b51a3dc47dd08ee46476",
+                                           "size":  43323
+                                       },
+                                       {
+                                           "path":  "Data/Object3/gloves_11.OZJ",
+                                           "sha256":  "874bf8566fafa36251be6b13bab9b7c69748fc94db7978d8350789f52c5dd422",
+                                           "size":  14639
+                                       },
+                                       {
+                                           "path":  "Data/Object3/gold.OZJ",
+                                           "sha256":  "40025ccc63b710df9fdfcf8c2daa37f561432bfdb547e5c0f5bbb27362737531",
+                                           "size":  10135
+                                       },
+                                       {
+                                           "path":  "Data/Object3/guard_hair.ozt",
+                                           "sha256":  "3cf0bac138d95ee1531e8e827067bbd0392350a4e772f50425f88de07bf5a0ea",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object3/han_ax1.OZJ",
+                                           "sha256":  "2e265cb5802e912beb0a455f770b1a7a91b3dcf83cfb4c8d58fc5879df9d713c",
+                                           "size":  3208
+                                       },
+                                       {
+                                           "path":  "Data/Object3/han_ax2.OZT",
+                                           "sha256":  "179318cf9d8db92fdcdfffaa0e916cc614d3019733d84cf82aba21ef29ccb02c",
+                                           "size":  131094
+                                       },
+                                       {
+                                           "path":  "Data/Object3/han_misle.OZT",
+                                           "sha256":  "787284ff70f992fa1684c395eba74ff09085bfdf4de1396e6bc7768d7bcf72d8",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/han_mistl2.OZJ",
+                                           "sha256":  "3d60f981077b96fb24ab2f708d86f2aefb4be47c4b889c6c39969ad36c691175",
+                                           "size":  31248
+                                       },
+                                       {
+                                           "path":  "Data/Object3/head_11.OZJ",
+                                           "sha256":  "169aa4b6ef298549f18f2bc8aaa20fce87fe7231345d545241c0037d30967b95",
+                                           "size":  8821
+                                       },
+                                       {
+                                           "path":  "Data/Object3/house_stone_out.OZJ",
+                                           "sha256":  "3faf41155f9f486894c3260abe573cedcc21091a936ef97f0c4af3261e495064",
+                                           "size":  43639
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ice.OZJ",
+                                           "sha256":  "acbf465e1b49558d214faebf930b58b0b674b46bcec58748d9e19f474d7c9469",
+                                           "size":  28094
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ice_block01.OZJ",
+                                           "sha256":  "ae56d4fd2225fe3384fecf83e585ab1d27722bcc0befaf7145bc781bca52ca7c",
+                                           "size":  134108
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ice_block07.OZJ",
+                                           "sha256":  "2505587100a776dbcc15548221068578180c48dba051980c10fc48cbbdc606ee",
+                                           "size":  125239
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ice01.OZJ",
+                                           "sha256":  "463bd1d1a8cd9263a3ff0682ff7050fe1b7573a118590f19f31327418a8c4fd6",
+                                           "size":  16264
+                                       },
+                                       {
+                                           "path":  "Data/Object3/Javelins03.OZJ",
+                                           "sha256":  "b634304acf8b99df780e33961d0931df0169f86aa42015b746d78e27492576e5",
+                                           "size":  2699
+                                       },
+                                       {
+                                           "path":  "Data/Object3/knifestone.OZJ",
+                                           "sha256":  "7d2598aa4f14538f52f84b9df409d3be646b50fe24c41922c4ce3639ff7d5176",
+                                           "size":  14522
+                                       },
+                                       {
+                                           "path":  "Data/Object3/leaf.OZT",
+                                           "sha256":  "8840b9f4c534ee06d3861836350c689dda3095d63da5a40602d1d4be204397ca",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/light.OZT",
+                                           "sha256":  "33fc7d77dca5009564a2a0f9ba40797c2bb025b1f172b71bf6996229801112cb",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object3/light2.OZJ",
+                                           "sha256":  "5c41a69d929c8910a3fca1e1922cacd6811d1d88f76cdad844c898903a104e14",
+                                           "size":  1503
+                                       },
+                                       {
+                                           "path":  "Data/Object3/light3.OZJ",
+                                           "sha256":  "28b2c132fa366e178af55a2e25b63af67d1665888feb3d2064d506f726810a9b",
+                                           "size":  2143
+                                       },
+                                       {
+                                           "path":  "Data/Object3/lower_11.OZJ",
+                                           "sha256":  "664f6b17faff8b66695ce6cdf6cfbc36d79e76f0247e616f9839c201729a31ba",
+                                           "size":  46283
+                                       },
+                                       {
+                                           "path":  "Data/Object3/man.OZJ",
+                                           "sha256":  "5e524c63b896227d7e0561064ecfa671db35e0e203987aeb359d892ad87ebc8c",
+                                           "size":  41324
+                                       },
+                                       {
+                                           "path":  "Data/Object3/plate.OZJ",
+                                           "sha256":  "396727042f81eb4db1b0a88f34d48d5059d40cd64758839b49fa509fc876eb5c",
+                                           "size":  6647
+                                       },
+                                       {
+                                           "path":  "Data/Object3/plate2.OZJ",
+                                           "sha256":  "c12ffcb1201b9180ca4a0f26123525401b814dde923d2ddf9db95039e1455f1f",
+                                           "size":  10269
+                                       },
+                                       {
+                                           "path":  "Data/Object3/pot.OZJ",
+                                           "sha256":  "2174be4937d6ba324d89d2fa49e0c8a8a01aac9c303be7ced85a504d0daa515b",
+                                           "size":  4623
+                                       },
+                                       {
+                                           "path":  "Data/Object3/pot2.OZJ",
+                                           "sha256":  "ffc1e962f69b3db7c5ec7dd95600a761e3b406a1824bdf79b3258dcc2993f5ca",
+                                           "size":  3880
+                                       },
+                                       {
+                                           "path":  "Data/Object3/pot3.ozt",
+                                           "sha256":  "7701f5596fd10edb8d29d09f401deb0757466ff2a53d001e59af7246b7fd811b",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sdoorknob.OZT",
+                                           "sha256":  "26da1e9cfe0f7f5ad50833b5b8c5697ef1b10727270c9059588fddfbf99e471d",
+                                           "size":  4118
+                                       },
+                                       {
+                                           "path":  "Data/Object3/shield02.OZJ",
+                                           "sha256":  "85c295b47e198c33d8a0c4d7e0eafefe72e113e5cfa8c3a982f1e754f4440ae1",
+                                           "size":  16245
+                                       },
+                                       {
+                                           "path":  "Data/Object3/shield03.OZJ",
+                                           "sha256":  "0ee9d2612b660871b89cb51b317dd059402ccd49c090b8be5be0aa06ab93df84",
+                                           "size":  12727
+                                       },
+                                       {
+                                           "path":  "Data/Object3/show_ston01.OZJ",
+                                           "sha256":  "b4b1951f6e22418e80bb53217282b8c6e52a20aa58ab3936c058bb841bc17174",
+                                           "size":  26633
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sky.OZJ",
+                                           "sha256":  "5b6a24dc3f050cd85726dbc0cdb3d6b8e308cb1d48fbfc297dbfda0b21ff8f4f",
+                                           "size":  32555
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sky.OZT",
+                                           "sha256":  "9ff906147359901aaef05611de413c6640404655fe5e8884888a9c1340a76149",
+                                           "size":  8214
+                                       },
+                                       {
+                                           "path":  "Data/Object3/snotice.OZJ",
+                                           "sha256":  "986474e5b0873fe0d0a54f86f6a55f37b0ff11f81a2a568c31c84f6225268bdc",
+                                           "size":  12284
+                                       },
+                                       {
+                                           "path":  "Data/Object3/snotice02.OZJ",
+                                           "sha256":  "4104055d433b2045b376131c1d42e6a3e747fad4e0ce59164b185795f2caafcc",
+                                           "size":  12668
+                                       },
+                                       {
+                                           "path":  "Data/Object3/snotice03.OZJ",
+                                           "sha256":  "ed8b40fc281ad2955ab123784701e5214890e1aa380ba1593f39627658f9f66d",
+                                           "size":  4890
+                                       },
+                                       {
+                                           "path":  "Data/Object3/snow_ston.OZJ",
+                                           "sha256":  "a7b36c1b903464e20c11801ecfda02a5d8b6c5554ba727c540d74f590c37d756",
+                                           "size":  25605
+                                       },
+                                       {
+                                           "path":  "Data/Object3/snowmachine2.OZJ",
+                                           "sha256":  "e1067c39edc28bfcec9d9c5faef790a7979d40362998b747e5893a71631fae8c",
+                                           "size":  29647
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ssignboard.OZT",
+                                           "sha256":  "1922bcb1592ee1e60a1b03e505ed38fa8392a6d23bba2b2dd347b4d5134ee8d9",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sston.OZJ",
+                                           "sha256":  "185a42b324be69d16fe3c20eb53433f029302945de4ffd66651cac0f626e187c",
+                                           "size":  37540
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sston2.OZJ",
+                                           "sha256":  "a5c5ef676ea90b4c601f61923c1c4944724b9a766539fd23cadb02bd5a4b2409",
+                                           "size":  679
+                                       },
+                                       {
+                                           "path":  "Data/Object3/stree.OZJ",
+                                           "sha256":  "51b5c63b98e9d9340735c796771a9375084e0809dfdc153e0ee65d40d55aa0d3",
+                                           "size":  6251
+                                       },
+                                       {
+                                           "path":  "Data/Object3/stree.OZT",
+                                           "sha256":  "7445ba2ec55301fbdc6e41796692a90521adead6c123bdf62dd928203b94cdb4",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sword04.OZJ",
+                                           "sha256":  "cfc110d5a470fd23cc7ddd59ee2b3bb93fa469a916dce74ed263dc959f35fd1e",
+                                           "size":  4065
+                                       },
+                                       {
+                                           "path":  "Data/Object3/sword08.OZJ",
+                                           "sha256":  "10cfa629ff8d1700d8e3bb02f8ee8aa50967ba778fa337fb3c6e85bb4d8c38fa",
+                                           "size":  8245
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ti01.OZJ",
+                                           "sha256":  "0fddc462a196f997429e10e4c0cc6b85e1b326fd2583e5c981c13183fc0ad117",
+                                           "size":  25169
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ti02.OZJ",
+                                           "sha256":  "64da18ed3efcfac1800f5c991417a86249481b1e1ddffed9954a4317d3ca486a",
+                                           "size":  14663
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ti03.OZJ",
+                                           "sha256":  "464555d89166c936a6f1371c42ff445b47218e1b0cb7dbaeb28f194dd646eccb",
+                                           "size":  3784
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ti05.OZJ",
+                                           "sha256":  "d955522b5402a39be8362dc807f50cb0f6c43fdc05c8c6be6209a1fd55edc1ff",
+                                           "size":  31542
+                                       },
+                                       {
+                                           "path":  "Data/Object3/ti06.OZJ",
+                                           "sha256":  "227b407828cf001a60ddaa917f583be094d9c713b47a8c8274c016b6102f93e6",
+                                           "size":  12358
+                                       },
+                                       {
+                                           "path":  "Data/Object3/tile_02.OZJ",
+                                           "sha256":  "5ab221b2b0ca0e886ef884ef596c53ff34b252770a9bb465189fbe66b56c06a4",
+                                           "size":  6746
+                                       },
+                                       {
+                                           "path":  "Data/Object3/tile_wood04.OZJ",
+                                           "sha256":  "b1608b76f5392adf8858a201653072d9748a52bae75b93a4020e299856d62108",
+                                           "size":  28849
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_a03.OZJ",
+                                           "sha256":  "0f402c5549b98a39bf0fc14b337387f71fef52de7d3139e37cbc1cf25d733b63",
+                                           "size":  33230
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_a04.OZJ",
+                                           "sha256":  "a0c523738a90f168a93ad7d266cb703d10d1f2a298782cd1c5fe1eacac0296ba",
+                                           "size":  36963
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_a05.OZJ",
+                                           "sha256":  "ac65632ab2128d2e4e28597b96989ac29f5d9471f5b67a69ff68869aa8cdd57e",
+                                           "size":  24574
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_a06.OZJ",
+                                           "sha256":  "4c97529636203ddd77dca697a21ad91b83229477cd9ad7a969216625e8e22094",
+                                           "size":  10499
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_b01.OZJ",
+                                           "sha256":  "3f82d95a9d0966f48be0d8e02d3b0c1024cdfe5ca159d93e060b7da75129e4ce",
+                                           "size":  2034
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_b03.OZJ",
+                                           "sha256":  "0459aa775f9fd34267173c0b6301bd4fdd8d4b00bd02500b81b63861c1d3ac92",
+                                           "size":  28840
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_b04.OZJ",
+                                           "sha256":  "5d4a037a008033bcbdb647859c7bf0a8e2c7f52cc85c76976de6e2dcece05060",
+                                           "size":  33576
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_b05.OZJ",
+                                           "sha256":  "af8b0b625dde386bf80761c1bd7be979183c2dca70cbb4ab82ffa7470ebffe95",
+                                           "size":  34976
+                                       },
+                                       {
+                                           "path":  "Data/Object3/titel_b06.OZJ",
+                                           "sha256":  "0c447fc2e1f84d60ef17d889e7131999f4d6c98864c8ca54741d144122a5e63c",
+                                           "size":  38322
+                                       },
+                                       {
+                                           "path":  "Data/Object3/treasure_chest.OZJ",
+                                           "sha256":  "5ffbc52c568faf67151544dfd84c6967ed71278fe27fd6953a3d9a01240b151c",
+                                           "size":  12176
+                                       },
+                                       {
+                                           "path":  "Data/Object3/tree_03.OZJ",
+                                           "sha256":  "6186907484e9cd5397a9d3f928952fa8d661d524ded7797b02dbc841a2bb0af7",
+                                           "size":  21542
+                                       },
+                                       {
+                                           "path":  "Data/Object3/upper_11.OZJ",
+                                           "sha256":  "e23e945d7c16043ac10177e2d4366ecc040da7bd010f648692fea109ee4b0331",
+                                           "size":  48415
+                                       },
+                                       {
+                                           "path":  "Data/Object3/wall_door01.OZJ",
+                                           "sha256":  "e3d27f5432ae763744568944c7fb432e86b9c3b0e542eced4aea7506faba5b1a",
+                                           "size":  23690
+                                       },
+                                       {
+                                           "path":  "Data/Object3/wall_door02.OZJ",
+                                           "sha256":  "d3bff4612ec1934254f975ac7d0d273fa5f921d3218435befb2870f450ee68a4",
+                                           "size":  9363
+                                       },
+                                       {
+                                           "path":  "Data/Object3/wall_door03.OZJ",
+                                           "sha256":  "c7b734129e1a9ffa5cf6105885b9d755915300bab31797b42687832d064f4a89",
+                                           "size":  28152
+                                       },
+                                       {
+                                           "path":  "Data/Object3/winecup.OZJ",
+                                           "sha256":  "e67c97233a11e0f6a121f1223866339fa8bf4f5b27ad29ededfc860b2a7deb87",
+                                           "size":  3830
+                                       },
+                                       {
                                            "path":  "Data/Object31/au_01.OZJ",
                                            "sha256":  "26bb022a01a51ab005d6f8e7d4ac3f4efeacf499d336db9abb2e237809d316db",
                                            "size":  96579
@@ -155776,6 +156826,451 @@
                                            "path":  "Data/Object31/waterfall_R.OZJ",
                                            "sha256":  "f517a81f9427d341e0d5cbae97f9d143cc218995e1e37650a966fccaf80587f0",
                                            "size":  18065
+                                       },
+                                       {
+                                           "path":  "Data/Object4/filling_up03.OZJ",
+                                           "sha256":  "c45e420536bae75f491351cabf6db4b145765473f1510509efcf66172521029b",
+                                           "size":  3078
+                                       },
+                                       {
+                                           "path":  "Data/Object4/filling_up04.OZT",
+                                           "sha256":  "fe0a987d5ab5d4d684ad05a1908bf82cecabe01f2ab4a5199aa1284313fef17b",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object4/filling_up05.OZT",
+                                           "sha256":  "fc073b0fcd4b3439cdfc26df739566dcf5cdd157d0f88a6193fbc1695e1738bd",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower.OZT",
+                                           "sha256":  "bad2b58d05cd61b5dcac2c98bbe9a14547ee89dfc83feccd8c2368ae70d52e9d",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower02.OZT",
+                                           "sha256":  "b4b8fae647fbd72edaa873ed6909e8cfabe162ef0956b1962541d83b9e3a3a04",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower03.OZT",
+                                           "sha256":  "e97880cda3d8c6ec5e826c9d19961c7d4ec21f6c776d35cc5154b7c6a3f5a762",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower05.OZT",
+                                           "sha256":  "0c0cf7b4b07eb7115f2f6131e746ce69eb70ef3f3948322ae246a0259245fdd8",
+                                           "size":  16406
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower10.OZJ",
+                                           "sha256":  "1ebc2cd43fde20378397fffd1ced3b77d4d83a9aa79dbfcdbb31f420842cb376",
+                                           "size":  3141
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower2.OZJ",
+                                           "sha256":  "4d69d661f641cca7af372a023213f158c306c0ab5ce5318f9e2de823c3923bea",
+                                           "size":  40023
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower3.OZJ",
+                                           "sha256":  "75d79a9238d05a3afd57789a72b65bef6d53d7d9514976e2788ba12268819e61",
+                                           "size":  5614
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower4.OZJ",
+                                           "sha256":  "0373ac3f5548ee07d3c070d7c0d47091dd5338a85e81c8aacd8f998d3b8b0e99",
+                                           "size":  6575
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower5.OZJ",
+                                           "sha256":  "7062deee2bb078474151e6328206712cf2c418d8733ed0d607ee362aa0f221ff",
+                                           "size":  9129
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower6.OZJ",
+                                           "sha256":  "0403ed44b1ffa2b78daeb09b5f83ebef22d7847b10ad607a48cfd102d0561254",
+                                           "size":  25634
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower7.OZJ",
+                                           "sha256":  "29b98bfa2dee6cefbd0657e13c41dc94dec9cd8de6a2bdf1d9af496cac524344",
+                                           "size":  46366
+                                       },
+                                       {
+                                           "path":  "Data/Object4/flower9.OZJ",
+                                           "sha256":  "132f8fe6b961e25f426b7b5f5cbee0f12a520889edb171d7ab3ed47dc6a91bd3",
+                                           "size":  50106
+                                       },
+                                       {
+                                           "path":  "Data/Object4/htht01.OZJ",
+                                           "sha256":  "8d96325e9a47df5d837286a9025760ee6d3d89cfb7fde9ef6d8f4e8db6642d77",
+                                           "size":  101858
+                                       },
+                                       {
+                                           "path":  "Data/Object4/itp02.OZT",
+                                           "sha256":  "fd8c96de21b13e54f1f3aacf39192e828a08d10c7215bbf572a7a50bdd9f349a",
+                                           "size":  8214
+                                       },
+                                       {
+                                           "path":  "Data/Object4/light01.OZJ",
+                                           "sha256":  "9d36cee1d45dcb2d1f55c7536b3a1e500b3a8861c8fdf4d1f9e61263673f5ddd",
+                                           "size":  1923
+                                       },
+                                       {
+                                           "path":  "Data/Object4/metal01.OZJ",
+                                           "sha256":  "7bf08dce4b4304021149543a23621f6c8a1623e4e04295c4d2b91671eb229c26",
+                                           "size":  4182
+                                       },
+                                       {
+                                           "path":  "Data/Object4/ob3.OZJ",
+                                           "sha256":  "6c90a80383788b1509687da0e56c5073bb2783599421e9b4db9f047b490170bf",
+                                           "size":  34554
+                                       },
+                                       {
+                                           "path":  "Data/Object4/ston001.OZJ",
+                                           "sha256":  "1510af8b64ca33e812d26810727039a88bd44178160274a26ecb8d0e21340599",
+                                           "size":  46582
+                                       },
+                                       {
+                                           "path":  "Data/Object4/treea00.OZJ",
+                                           "sha256":  "67ecd0ce2236f1bf64ffdbccf2faceac6f1ae7c695bb36d5250596f37cf571fa",
+                                           "size":  58080
+                                       },
+                                       {
+                                           "path":  "Data/Object4/treea01.OZT",
+                                           "sha256":  "0c46afcbbabd49580ff77c474fccbd2a528072d94fbf084869206eb57af2da77",
+                                           "size":  32790
+                                       },
+                                       {
+                                           "path":  "Data/Object4/treea02.OZJ",
+                                           "sha256":  "42e06d0999a8e882b915acc52969eef16d80985b01687d05285a2498ee18bca0",
+                                           "size":  21538
+                                       },
+                                       {
+                                           "path":  "Data/Object4/treea03.OZJ",
+                                           "sha256":  "19df352a234990364c34118261e55a8752c2266fdf2da4c4f514ee9088fffcd7",
+                                           "size":  51733
+                                       },
+                                       {
+                                           "path":  "Data/Object4/u2u3.OZJ",
+                                           "sha256":  "ee1dcd37666b4b3cee4e0fba72507ee66cf9f0bf1382ed6d9ec6337941ceb36b",
+                                           "size":  1002
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wd.OZJ",
+                                           "sha256":  "9f4b2a6ae0b51ddb723d7274756c387274c61d6fc7c0cf5cb64a14ce2bde564a",
+                                           "size":  9721
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wood001.OZJ",
+                                           "sha256":  "0b04ff421be0942ae507318e65295015c3c7300efef2b4bb7519b961c11d8e21",
+                                           "size":  64465
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wood002.OZJ",
+                                           "sha256":  "8c1def6d215ecbe91e69c89f697160b07e9bac43a5ad9cf4d29d8e10a0900bb1",
+                                           "size":  44686
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wood01.OZJ",
+                                           "sha256":  "b00bfb9d418bbebe408eba62602b871a43cc42f8dedf3d8ac22547d431322b72",
+                                           "size":  17623
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wood02.OZJ",
+                                           "sha256":  "16e7d2b8e9f9700e75078940bebed09bf517c4b4169dd580998c3067ad42b148",
+                                           "size":  2240
+                                       },
+                                       {
+                                           "path":  "Data/Object4/wood03.OZJ",
+                                           "sha256":  "dfc489e1e6733b739763c7c986f48582d3d54efcfe608683049e4667f533630a",
+                                           "size":  18883
+                                       },
+                                       {
+                                           "path":  "Data/Object63/blockhead.OZJ",
+                                           "sha256":  "7953bae0382aa8f47c19a9e9b41146a011f331fafefe3f4a92b6bb33e175d701",
+                                           "size":  6012
+                                       },
+                                       {
+                                           "path":  "Data/Object63/cho_obj04.OZJ",
+                                           "sha256":  "c958d3771b8107063ac9a3f87577dfbdf983e09dad6edd27dbbc960c04fc712b",
+                                           "size":  35176
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta01_R.OZJ",
+                                           "sha256":  "c0e1edfb2f9f8cf0b842ff898fd3bdc6fc4d60e0982946785f00c26e3c92d646",
+                                           "size":  21575
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta02.OZJ",
+                                           "sha256":  "37152d5878826ba162c0614c946ea93f196e8df59f66db052d63cf1fd0211452",
+                                           "size":  239789
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta03.OZJ",
+                                           "sha256":  "316302b84a4e8dc31e8db5bfc9f2c1037a3062b09984d05c6f9658e7050587fb",
+                                           "size":  102931
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta04.OZJ",
+                                           "sha256":  "3edef5ecda9fc870f35d693a41ba3bc22138961645590356d0b5625adb28df77",
+                                           "size":  54159
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta06a.OZJ",
+                                           "sha256":  "f2c8bd6d72d60acfdeac5525f83705db99d92475ecfcd2005f1b6348e157f5a1",
+                                           "size":  26390
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta06a.OZT",
+                                           "sha256":  "3f75e074032e8fe3c4305933c1384069aef1db063ad40de10e5c4a7f05ebdc0b",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta06b.OZJ",
+                                           "sha256":  "9ca2cb44ba10fcc512386832a8127937839da6ce0582bccd0d94f78269a9b9f8",
+                                           "size":  1950
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta07a.OZJ",
+                                           "sha256":  "7b303522904a50a2d7cb7a182b2b0990eada6722770be055220779b1ef28b8e5",
+                                           "size":  25942
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta07b.OZT",
+                                           "sha256":  "29f403f5958681309911b157aff77b8fc83902a1c4dfba570da7dfbef0d1a2df",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta07d.OZJ",
+                                           "sha256":  "9cdc2bce71787dc87373a5f705966fabffb089a28dcf4bab8868dce63c788325",
+                                           "size":  9338
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta08a.OZJ",
+                                           "sha256":  "c1c47835a8903f88841c410b13be4cef49b6345c60b2d2a1466e12bfdb4b9838",
+                                           "size":  11870
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta08b.OZT",
+                                           "sha256":  "5405230bdab203caca21a11b415ce1201657d49176b8adc23aa67159401bb140",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/chosanta08c.OZJ",
+                                           "sha256":  "8020f215e82167322113f325b20a0d133eb649d5a74b3c614e924743dd3ced73",
+                                           "size":  11725
+                                       },
+                                       {
+                                           "path":  "Data/Object63/Chrislight_R.OZJ",
+                                           "sha256":  "65daf7145de18b5da08673e67d61c5d8d276fe277ea721abe0a62bc14c99a5a8",
+                                           "size":  85493
+                                       },
+                                       {
+                                           "path":  "Data/Object63/ChrisSky_R.OZJ",
+                                           "sha256":  "21df7a540fcd5bcfdb0ba02945f27efbb0e78be55be6d313b981dab1b85a74c1",
+                                           "size":  32347
+                                       },
+                                       {
+                                           "path":  "Data/Object63/drum.OZJ",
+                                           "sha256":  "efcd538e5fbac661d4997e32d2ff16a9ccbb4551956077602c02297e6ac06a9a",
+                                           "size":  35149
+                                       },
+                                       {
+                                           "path":  "Data/Object63/face_upper12.OZJ",
+                                           "sha256":  "0a15a2bc4d33d5dfc31a396bdeccb83b0762eda15944dc234469d366b2a3434b",
+                                           "size":  18555
+                                       },
+                                       {
+                                           "path":  "Data/Object63/face_upper8.OZJ",
+                                           "sha256":  "896c9a014617a5c44804ebfd94a8049315c3f0a94ae205c06bde2d52d726a6da",
+                                           "size":  74092
+                                       },
+                                       {
+                                           "path":  "Data/Object63/giftbox_blue.OZJ",
+                                           "sha256":  "87c89fb49f2907d09c5d9e9d947648fc05155cbce18408bc1f79bf167109143c",
+                                           "size":  31053
+                                       },
+                                       {
+                                           "path":  "Data/Object63/giftbox_green.OZJ",
+                                           "sha256":  "514117b295b4336b5fa038e69c9d5c398ea6c26106399ac9ff1cce7ee6f35fad",
+                                           "size":  30148
+                                       },
+                                       {
+                                           "path":  "Data/Object63/giftbox_red.OZJ",
+                                           "sha256":  "f6dcf4e4609b960882f631617d9cd01651338d86f9a4b51a3dc47dd08ee46476",
+                                           "size":  43323
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_ax1.OZJ",
+                                           "sha256":  "2e265cb5802e912beb0a455f770b1a7a91b3dcf83cfb4c8d58fc5879df9d713c",
+                                           "size":  3208
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_ax2.OZT",
+                                           "sha256":  "179318cf9d8db92fdcdfffaa0e916cc614d3019733d84cf82aba21ef29ccb02c",
+                                           "size":  131094
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_ctreeax2.OZJ",
+                                           "sha256":  "97c5cee6593feec1c086fa8e6455330100855b00b767351e0ba3338cd9b9f851",
+                                           "size":  9181
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_ctreeax4.OZT",
+                                           "sha256":  "20ac0cb60b3668602819fdd7bd9b91cc7da5745e5dbde18ca1214029eb12e3e5",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_misle.OZT",
+                                           "sha256":  "787284ff70f992fa1684c395eba74ff09085bfdf4de1396e6bc7768d7bcf72d8",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_mistl2.OZJ",
+                                           "sha256":  "3d60f981077b96fb24ab2f708d86f2aefb4be47c4b889c6c39969ad36c691175",
+                                           "size":  31248
+                                       },
+                                       {
+                                           "path":  "Data/Object63/han_xtree.OZT",
+                                           "sha256":  "1c97d9ccb08726d1ffbb80ecb8b0c51d8526d3992692743aa6ee5b14eccc7eff",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Object63/iceplant01.OZT",
+                                           "sha256":  "042c3595ced1f50b81bafaad5ea5bb1df88391e8040f344169996e2d7dc2097b",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/iceplant02.OZT",
+                                           "sha256":  "ed66b19af81180e5e3246276aad3514243413d6736da445d047a45bf0d50f1ea",
+                                           "size":  524310
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icescarp01.OZJ",
+                                           "sha256":  "ce422b6ec39d323da2c270434e4c52b21e220b52a733ebb76f6b7a38ebd19b39",
+                                           "size":  70448
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icescarp0101.OZJ",
+                                           "sha256":  "f501f7420f3425678b07f471497e1b7221fec11104bc149fbbaada314f825141",
+                                           "size":  65056
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree01.OZT",
+                                           "sha256":  "3a9c758d5488582a96605917fd60c14999ffad30b723877515df1d773f3abfd3",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree0101.OZJ",
+                                           "sha256":  "d43805c784cb23f491c6e474936ffe889af0d39cc7c89fe072f5a92fe8b297dd",
+                                           "size":  25612
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree02.OZT",
+                                           "sha256":  "1312a30a156c8cad642d18f029fe321b11b406aedc142f0663b81599dfa972f1",
+                                           "size":  262166
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree03.OZT",
+                                           "sha256":  "418aacce26a990fe94caf3c1227f8dcaadd82316abed3651e9a67bab1b0004ce",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree04.OZJ",
+                                           "sha256":  "db5e048aa786e1d0a7dc57a937254c246f961de5d1a51888772cf8d283230307",
+                                           "size":  85493
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree05.OZJ",
+                                           "sha256":  "d00f2fe7be71b5d5cf2e2c831520660dc90ca06a315642c45a398c4908e93483",
+                                           "size":  127713
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree0601.OZT",
+                                           "sha256":  "4c76728cad255020738daeb3f41a085a2ee2f28e09e9e1cfdad57d4e4f502abe",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Object63/icetree07.OZJ",
+                                           "sha256":  "a6f8835c8867174801a5780146a61a80a0caa94e55633d2141c07132633ebfaf",
+                                           "size":  44650
+                                       },
+                                       {
+                                           "path":  "Data/Object63/leaf.OZT",
+                                           "sha256":  "8840b9f4c534ee06d3861836350c689dda3095d63da5a40602d1d4be204397ca",
+                                           "size":  65558
+                                       },
+                                       {
+                                           "path":  "Data/Object63/ming_mistl2.OZJ",
+                                           "sha256":  "28faa69e16fba2d17a4fc6a1fa6c45de35e0915e85eedb184aa0a989f3635778",
+                                           "size":  28322
+                                       },
+                                       {
+                                           "path":  "Data/Object63/ohohroraya_R.OZJ",
+                                           "sha256":  "33eabc24cdf6c5a1f4077912868eb34f94a9b184638fc12560827b9c51ee3864",
+                                           "size":  15502
+                                       },
+                                       {
+                                           "path":  "Data/Object63/pss.OZJ",
+                                           "sha256":  "0fba7cae601af1947463453a68231deece481ae69f663e770d17a6ce70e8ed6a",
+                                           "size":  130976
+                                       },
+                                       {
+                                           "path":  "Data/Object63/show_ston01.OZJ",
+                                           "sha256":  "b4b1951f6e22418e80bb53217282b8c6e52a20aa58ab3936c058bb841bc17174",
+                                           "size":  26633
+                                       },
+                                       {
+                                           "path":  "Data/Object63/sky.OZJ",
+                                           "sha256":  "5b6a24dc3f050cd85726dbc0cdb3d6b8e308cb1d48fbfc297dbfda0b21ff8f4f",
+                                           "size":  32555
+                                       },
+                                       {
+                                           "path":  "Data/Object63/sky.OZT",
+                                           "sha256":  "9ff906147359901aaef05611de413c6640404655fe5e8884888a9c1340a76149",
+                                           "size":  8214
+                                       },
+                                       {
+                                           "path":  "Data/Object63/snotice.OZJ",
+                                           "sha256":  "986474e5b0873fe0d0a54f86f6a55f37b0ff11f81a2a568c31c84f6225268bdc",
+                                           "size":  12284
+                                       },
+                                       {
+                                           "path":  "Data/Object63/snotice02.OZJ",
+                                           "sha256":  "4104055d433b2045b376131c1d42e6a3e747fad4e0ce59164b185795f2caafcc",
+                                           "size":  12668
+                                       },
+                                       {
+                                           "path":  "Data/Object63/snotice03.OZJ",
+                                           "sha256":  "ed8b40fc281ad2955ab123784701e5214890e1aa380ba1593f39627658f9f66d",
+                                           "size":  4890
+                                       },
+                                       {
+                                           "path":  "Data/Object63/song_chma.OZJ",
+                                           "sha256":  "dede18d97de1a30d736447a20fdca7ac74c5d203ab5801d17876a841e9aba77a",
+                                           "size":  7390
+                                       },
+                                       {
+                                           "path":  "Data/Object63/ston_009.OZJ",
+                                           "sha256":  "6ee7bb53db030da56aaad7c8624ef897c712e92382b5bdb25261d0391f6fe03e",
+                                           "size":  196948
+                                       },
+                                       {
+                                           "path":  "Data/Object63/ti05.OZJ",
+                                           "sha256":  "d955522b5402a39be8362dc807f50cb0f6c43fdc05c8c6be6209a1fd55edc1ff",
+                                           "size":  31542
+                                       },
+                                       {
+                                           "path":  "Data/Object63/TileGrass01.OZJ",
+                                           "sha256":  "7c509215c757f082044ef1bc158e1d3d4f0a357930652a4b848ce67922cd233f",
+                                           "size":  109788
+                                       },
+                                       {
+                                           "path":  "Data/Object63/wall_door03.OZJ",
+                                           "sha256":  "c7b734129e1a9ffa5cf6105885b9d755915300bab31797b42687832d064f4a89",
+                                           "size":  28152
                                        },
                                        {
                                            "path":  "Data/Object7/au_01.OZJ",
@@ -160414,13 +161909,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "5db1a64869ba31d1c73e2d34c5b66399d92f5b198f96768e62730de9b7a9ae46",
-                                           "size":  4915688
+                                           "sha256":  "b8d718d55e3e7763f8b640c4288cf31e89475891518f66e2f476a9d63a4fbab2",
+                                           "size":  4915176
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "b18abe2f430b611d7b020392a83cdb877a14e4a150a90613a51ac4f08e66708f",
-                                           "size":  20683760
+                                           "sha256":  "676ecf1a8a8b7f856869e544d042cfc25efaff0537c359afffbf2d14b1a1433a",
+                                           "size":  20741616
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -160453,9 +161948,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/7302fb8988c55e877b0b4ccee012b6604fd154168850adc3585708fecdd56ead.zip",
-                     "sha256":  "7302fb8988c55e877b0b4ccee012b6604fd154168850adc3585708fecdd56ead",
-                     "size":  11158948,
+                     "url":  "https://files.mu-horizon.com/zips/bf2ffd041320c410a942f69c9e69ba70366de165f1f7beb1b8ea57f8241e7082.zip",
+                     "sha256":  "bf2ffd041320c410a942f69c9e69ba70366de165f1f7beb1b8ea57f8241e7082",
+                     "size":  146412261,
                      "urls":  [
 
                               ]
