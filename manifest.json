@@ -1,17 +1,17 @@
 {
     "generation":  1,
-    "patch":  93,
+    "patch":  95,
     "minLauncherVersion":  "1.15.7",
-    "releasedAt":  "2026-12-20T20:05:14.5057696Z",
-    "notes":  "Upgrade patch 93",
+    "releasedAt":  "2026-12-22T02:13:30.2622510Z",
+    "notes":  "Upgrade patch 95",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/90e999ddba8ea48d8ec2104cb3b504e9dd5e94889f754bcaf617e335612f742f.zip",
-                    "sha256":  "90e999ddba8ea48d8ec2104cb3b504e9dd5e94889f754bcaf617e335612f742f",
-                    "size":  2296650395,
+                    "url":  "https://files.mu-horizon.com/zips/e52443029e8ab6870fab61478b95b81cd3ef1d9bec2e701787ad46b44501e3d4.zip",
+                    "sha256":  "e52443029e8ab6870fab61478b95b81cd3ef1d9bec2e701787ad46b44501e3d4",
+                    "size":  2296900973,
                     "urls":  [
 
                              ]
@@ -2340,8 +2340,8 @@
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "6470d3446b338bb20ddf8e5c9ec00f3b03a19e549c2da3023eac731007e25ea8",
-                      "size":  1107243
+                      "sha256":  "3778a41b8ab1701bb4d6453b288d18f6bd81555f1afa9af1efc454643b5bf75d",
+                      "size":  1121896
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -6455,13 +6455,13 @@
                   },
                   {
                       "path":  "Data/Interface/newui_statusicon.OZJ",
-                      "sha256":  "b974d845441ea52b772102cf6327abc2b53230fbae234ef7da61515ef81a26ed",
-                      "size":  122461
+                      "sha256":  "ba5e276b2dd5079420c0c4bbcd901a91f0d618d9c48a519636b14412844d8345",
+                      "size":  193481
                   },
                   {
                       "path":  "Data/Interface/newui_statusicon2.OZJ",
-                      "sha256":  "2beefa1d798ffe8db74e1996cfdb0b2e876b8b8ab41629d4f612be8d57905ae0",
-                      "size":  120267
+                      "sha256":  "1181f63eb0cf9ae4a51637830fbafcb5fcacf6a9090258aecdd5b64ee9943fbe",
+                      "size":  217688
                   },
                   {
                       "path":  "Data/Interface/newui_statusicon3.OZJ",
@@ -19675,7 +19675,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/item_eng.bmd",
-                      "sha256":  "c13a4d7355d25bd98db89b822ade5d5f8b6b20ca925d60d1860d63b14601c1f1",
+                      "sha256":  "232da1bc5f01cd051ddf472ff64b8d873de8e9804f1f05700fa72b356c6a2883",
                       "size":  851972
                   },
                   {
@@ -19735,8 +19735,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/MapGuide.txt",
-                      "sha256":  "7bcaeacaf263b5eb1fcd2ea19f3b8bfec4a9c094af2755c4a7f31a67e3ffe51a",
-                      "size":  31993
+                      "sha256":  "720512e97a7914d8a6eedb36441c9e0d36714c519c8c4efbe396bfe42b5194f7",
+                      "size":  31556
                   },
                   {
                       "path":  "Data/Local/Eng/MasterSkillTooltip_eng.bmd",
@@ -19755,7 +19755,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/Minimap/Minimap_World105_eng.bmd",
-                      "sha256":  "7aa621721b7d75e0c9f05dec9c74bcd4322fbe821acc57b308853d48e79471d3",
+                      "sha256":  "362cf45b17aa70a9d43321ac0fefa0394783161cddf4689a904d744fc2b48124",
                       "size":  11649
                   },
                   {
@@ -20105,8 +20105,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/MoveReq_eng.bmd",
-                      "sha256":  "ce6b955498ca76cb98e7468824bfc45a42f1f33729109f8cef552c9a39abb1d4",
-                      "size":  6472
+                      "sha256":  "20dc14e9a0d697f90562d1cbf8bd31e74135a05f6121f93ec0aca0effdf80e36",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Eng/Npcname(eng).txt",
@@ -20135,8 +20135,8 @@
                   },
                   {
                       "path":  "Data/Local/Eng/QuestWords_eng.bmd",
-                      "sha256":  "36a508a7429d66be13714bf779a6b463878bb74b5cb77e81a80d1a07797441b5",
-                      "size":  637872
+                      "sha256":  "27489248d85638fc1d2be3efcef7203d6ba7c9b296f93ca6ef04219b593d610e",
+                      "size":  637363
                   },
                   {
                       "path":  "Data/Local/Eng/SetItemType.txt",
@@ -20240,7 +20240,7 @@
                   },
                   {
                       "path":  "Data/Local/MasterSkillTreeData.bmd",
-                      "sha256":  "cf91d824a839ba9c21787c309692f147b52af2accae63430253354a286245934",
+                      "sha256":  "f818677718fe74e2220ac6da6413e755aabc81f04c97971ba4ca9bb930355819",
                       "size":  12292
                   },
                   {
@@ -20255,8 +20255,8 @@
                   },
                   {
                       "path":  "Data/Local/Movereq.bmd",
-                      "sha256":  "649e4bf4dc5365bd4769b59767cb9c29c6e617f090127a84208e02b295c8f0a0",
-                      "size":  6304
+                      "sha256":  "923537176d4e9e89b0bd5d9de9d824d8a3b88ae6af04b708fdf54b2d30f2deb6",
+                      "size":  6220
                   },
                   {
                       "path":  "Data/Local/NPCDialogue.bmd",
@@ -20520,7 +20520,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/item_por.bmd",
-                      "sha256":  "8eb680249044cd68d4764190eade186b8f0fa578d0e26b048063c24f809f88aa",
+                      "sha256":  "170d85466b7d9450a3099d55edf5fb7096d02206ba0e30af22e6324e5e8cc5f0",
                       "size":  851972
                   },
                   {
@@ -20565,8 +20565,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/MapGuide.txt",
-                      "sha256":  "9eadc24bdb726e8eaa32aeb9960973470ab3a7e4984dadf6419acbb9955a8662",
-                      "size":  32336
+                      "sha256":  "c6eac3685b5fc61d80fef5b957adff518b22a2bba32c3f4990241e4e93c0af43",
+                      "size":  31922
                   },
                   {
                       "path":  "Data/Local/Por/MasterSkillTooltip_por.bmd",
@@ -20590,7 +20590,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/Minimap/Minimap_World105_por.bmd",
-                      "sha256":  "2d8582967180f91854ce2cebc4b8da995393ea55ba24bdb6bf7407b4396941a8",
+                      "sha256":  "c11ca996dd6ce741822a6fba3d7a47446fc804b158a1a18336504ae75604a113",
                       "size":  11649
                   },
                   {
@@ -21025,8 +21025,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/MoveReq_por.bmd",
-                      "sha256":  "1ce1865851c8f19b5f01adc409bffa20855f7a10d6acc379649d5e3e26ff0416",
-                      "size":  6472
+                      "sha256":  "050caa450492dcb23e23202f7caa9d679d15eb2041e9b4b5f153ae135d6723e1",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Por/Npcname(por).txt",
@@ -21055,8 +21055,8 @@
                   },
                   {
                       "path":  "Data/Local/Por/QuestWords_por.bmd",
-                      "sha256":  "b47cc26755d540a2c0f3cd92ab38c56c2ec4ba83a75286893d48cb594df45533",
-                      "size":  655384
+                      "sha256":  "336ca8d9208cba79fc7310dcdf07e9c1740b336df29310f014d09d1903f02950",
+                      "size":  654886
                   },
                   {
                       "path":  "Data/Local/Por/SetItemType.txt",
@@ -21100,8 +21100,8 @@
                   },
                   {
                       "path":  "Data/Local/QuestWords.bmd",
-                      "sha256":  "2f9fa3e14d37a1e6bcf0b937f9635b45b163d683312a33429074b05bc12a4ac4",
-                      "size":  599948
+                      "sha256":  "c0ecbbd7f4030e79e93a50278ae2f20107f68b44bd8c0ac9e6a4b2571282e277",
+                      "size":  599450
                   },
                   {
                       "path":  "Data/Local/ServerList.bmd",
@@ -21340,7 +21340,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/item_spn.bmd",
-                      "sha256":  "1f014d0efaa8ccc11744b35e29bcedabf945346cc2f000ed8c5be70d23f9a45a",
+                      "sha256":  "bae78991cc525f31fc8880fa57fdcd69284c15a4f82ddd1d7be971e2274986c8",
                       "size":  851972
                   },
                   {
@@ -21395,8 +21395,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/MapGuide.txt",
-                      "sha256":  "aeef7730607570c6cf9fdaacdfe5879deb562bcecc23b14e6ffdb0c5552f4f17",
-                      "size":  33161
+                      "sha256":  "d5d2ab097fa1a443d24bd6b66c092c895bc98de020c0e7872cc19eabfa3e2094",
+                      "size":  32719
                   },
                   {
                       "path":  "Data/Local/Spn/MasterSkillTooltip_spn.bmd",
@@ -21415,7 +21415,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/Minimap/Minimap_World105_spn.bmd",
-                      "sha256":  "1c35d468d3f31f3bd183a3d23c0abbf4d63a4cf41c3ed66f15df90ee4953fc0a",
+                      "sha256":  "5aeaf09ba5816f4af48a1879733347a72966bdf2ab9f77816dfa9f727f805161",
                       "size":  11649
                   },
                   {
@@ -21765,8 +21765,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/movereq_spn.bmd",
-                      "sha256":  "847ab62a3304caab50795198b610ad24eba614e46c1fd52221173a999a7ce20a",
-                      "size":  6472
+                      "sha256":  "b1183943b469d9e0633da0c9faae003370951fee948ac8255b4669b2153d411d",
+                      "size":  6388
                   },
                   {
                       "path":  "Data/Local/Spn/Npcname(spn).txt",
@@ -21795,8 +21795,8 @@
                   },
                   {
                       "path":  "Data/Local/Spn/QuestWords_spn.bmd",
-                      "sha256":  "c7e3bf863b29f8ad8d4beb7e95f6cbcee6c8bf589a0c171f4bff2bac4012531b",
-                      "size":  677862
+                      "sha256":  "4bc93bca7575ed9d4580c003bcc3a3e1ee85de3e5c5fee1061bad0f216225594",
+                      "size":  677364
                   },
                   {
                       "path":  "Data/Local/Spn/SetItemType.txt",
@@ -30880,8 +30880,8 @@
                   },
                   {
                       "path":  "Data/MonsterSpots.txt",
-                      "sha256":  "ee7a95abe054f8ffaa7058eedfb48f51257d951e3e26a3a08bfb2769be287a3c",
-                      "size":  192792
+                      "sha256":  "3be6093a8cc9afb10691d2b38a030a885a0b18be0046a7d644233ceb81dbc68a",
+                      "size":  145357
                   },
                   {
                       "path":  "Data/MonsterStyles.txt",
@@ -134850,13 +134850,13 @@
                   },
                   {
                       "path":  "Data/UniqueMods_Eng.txt",
-                      "sha256":  "4e5b008a4d36a8379db751d26709ec178d05c50e9947315cb79b832519eb1ded",
-                      "size":  15224
+                      "sha256":  "d756b61c3b4af90ac9114a12ccaa59fd534fce21e88df6478f696a3819c9666e",
+                      "size":  15213
                   },
                   {
                       "path":  "Data/UniqueMods_Spn.txt",
-                      "sha256":  "bd54e7cfc99254970c2d80045d4a1ff314fc68212b7ec6058e42cb966edd9f82",
-                      "size":  15832
+                      "sha256":  "9c3a518ae58a77d27ad17d12e08f9b8fe72c782584f7cc28631cd0e74b52421d",
+                      "size":  15843
                   },
                   {
                       "path":  "Data/upscaled.txt",
@@ -135880,8 +135880,8 @@
                   },
                   {
                       "path":  "Data/World105/EncTerrain105.obj",
-                      "sha256":  "b0781b0312749ec2f35c42270e85dd27e4e562dba5a3ace08ce837c0044d5aee",
-                      "size":  175024
+                      "sha256":  "58f1c90c2f9b8c70b16d9920408a965db377f0b705a142170325be16be12e682",
+                      "size":  175504
                   },
                   {
                       "path":  "Data/World105/mini_map.OZT",
@@ -151035,13 +151035,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "ae6bb1f4d40bc17a9935ad3ad3bf4e4e4de151b3b101046cda90fc78312df99b",
+                      "sha256":  "20ee5484804823d78ab5aaf7f427f70f9f27157ec1074438d98899ea60b4a24e",
                       "size":  4199400
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "28afe65d40e39a33a1c828e531699bcfb5136f603fc4fa1caf4c146186eb5e56",
-                      "size":  18170344
+                      "sha256":  "e7b7009934ca08dc73d52585488970fc275239cf52003061568316aa8cf344d6",
+                      "size":  18268136
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -151050,8 +151050,8 @@
                   },
                   {
                       "path":  "MuHorizon.CrashReporter.exe",
-                      "sha256":  "7efd49efe6afe9f71343d39e92fb09eb988c4871b332cd5df1d773d641733c28",
-                      "size":  110639312
+                      "sha256":  "19821141fca054eede32dcfd891bfe236e403f5961dae18feaeaa2a8e370eef9",
+                      "size":  110643408
                   },
                   {
                       "path":  "ogg.dll",
@@ -151254,13 +151254,13 @@
                          "files":  [
                                        {
                                            "path":  "Data/Interface/newui_statusicon.OZJ",
-                                           "sha256":  "c5e377e158eb134fc3de1857c3851ed67dda5e333b8a0ffc8a589313428f9bb4",
-                                           "size":  351081
+                                           "sha256":  "4c1169f8a86b055d04d33ea3afe5a4ae46be5da39d95546ac4b482027aa3fa6e",
+                                           "size":  613259
                                        },
                                        {
                                            "path":  "Data/Interface/newui_statusicon2.OZJ",
-                                           "sha256":  "ca76245ae1636785f38a3d6da6fbdcbaef9304751df5ff87177af91de2f0cc1b",
-                                           "size":  354107
+                                           "sha256":  "71c1c940b515c843c2d87fe8083013512e5d186e1c289642d50d3cfccbb5c97e",
+                                           "size":  699430
                                        },
                                        {
                                            "path":  "Data/Item/a9.OZJ",
@@ -161909,13 +161909,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "b8d718d55e3e7763f8b640c4288cf31e89475891518f66e2f476a9d63a4fbab2",
-                                           "size":  4915176
+                                           "sha256":  "94484bcadd84eeaef0db16b5097d4a57f42934a92da8a1f34472f63981ff5244",
+                                           "size":  4915696
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "676ecf1a8a8b7f856869e544d042cfc25efaff0537c359afffbf2d14b1a1433a",
-                                           "size":  20741616
+                                           "sha256":  "a3a696d3ef884eaa07e1659d8e04f03ae1da5a5dd9aecf0a05aca5227ebf57bf",
+                                           "size":  20858856
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -161948,9 +161948,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/bf2ffd041320c410a942f69c9e69ba70366de165f1f7beb1b8ea57f8241e7082.zip",
-                     "sha256":  "bf2ffd041320c410a942f69c9e69ba70366de165f1f7beb1b8ea57f8241e7082",
-                     "size":  146412261,
+                     "url":  "https://files.mu-horizon.com/zips/4d989debb71ff0cdc086e05252e114ea9b4431bded8b7ac6582454e7c0c55397.zip",
+                     "sha256":  "4d989debb71ff0cdc086e05252e114ea9b4431bded8b7ac6582454e7c0c55397",
+                     "size":  58384338,
                      "urls":  [
 
                               ]
