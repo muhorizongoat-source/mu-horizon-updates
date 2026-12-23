@@ -1,18 +1,18 @@
 {
     "generation":  1,
-    "patch":  96,
+    "patch":  97,
     "minLauncherVersion":  "1.15.17",
-    "releasedAt":  "2026-12-23T04:01:24.5172122Z",
-    "notes":  "Upgrade patch 96",
+    "releasedAt":  "2026-12-23T17:28:48.0491395Z",
+    "notes":  "Upgrade patch 97",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406,
                        "sessionTlsName":  "play.mu-horizon.com"
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/c7f1e8ee79fd4dd480f3271298c42b3a319d9c2474b85de0edca47f732dcf6c8.zip",
-                    "sha256":  "c7f1e8ee79fd4dd480f3271298c42b3a319d9c2474b85de0edca47f732dcf6c8",
-                    "size":  2437306989,
+                    "url":  "https://files.mu-horizon.com/zips/bea3aa9c9574b5fede4743a1194a20780352fe43dab1f7e7aaffe346a943d2b8.zip",
+                    "sha256":  "bea3aa9c9574b5fede4743a1194a20780352fe43dab1f7e7aaffe346a943d2b8",
+                    "size":  2448004290,
                     "urls":  [
 
                              ]
@@ -2341,8 +2341,8 @@
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "fe0d524f5fd9dd6d0ab8e24172b9d58388c46874c703a9cadfa7462f2615ce46",
-                      "size":  1121891
+                      "sha256":  "8ec0cff1559468ffc3139d408f44ff7b4ee34c755bfb7130db782d143c52e802",
+                      "size":  1164014
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -2353,6 +2353,11 @@
                       "path":  "Data/Guia/img/arena-islas.OZJ",
                       "sha256":  "762a83c32c827af8a23697521510ff166cdc924ff9996adbc350b30f9408008a",
                       "size":  117364
+                  },
+                  {
+                      "path":  "Data/Guia/img/armar-arbol-master.OZJ",
+                      "sha256":  "e3c29c05ddf0b2a44e30b1a44448a5dc10d7bc024c1b37359967cb2d6e8b09a6",
+                      "size":  86938
                   },
                   {
                       "path":  "Data/Guia/img/caceria.OZJ",
@@ -2380,9 +2385,29 @@
                       "size":  42502
                   },
                   {
+                      "path":  "Data/Guia/img/clases.OZJ",
+                      "sha256":  "74369b0fc132779fc7491af197172c71ff8a3a5d5c89e985ecd916cedf7e5bff",
+                      "size":  92673
+                  },
+                  {
                       "path":  "Data/Guia/img/comandos-y-teclas.OZJ",
                       "sha256":  "e25c9def5f334c4e7997263059aff25adcb9779de8aab0f1749a582a57a657b1",
                       "size":  114534
+                  },
+                  {
+                      "path":  "Data/Guia/img/combos-dark-knight.OZJ",
+                      "sha256":  "a669d9c6763877037b446996cf785bb02c57a93e5bef99d94c3388b2a1714870",
+                      "size":  112269
+                  },
+                  {
+                      "path":  "Data/Guia/img/combos-magic-gladiator.OZJ",
+                      "sha256":  "ea358a34c58657be86741539cfaec3a61646277e41374c412ede808aaa742f78",
+                      "size":  99303
+                  },
+                  {
+                      "path":  "Data/Guia/img/combos-soul-master.OZJ",
+                      "sha256":  "cd59a69385653033e870da531daa5caa2c0081a5c028d173b0b8ddd17864c295",
+                      "size":  90111
                   },
                   {
                       "path":  "Data/Guia/img/comunidad.OZJ",
@@ -2688,6 +2713,16 @@
                       "path":  "Data/Guia/img/progresion.OZJ",
                       "sha256":  "d6f5bda2dd3ada0521dd7faef44d5804429652085bc885ba5074bc7411889b67",
                       "size":  51304
+                  },
+                  {
+                      "path":  "Data/Guia/img/recetas-0.OZJ",
+                      "sha256":  "66f3f245abbeee38c319da5a7e33a15683f4aa522cb45fce04fb06508b7da4fb",
+                      "size":  350250
+                  },
+                  {
+                      "path":  "Data/Guia/img/recetas-1.OZJ",
+                      "sha256":  "a1d7481ac9542f469a5fee617edb9a1bc275d92c1fb7e66f535ef99d689475ec",
+                      "size":  311562
                   },
                   {
                       "path":  "Data/Guia/img/viajes.OZJ",
@@ -4246,43 +4281,43 @@
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im01.OZJ",
-                      "sha256":  "b5c78802a421f312e70992ab894912d7ae4d0741bb1ab9929fbf233bac84f592",
-                      "size":  144190
+                      "sha256":  "a68a26f64bfbeebcdc86fac3820568d0e8fd6c5720dfed1ffbb3e938686edf18",
+                      "size":  503429
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im02.OZJ",
-                      "sha256":  "1a49f5d9a7a82e01169251ac071d400a10939da44c6bee40378510eb6085ebce",
-                      "size":  129573
+                      "sha256":  "22ff708d59a102478ab9613a5297501a83b9bc6198d479fe39a31543281a8f81",
+                      "size":  462191
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im03.OZJ",
-                      "sha256":  "68029d1e904d9dd7a1608ae347f8ef161e8e3c15b9c812858a73bb8c90e30653",
-                      "size":  78254
+                      "sha256":  "23eeb1c5d1280c988348080fe1c34e8ac020a9d0b4fa5b758e52b6665009fa6a",
+                      "size":  273529
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im04.OZJ",
-                      "sha256":  "1be81785d19fdc144a749d625ea91a79b47dfc7c356d4636e40e9eb0d1397ff5",
-                      "size":  64422
+                      "sha256":  "3ca3eb481b29fd5ef822e65b63a1f51d0bb5106aa42307de95c6def23b06d59b",
+                      "size":  221007
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im05.OZJ",
-                      "sha256":  "2fae0efe8b94ae36cbfafe4580bc47a131496a5c0aff700339a9040ca119c212",
-                      "size":  52897
+                      "sha256":  "025ccc3aea8fe030978d14443db81b8a75928d180a0fe457c7774001f6d96b44",
+                      "size":  184694
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_im06.OZJ",
-                      "sha256":  "e1a0f26c8a1384414bade1dff254404227441ac2c41829bedb31ee6498aeab2a",
-                      "size":  30739
+                      "sha256":  "7feb2a52a24f5c39c28c7ec9c07c1bebeba7985c3f5664c191efa62c960a0b36",
+                      "size":  108572
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_s5_03.OZJ",
-                      "sha256":  "8e0e79fda5d1682826ea645d950e83cfcc81b6467815b07bed2465e905ae8416",
-                      "size":  13365
+                      "sha256":  "44204a5bb7b5d838ab2dc7aab5026ceaf46215b8c43fe9c00a10bda34100f8e3",
+                      "size":  48430
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_back_s5_04.OZJ",
-                      "sha256":  "1116c5fa52cf592fa9644dc70416e0df2c81c21269d62c1f5397e8b9f00f7b0f",
-                      "size":  14384
+                      "sha256":  "a04d31620e3cbfb757262ddcf84cad5f81d4456f8be4f45372797e751ad3c40f",
+                      "size":  57072
                   },
                   {
                       "path":  "Data/Interface/Loading/01/lo_lo.OZJ",
@@ -4291,73 +4326,73 @@
                   },
                   {
                       "path":  "Data/Interface/Loading/01/LSBg01.OZJ",
-                      "sha256":  "f40fabc42f5057f57eaf2aa1329018bda52172e7fa3791c0bce71a327a1d6086",
-                      "size":  127971
+                      "sha256":  "6e4a7c08e0aa9d96bc0574cbf6caf527a57ce5d0c8c1c941dc796eddb3462623",
+                      "size":  520130
                   },
                   {
                       "path":  "Data/Interface/Loading/01/LSBg02.OZJ",
-                      "sha256":  "c29e2ae1e9f7eb726fdabfca2f44e58e8008c4512ea25eb1bbdc5cdfe9497b84",
-                      "size":  123762
+                      "sha256":  "e07cc99e3967f3d476713c5fe0ebe8191e9335101f290877f631f905fb02cddd",
+                      "size":  520247
                   },
                   {
                       "path":  "Data/Interface/Loading/01/LSBg03.OZJ",
-                      "sha256":  "72b935cc007ac046d6a5ed65da09ff2ffbd0936f2cdcbb0d586b75064559d0d5",
-                      "size":  11375
+                      "sha256":  "1080e3767a2bdfe50d6cd087fc5349aadf3f5d6c53a513ee56d49b7e01d72bd5",
+                      "size":  40575
                   },
                   {
                       "path":  "Data/Interface/Loading/01/LSBg04.OZJ",
-                      "sha256":  "aadde3b9e979a3af356bbc4aa9f67712dd3e679b0ecd0db652f24feca05ebec1",
-                      "size":  14455
+                      "sha256":  "1e736c6ed0490234096b82492710b2753298deb4b02e79b249591122c7096234",
+                      "size":  57470
                   },
                   {
                       "path":  "Data/Interface/Loading/01/New_lo_back_01.OZJ",
-                      "sha256":  "d8af5b43997db502a051d5a9cb35f2af9473c2adc415984acc8e7632911a6629",
-                      "size":  17629
+                      "sha256":  "c4d963b398500e4c9b05f05654d7c66c88b28f2a6f679c3fcdded13608ffc0dc",
+                      "size":  67089
                   },
                   {
                       "path":  "Data/Interface/Loading/01/New_lo_back_02.OZJ",
-                      "sha256":  "c713a38bbe7907d73e122f897436358d5839770759dbcf64e010b7b8843a24c9",
-                      "size":  15796
+                      "sha256":  "0f33e6af57ffba2a43c04fb10ec0e67e15be301aec82809e9905119def230a2d",
+                      "size":  60529
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im01.OZJ",
-                      "sha256":  "a4675234d4957400ccc39f94ea6e339e9850a791571a310433a4c9f7ebf86ae8",
-                      "size":  151437
+                      "sha256":  "c1729e36d47b275d1a578102fa8ac5a7b8e830a7cf85c323d2772fcad187cc6b",
+                      "size":  530102
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im02.OZJ",
-                      "sha256":  "98c661d37281a47e80dcb73d2ad7ddbabaa7fb7de167572668b236f07c11a37c",
-                      "size":  124796
+                      "sha256":  "a930173247b37502e0ae123a242c1911284386dc3a04b744345ee92c063a6364",
+                      "size":  452042
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im03.OZJ",
-                      "sha256":  "de514f7019a031b2b61fd3f176ed3973a2555f1ef5e5a1e5a35ddd769fa31151",
-                      "size":  80360
+                      "sha256":  "318165accf1b4fd5612d0104f654e37c8adfff41233b74db1f0bee3807e4c156",
+                      "size":  281150
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im04.OZJ",
-                      "sha256":  "451be7e44dbef866cba0e8fe56b0cef738be33a37f50eb86dad705daed5b3f0c",
-                      "size":  67126
+                      "sha256":  "10d652916cf32735abe3919e6b21ea02f845978a3eebed62b385182e41ce65c9",
+                      "size":  236097
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im05.OZJ",
-                      "sha256":  "6edc85981b918747033feed374f5eeb16203b537fe08b357bc23674fc91ba062",
-                      "size":  54953
+                      "sha256":  "5e87054d9365fea4b923aeff75965f745b1c3a24bbb209ea7247b99ae1ee8433",
+                      "size":  190973
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_im06.OZJ",
-                      "sha256":  "b2784715c0e9bc42534fd8f0341cf15b622f3758cf40e1ffabb041a83c2d3097",
-                      "size":  33829
+                      "sha256":  "6898be5b1eb3362b355e277b7edc9de105c02e1651850d829846d8d72ce2709e",
+                      "size":  119870
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_s5_03.OZJ",
-                      "sha256":  "f1f105a716c01c5d2e6fe9d3e8312444dff594c137d8ca4e1d97ef12586041ec",
-                      "size":  25408
+                      "sha256":  "b7ee5f837a4697d0005b337498f64d0525b762d473cc9fcb55489855714a28ea",
+                      "size":  99238
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_back_s5_04.OZJ",
-                      "sha256":  "a6744da05574bbf3e1e1217711765f9411fa32527da150b3bfd09a8c523d7f7b",
-                      "size":  23316
+                      "sha256":  "e699bc78e427449df7c80a657cba6785541ee8f379ee38ac0e427411f329492d",
+                      "size":  91596
                   },
                   {
                       "path":  "Data/Interface/Loading/02/lo_lo.OZJ",
@@ -4366,73 +4401,73 @@
                   },
                   {
                       "path":  "Data/Interface/Loading/02/LSBg01.OZJ",
-                      "sha256":  "53a0d7bfbe379a6deee2681fd4892a045cccf9a9c7443ba912806ad7af73fec6",
-                      "size":  130586
+                      "sha256":  "dc98980e0ce93a35c749d55baf6aa97a1e83e6664160feea0c95fcc93a99252f",
+                      "size":  546360
                   },
                   {
                       "path":  "Data/Interface/Loading/02/LSBg02.OZJ",
-                      "sha256":  "0cb35895322fd7f050b2455db181fd0141c679367777616f4f676214ffa62e4d",
-                      "size":  126751
+                      "sha256":  "76d0a6153e7a7fbe8a41c8f20bff9e7f2a7c49d0e052d52a12f8b56f268a3081",
+                      "size":  540050
                   },
                   {
                       "path":  "Data/Interface/Loading/02/LSBg03.OZJ",
-                      "sha256":  "419f28b6c94f025befc958cea999e6fb33fd70deece46159ae456e1ad1b7fa1c",
-                      "size":  24023
+                      "sha256":  "96b75fb107c3a7f47fb9c4f3ea6d3fe8fe45ffb71f53daf6217d53c5283ded30",
+                      "size":  93982
                   },
                   {
                       "path":  "Data/Interface/Loading/02/LSBg04.OZJ",
-                      "sha256":  "753f85a3836708f9f48f108b11a430ad2c4cd10d640a22e26062f9201b151915",
-                      "size":  22909
+                      "sha256":  "075988882fd753754f9a4a747ddc5df66cdbd45100850a29a6a1300a43d41b00",
+                      "size":  91749
                   },
                   {
                       "path":  "Data/Interface/Loading/02/New_lo_back_01.OZJ",
-                      "sha256":  "84881fe85f338996b388518d4ff4fea262529be091d0bc0d6c4e61e911ef12e4",
-                      "size":  18144
+                      "sha256":  "8a9f184329954c7ee96d4e78d119306a04bfc63288eaead989fdf5a2f9408044",
+                      "size":  70128
                   },
                   {
                       "path":  "Data/Interface/Loading/02/New_lo_back_02.OZJ",
-                      "sha256":  "896716ff687eff6c033b143fe8413cebcf400186562f52de72eb9ea6baf3c986",
-                      "size":  16910
+                      "sha256":  "ee791083d32a06a86e774309e0821b830e6e6fd61720f3247f15d82758214db1",
+                      "size":  67639
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im01.OZJ",
-                      "sha256":  "df13ea63bee5033c5bb5301bdb90db1b50f1d7453b0e92189f077190764cfeff",
-                      "size":  148628
+                      "sha256":  "56087b180a1672fdec29d1c8be448365b75dadf02b60458d4b916e93cc6b0e39",
+                      "size":  516353
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im02.OZJ",
-                      "sha256":  "91cbfd721f3beb3b3139f52ca4f1cf0da5dc36952e59d302c409bfd28a2d778e",
-                      "size":  119334
+                      "sha256":  "e16f849518ad1e9e9b55b7b7a2f4ea5d5d6332c6ce5e2f23520eaec4d36a25ec",
+                      "size":  430150
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im03.OZJ",
-                      "sha256":  "df696f03f8a4af0815ed4d1cc98f8cbf2fbcdfb4596a959f40355732df4a219c",
-                      "size":  75308
+                      "sha256":  "0c938a46812530a6d25fc0e7e1aeed2261a67efee54014012d706a994b5afa0f",
+                      "size":  260231
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im04.OZJ",
-                      "sha256":  "b5c2438820d7ad9a12516cfcd3413265b1dfd15d59a2340c70ca7c77816409c5",
-                      "size":  60947
+                      "sha256":  "174274553ab0b730d4faed3e339476d7d690ddde9b5a540dcae737f69cda60ea",
+                      "size":  210183
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im05.OZJ",
-                      "sha256":  "4e4ecbc3245ff5f2c5424215b5ab919fb1002a5cad7a2cbb0b54d2ddee045f03",
-                      "size":  56785
+                      "sha256":  "98628f87f282c8982c97a64273a2f1d52b881e8a654ebf67fa79a1d37dcad3c4",
+                      "size":  193595
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_im06.OZJ",
-                      "sha256":  "4ba0ed36b9f1b5e923d821f191f19ded801685c15a324b2e4682d0f0a782bcb1",
-                      "size":  30938
+                      "sha256":  "83fa116baab66a336c5d805b65fd122e3d916b9a705a15676349c00127b3a58c",
+                      "size":  108513
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_s5_03.OZJ",
-                      "sha256":  "f617afd1d05f8d43bb0f6fa0ed4b0845d341ef8f8fb4bbd35b0289c4786a2623",
-                      "size":  18804
+                      "sha256":  "6aaa06e1eb4f735ea4735976b9aa02a2bfcc962a1287364061751e710435d6f4",
+                      "size":  69974
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_back_s5_04.OZJ",
-                      "sha256":  "241f1b1f0fe278572b0b6d0f8e1b15354b5210da256b2dfbc3fe73cc2635af4b",
-                      "size":  18483
+                      "sha256":  "b732fff7ceb6dff494e8bd76f7289a44bb588165ad8bcf9f9005a332917e45a6",
+                      "size":  70515
                   },
                   {
                       "path":  "Data/Interface/Loading/03/lo_lo.OZJ",
@@ -4441,73 +4476,73 @@
                   },
                   {
                       "path":  "Data/Interface/Loading/03/LSBg01.OZJ",
-                      "sha256":  "9cf22857be96112cc005d77183256faea03b2b4251f300dd66e348533ff0af0f",
-                      "size":  126022
+                      "sha256":  "986bd9a42f9df81a62e7ebace86d8ffde6c0ac7ebceb863bcfc613548ce3c4de",
+                      "size":  512674
                   },
                   {
                       "path":  "Data/Interface/Loading/03/LSBg02.OZJ",
-                      "sha256":  "39f484d5b9e6c76c4580089f5da11184f6563b22256fd60c79262e019a763574",
-                      "size":  121435
+                      "sha256":  "afee66d39ebc87026a9426f97a64006aa8a1273bda1484ac19c09de26b6d4182",
+                      "size":  503613
                   },
                   {
                       "path":  "Data/Interface/Loading/03/LSBg03.OZJ",
-                      "sha256":  "095ce1cae786b8366496362a5d8e64a860e90c555514a72377008ed27341a0eb",
-                      "size":  17318
+                      "sha256":  "a8fb90edd87c787f879c7fa433a7e5f95cf9d15f574ba4ddf68a6a848da54c50",
+                      "size":  63834
                   },
                   {
                       "path":  "Data/Interface/Loading/03/LSBg04.OZJ",
-                      "sha256":  "6e59107dd16d270108b759588f9647c2568eec5d62c62a9fa7248ccf3f82b3fb",
-                      "size":  18339
+                      "sha256":  "af31045871cd55ca9df889afe0de584a43215a0875fd4a38a93667051d7d13c4",
+                      "size":  70971
                   },
                   {
                       "path":  "Data/Interface/Loading/03/New_lo_back_01.OZJ",
-                      "sha256":  "32a5329a931d02abcdf12203acd25eb0b5311f6fd226e34d0fb3f4c42a982490",
-                      "size":  17155
+                      "sha256":  "70c9c7651422610a7b352af85526fc5cd5bc8109dae64fae7bef55e9d0954917",
+                      "size":  65307
                   },
                   {
                       "path":  "Data/Interface/Loading/03/New_lo_back_02.OZJ",
-                      "sha256":  "61b40a177d4ee6f6fc9825efd750bc3fa879af58af158b9818f2d57f35d143a4",
-                      "size":  16201
+                      "sha256":  "cac17954552b8b68911b938e8aa253dcef500fb324726befdaa1c91b7010b9fa",
+                      "size":  61660
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im01.OZJ",
-                      "sha256":  "d8152711133dcaf542122f8afd42d6ebdee622bd23853754ec1158593115baf3",
-                      "size":  146403
+                      "sha256":  "925c8b299e9cdacec165e5bf5e461ebcafbf525e7a1e34eba74afb6894978ba4",
+                      "size":  509619
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im02.OZJ",
-                      "sha256":  "9a3c5cdde94b3de86d2868ef6a5a6ceff9bfad180650fcb19a7d09a37e335d0f",
-                      "size":  135486
+                      "sha256":  "abbec9c97b2b0fd6cdfbb4776de30a1980a3d71f4d7450b21fb26dcb15811d66",
+                      "size":  489295
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im03.OZJ",
-                      "sha256":  "c7fbc643083bdc93fa3281bf9b9f786803c9d5d755810fd66d4762d180d440d4",
-                      "size":  74895
+                      "sha256":  "254a580e4dda50ad198a8c921de65c323e4fc1b42842d19c3c266e93d9c79e7d",
+                      "size":  260458
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im04.OZJ",
-                      "sha256":  "98ebf01497eb7bd53369b762fc35bd8edd4e4f3fde053cfa9af47a067a847a13",
-                      "size":  61264
+                      "sha256":  "aab1cb4f353b9802444720a3636f7e93eb7e1cbbb1bd84eb2ca9dfd850690eac",
+                      "size":  216188
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im05.OZJ",
-                      "sha256":  "1f4d89fcd6d0395a8abb083744e36785f24187a8414c8fbcf0627ba150859dd5",
-                      "size":  58200
+                      "sha256":  "ed702cb803c2b1de4552c6322a68e102813978eade0be95f5aee1b6e52d16ffb",
+                      "size":  202077
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_im06.OZJ",
-                      "sha256":  "244aa82e329a70642585efa7bca5b8fb8fcea423ef03ffbb9ecb9512d0cb67a4",
-                      "size":  29369
+                      "sha256":  "56ccfee83e88ab274cac882f5fb49b07601dccb960e6e55807f056b269f0f93d",
+                      "size":  102853
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_s5_03.OZJ",
-                      "sha256":  "1e0e011e334d118a005e8afbffa1fc370fd64f70cdf97fdc5e355664f7b0d137",
-                      "size":  20529
+                      "sha256":  "ed297e2aeafe8e7c66d0dbe0680dde8b0466e096bcc6c9969536917c80a3d374",
+                      "size":  84705
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_back_s5_04.OZJ",
-                      "sha256":  "84d30d38cd785d118b6ad13e04c9d920acbc42dcb7ad0a31b5e06b9b37a975f3",
-                      "size":  21962
+                      "sha256":  "dcc064d522bff21ee1e2f0a1867e3a8462b68bbc04a2dd4aed95b52bfe9ffc0e",
+                      "size":  88935
                   },
                   {
                       "path":  "Data/Interface/Loading/04/lo_lo.OZJ",
@@ -4516,33 +4551,33 @@
                   },
                   {
                       "path":  "Data/Interface/Loading/04/LSBg01.OZJ",
-                      "sha256":  "ca5a5aff37bef57bc00583884f9e1b6417dc9291c38eff4a88c80ac913c7d0b6",
-                      "size":  128071
+                      "sha256":  "67bcaae8f5d6e9911ac0fba24720c0cb5fac0b7bb9a83934ee81695c3102d729",
+                      "size":  528967
                   },
                   {
                       "path":  "Data/Interface/Loading/04/LSBg02.OZJ",
-                      "sha256":  "4c78ed742e310b8e3df67144b7b68b351af517ed433b62e8665ce0cfb9ca0813",
-                      "size":  124999
+                      "sha256":  "9e08a5d26217b03dcc412a7a9c74070487ccaec41e778d6fa05f7a3b34f27261",
+                      "size":  528620
                   },
                   {
                       "path":  "Data/Interface/Loading/04/LSBg03.OZJ",
-                      "sha256":  "645c8eb36291a460a85c1d785b1bc9fd13af4967c5ca02941c85915cbb4a1d77",
-                      "size":  18763
+                      "sha256":  "222d0aca2ebb75b742f8db7570069c0dd486ed0ff792d61093015d865745f507",
+                      "size":  78279
                   },
                   {
                       "path":  "Data/Interface/Loading/04/LSBg04.OZJ",
-                      "sha256":  "3c4dab6416061e7e49336515000c57d8c214b148e19e85d1ff11e06fa8d0c67d",
-                      "size":  21385
+                      "sha256":  "647ec9c2bed60e429e34210b23998ca5c672fd80dafba31a2b222d804ee301f6",
+                      "size":  88009
                   },
                   {
                       "path":  "Data/Interface/Loading/04/New_lo_back_01.OZJ",
-                      "sha256":  "ed5e2a314a6ee48634ba57ade51b553adef4cd4a6d847de06390ec94efc41a5e",
-                      "size":  17572
+                      "sha256":  "9f21faadbb707c891e01b10109ef1688bea0e4938ac2c51f66256d7284217af6",
+                      "size":  67227
                   },
                   {
                       "path":  "Data/Interface/Loading/04/New_lo_back_02.OZJ",
-                      "sha256":  "fd858949885c4a54aa6e758c775d09dde48e71a2abc0ab198f4124ab21d593a0",
-                      "size":  15641
+                      "sha256":  "584f695cca80826a885b3611012327759a28611b27d83dd693e21749ad638781",
+                      "size":  58695
                   },
                   {
                       "path":  "Data/Interface/lock_01.OZJ",
@@ -20136,7 +20171,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/QuestWords_eng.bmd",
-                      "sha256":  "27489248d85638fc1d2be3efcef7203d6ba7c9b296f93ca6ef04219b593d610e",
+                      "sha256":  "d93edabb38227982cd359726ec5a8b4452c2d191e5e2b35466226f4627ab85f0",
                       "size":  637363
                   },
                   {
@@ -21056,7 +21091,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/QuestWords_por.bmd",
-                      "sha256":  "336ca8d9208cba79fc7310dcdf07e9c1740b336df29310f014d09d1903f02950",
+                      "sha256":  "48e80f013f9cd0918625efb6b3437767375af5f4edc594a7d3a93e8c2e441510",
                       "size":  654886
                   },
                   {
@@ -21101,7 +21136,7 @@
                   },
                   {
                       "path":  "Data/Local/QuestWords.bmd",
-                      "sha256":  "c0ecbbd7f4030e79e93a50278ae2f20107f68b44bd8c0ac9e6a4b2571282e277",
+                      "sha256":  "96f0059bcd766557cc388eb147d7f7f5333f1509a774b44192378e2b807402d1",
                       "size":  599450
                   },
                   {
@@ -21796,7 +21831,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/QuestWords_spn.bmd",
-                      "sha256":  "4bc93bca7575ed9d4580c003bcc3a3e1ee85de3e5c5fee1061bad0f216225594",
+                      "sha256":  "bc392a88849fcba89522db08a3eeb0781a6383674966a9c6f2a1575a50e5b64c",
                       "size":  677364
                   },
                   {
@@ -30881,8 +30916,8 @@
                   },
                   {
                       "path":  "Data/MonsterSpots.txt",
-                      "sha256":  "3d16229d5681b2615d2cfe33cf17392616c451964380b6651ef7af24ab0f9ab2",
-                      "size":  142284
+                      "sha256":  "2d2f8d9436708b3b69d5954f2b2b497c065bc094dec1c653a44fc8475695615a",
+                      "size":  141291
                   },
                   {
                       "path":  "Data/MonsterStyles.txt",
@@ -117061,7 +117096,7 @@
                   },
                   {
                       "path":  "Data/QuestSpots.txt",
-                      "sha256":  "aebc9ec88720b466f53c858bf278e261aa6cbe2d01e2772c83de0388eb013403",
+                      "sha256":  "8aed4ee56d53de9d00a7935bf159cb1a3e31f9ddc182fcdf7e5562d258d1bb52",
                       "size":  61615
                   },
                   {
@@ -138451,8 +138486,8 @@
                   },
                   {
                       "path":  "Data/upscaled.txt",
-                      "sha256":  "33d446688b29c2cf732c0b8cdb15ad17fc8f572e1d101720327ddd0f3b65cb10",
-                      "size":  5541
+                      "sha256":  "d48b063ce1d7551e4f13394a938d4f81ba916ea785fa4c455c4d7877caf3aa37",
+                      "size":  8061
                   },
                   {
                       "path":  "Data/Video/class/dark-knight.mp4",
@@ -154626,13 +154661,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "77451af58447b7ca9d42433e10474cdd3c13782c54a0a978d19fe5b50075e375",
-                      "size":  4199912
+                      "sha256":  "450dbdc290b7e4264f0b5f49c6afe79a9c5adc14c10673b8c42d9783326db812",
+                      "size":  4221416
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "ce040a005e68cacbdf3b5b09ddc515fd6b2b829e7ad4de3e074853cc1ab28933",
-                      "size":  18370024
+                      "sha256":  "991fca0061add55786ce3a96be209111d0c07f3de769787610f77a0803c91444",
+                      "size":  18414568
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -154785,6 +154820,21 @@
                       "size":  2008
                   },
                   {
+                      "path":  "shaders/rigid_textured.vert.dxil",
+                      "sha256":  "73a402feb0687aedc29e2b7b68da35a5cb03fa32ef3c70cd57d637845dcec274",
+                      "size":  9404
+                  },
+                  {
+                      "path":  "shaders/rigid_textured.vert.msl",
+                      "sha256":  "ff7ebcc512b011ee9c501a1b4ebef8845302cfa55c726123fd39dbe22cba7dd8",
+                      "size":  7021
+                  },
+                  {
+                      "path":  "shaders/rigid_textured.vert.spv",
+                      "sha256":  "ddc813f35af2d254253af61e429f1c7d2fea5a27a8b80ec1bfe2154ad04f0319",
+                      "size":  11184
+                  },
+                  {
                       "path":  "shaders/shadow_volume.vert.dxil",
                       "sha256":  "c2e188053ceda2fd7361e20c2b749b6107ebf36db4dae0396eaf251e364ffd4e",
                       "size":  3656
@@ -154835,7 +154885,7 @@
                       "size":  124768
                   }
               ],
-    "launcherUrl":  "https://files.mu-horizon.com/launcher/1.16.1/MUHorizon.Launcher.exe",
+    "launcherUrl":  "https://files.mu-horizon.com/launcher/1.16.2/MUHorizon.Launcher.exe",
     "variants":  [
                      {
                          "key":  "hires",
@@ -165500,13 +165550,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "978647a9b8ca9ee7f19b15e660402dcb7de81dd3653ab9ce042ec28969a41c8b",
-                                           "size":  4916712
+                                           "sha256":  "ea9a709be77ce9962e6e31409d6d3dcc0b82a3f63edff651d926fe119f421dca",
+                                           "size":  4941800
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "9bb07d2660d32633a46a771a2c00cf9a36be47a6c6e2ea971850a3ad812e0fb5",
-                                           "size":  20973544
+                                           "sha256":  "bf9bcd4ed7bed679824d4c152228a1133c49f57a225d7685eefafe5a645e8dd9",
+                                           "size":  21016552
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -165539,9 +165589,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/3b9e617f9e132eca675e313f4de79684c2829c2a7e9bdb9af8b53285b001b92b.zip",
-                     "sha256":  "3b9e617f9e132eca675e313f4de79684c2829c2a7e9bdb9af8b53285b001b92b",
-                     "size":  471952838,
+                     "url":  "https://files.mu-horizon.com/zips/f59cf086755c08d1944642ce54baf612bc709aa61ed646dc37cb5a664a6d5079.zip",
+                     "sha256":  "f59cf086755c08d1944642ce54baf612bc709aa61ed646dc37cb5a664a6d5079",
+                     "size":  24775992,
                      "urls":  [
 
                               ]
