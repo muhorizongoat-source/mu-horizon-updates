@@ -1,18 +1,18 @@
 {
     "generation":  1,
-    "patch":  97,
+    "patch":  98,
     "minLauncherVersion":  "1.15.17",
-    "releasedAt":  "2026-12-23T17:28:48.0491395Z",
-    "notes":  "Upgrade patch 97",
+    "releasedAt":  "2026-12-23T19:09:05.8960644Z",
+    "notes":  "Upgrade patch 98",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406,
                        "sessionTlsName":  "play.mu-horizon.com"
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/bea3aa9c9574b5fede4743a1194a20780352fe43dab1f7e7aaffe346a943d2b8.zip",
-                    "sha256":  "bea3aa9c9574b5fede4743a1194a20780352fe43dab1f7e7aaffe346a943d2b8",
-                    "size":  2448004290,
+                    "url":  "https://files.mu-horizon.com/zips/95fb9196378c2c08d8cd6fb9ddc9239687e1ea9a910740b4a15f1466e15b75b1.zip",
+                    "sha256":  "95fb9196378c2c08d8cd6fb9ddc9239687e1ea9a910740b4a15f1466e15b75b1",
+                    "size":  2448100416,
                     "urls":  [
 
                              ]
@@ -3293,6 +3293,11 @@
                       "path":  "Data/Interface/CursorTalk.ozt",
                       "sha256":  "7983731596c064aeaa3e30df53849a3e00fcd82836be1aecf0bfda9ce31d6c5c",
                       "size":  16432
+                  },
+                  {
+                      "path":  "Data/Interface/DamageNumbers.OZT",
+                      "sha256":  "84885b465588d9fbab8e6cfda4554408edd5faeab4ba7d6ef41e0292e00c442c",
+                      "size":  2097174
                   },
                   {
                       "path":  "Data/Interface/deco.OZT",
@@ -154661,13 +154666,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "450dbdc290b7e4264f0b5f49c6afe79a9c5adc14c10673b8c42d9783326db812",
+                      "sha256":  "874e221c04badf7733e87c54caf000640580042bca6f4d414cb04cea0f28bf3c",
                       "size":  4221416
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "991fca0061add55786ce3a96be209111d0c07f3de769787610f77a0803c91444",
-                      "size":  18414568
+                      "sha256":  "5434098a6bf83bc336af26a8ddcc9ad9adf9334098f5aca231d81148335ac3df",
+                      "size":  18415592
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -165550,13 +165555,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "ea9a709be77ce9962e6e31409d6d3dcc0b82a3f63edff651d926fe119f421dca",
+                                           "sha256":  "ad39973be65eb12023522e81cbd5d583accb1813b875a9bb274b0087964d9962",
                                            "size":  4941800
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "bf9bcd4ed7bed679824d4c152228a1133c49f57a225d7685eefafe5a645e8dd9",
-                                           "size":  21016552
+                                           "sha256":  "c34ed89148c51408c44887bbbb194ce78faf741d475c56c4e5d92f458ffbfea2",
+                                           "size":  21017064
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -165589,9 +165594,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/f59cf086755c08d1944642ce54baf612bc709aa61ed646dc37cb5a664a6d5079.zip",
-                     "sha256":  "f59cf086755c08d1944642ce54baf612bc709aa61ed646dc37cb5a664a6d5079",
-                     "size":  24775992,
+                     "url":  "https://files.mu-horizon.com/zips/ae2d3894ce2748dd9babbcd0c5c234fbda77c7f6b970d738c6e29001bc7c9dc6.zip",
+                     "sha256":  "ae2d3894ce2748dd9babbcd0c5c234fbda77c7f6b970d738c6e29001bc7c9dc6",
+                     "size":  9665788,
                      "urls":  [
 
                               ]
