@@ -1,18 +1,18 @@
 {
     "generation":  1,
-    "patch":  99,
+    "patch":  100,
     "minLauncherVersion":  "1.15.17",
-    "releasedAt":  "2026-12-26T03:56:47.1970359Z",
-    "notes":  "Upgrade patch 99",
+    "releasedAt":  "2026-12-26T07:27:33.8883351Z",
+    "notes":  "Upgrade patch 100",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406,
                        "sessionTlsName":  "play.mu-horizon.com"
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/3917d521b9e770023b0c5ac1e529fa0ba836a6b556512b732c96813edddfc156.zip",
-                    "sha256":  "3917d521b9e770023b0c5ac1e529fa0ba836a6b556512b732c96813edddfc156",
-                    "size":  2453302976,
+                    "url":  "https://files.mu-horizon.com/zips/7148a710d84acac00b3f93ef25867dbd1002bd46d890c7beb759be2383d500b4.zip",
+                    "sha256":  "7148a710d84acac00b3f93ef25867dbd1002bd46d890c7beb759be2383d500b4",
+                    "size":  2453303548,
                     "urls":  [
 
                              ]
@@ -154966,13 +154966,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "7187d178f8bf5949ed12f892f9e8506e6a8259492e5209f3e67d6de41fb3c0bc",
+                      "sha256":  "32b1419bbd50aede6f4b63c5dd2eb193aaa7e718d67aa60ad9b6d17233a50279",
                       "size":  4214248
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "c138209dc4a94279efb635027cfd682d265c91979b434cd737d12be56a74905c",
-                      "size":  19292144
+                      "sha256":  "2e5fb0adbf79836ff75b506d649d58e1da00e931c8f58f4050455109bee5cccd",
+                      "size":  19293160
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -165865,13 +165865,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "a634abae15d658fafb804ac1987d4b26eb83fb8104f39ca61b40a2bf1f448cfd",
+                                           "sha256":  "6ad756cf72f004816c3440072e89f55a18507161afed1dac15a9da537e280a3d",
                                            "size":  4933104
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "2dafa5df487d50bb5c0db46ae19f88e3da91d955c71e4102d3b4ba3a6e003b3c",
-                                           "size":  21978088
+                                           "sha256":  "76301129319d57e385dc3ba84e9a7f7234f04c99fc18a6159b1f508be4ea7779",
+                                           "size":  21979112
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -165904,9 +165904,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/e7d3488e372b49be639276a99d22ac13e01e77ddf7dbbc40ed44f64dd6d50766.zip",
-                     "sha256":  "e7d3488e372b49be639276a99d22ac13e01e77ddf7dbbc40ed44f64dd6d50766",
-                     "size":  26885604,
+                     "url":  "https://files.mu-horizon.com/zips/ff931da760fef68615afe7f81daedce863ac57839ecd949fb8fa42881069a2ba.zip",
+                     "sha256":  "ff931da760fef68615afe7f81daedce863ac57839ecd949fb8fa42881069a2ba",
+                     "size":  9983524,
                      "urls":  [
 
                               ]
