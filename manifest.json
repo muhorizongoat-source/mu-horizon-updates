@@ -1,18 +1,18 @@
 {
     "generation":  1,
-    "patch":  102,
+    "patch":  103,
     "minLauncherVersion":  "1.15.17",
-    "releasedAt":  "2026-12-27T03:07:08.7059940Z",
-    "notes":  "Upgrade patch 102",
+    "releasedAt":  "2026-12-28T00:37:08.7739797Z",
+    "notes":  "Upgrade patch 103",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406,
                        "sessionTlsName":  "play.mu-horizon.com"
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/5db0f05ba304ab2a633807d4567d646cecc6b1acd92d724148eb85efda2be8e2.zip",
-                    "sha256":  "5db0f05ba304ab2a633807d4567d646cecc6b1acd92d724148eb85efda2be8e2",
-                    "size":  2453302885,
+                    "url":  "https://files.mu-horizon.com/zips/a0e1b3c6f3b28113aa9e5bfdabe6d6c39cf8295e9156286bae755e19866cb117.zip",
+                    "sha256":  "a0e1b3c6f3b28113aa9e5bfdabe6d6c39cf8295e9156286bae755e19866cb117",
+                    "size":  2526704653,
                     "urls":  [
 
                              ]
@@ -803,6 +803,996 @@
                       "path":  "Data/Effect/hzfx_amanecer_s.OZJ",
                       "sha256":  "f23eef68b079091cf06868d804cfb75b76188535604adaf4229e0cd97c4ae94c",
                       "size":  14614
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_corona.OZT",
+                      "sha256":  "9a434621ef2b3c8d621aab247e4cfc625f3388b4ffb530a8ba303686888c18e6",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_corona_luz.OZJ",
+                      "sha256":  "357b46f719363a558617f640717cf13f258250434d1785748903a13179e373ff",
+                      "size":  10778
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_dorso.OZT",
+                      "sha256":  "2a622ed8e27978de09c34318ba46fce31ebceb54bc0f73345baebc88a89cf458",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_dorso_luz.OZJ",
+                      "sha256":  "02baf468657e7b97a3355895747922a2686e3770f165836ddef68508d3d91a5c",
+                      "size":  23537
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_piso.OZT",
+                      "sha256":  "d993e9f6db85855cd6696e472393a87b3d810af71d7dfd0f7e21f7a6e35611ac",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_0_piso_luz.OZJ",
+                      "sha256":  "0d8fb7958904b9f7e9b796eeaecea26b7771d289676386b12ff1bafb40a91c4c",
+                      "size":  32857
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_corona.OZT",
+                      "sha256":  "89aea788e59589d0d12140aca2594f39abca3fc440e79e0967a99837a7945a16",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_corona_luz.OZJ",
+                      "sha256":  "c91d17b11ad8152eb46fb5203b89f89b48137e9f94bbc73d1fed978f99fc35a7",
+                      "size":  15739
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_dorso.OZT",
+                      "sha256":  "d35369436868e3bbc7c809ae7ade1a4db25fe15f47fbd6442ff6ff0932a01a99",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_dorso_luz.OZJ",
+                      "sha256":  "4c4567f7cbbbae7933ec9aa28de7fcc7e5ef752f99670a9900d50a39a5d359a2",
+                      "size":  37777
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_piso.OZT",
+                      "sha256":  "00cdfebf135d40082613ab5b4956b1ae9f4d69c813bbc476484518990a917cbf",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_1_piso_luz.OZJ",
+                      "sha256":  "4415ed30a0af1d2877296f5903c4bbae6a60198f6450b2870471dea726c39465",
+                      "size":  28684
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_corona.OZT",
+                      "sha256":  "9d16ed356d6ea8c196d7a46beebfa3a5a1a6a0dcd409ecfc8e5d9de0db2ef161",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_corona_luz.OZJ",
+                      "sha256":  "8d312d18243fa61a4ea7924fb5365a0772aa90722bf256af42498a7470ba0d3e",
+                      "size":  23712
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_dorso.OZT",
+                      "sha256":  "eeceb1bb9889b183d2386144b01eed2f7ba1995317fec051cabb4f9351fc1d88",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_dorso_luz.OZJ",
+                      "sha256":  "3af4adb89c016df7a7eb2bdb69bd1878607d1c1530eca9fea859700cf4d3d2ff",
+                      "size":  44884
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_piso.OZT",
+                      "sha256":  "89918374ba4430b71982d1ba84763a0748f5c1c7ab8cb0c40f6ccab881f930dd",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_2_piso_luz.OZJ",
+                      "sha256":  "46937c59a62a733e65c762fa6d4adad17414a5c9f817c5d13e0774ca9887396d",
+                      "size":  33780
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_corona.OZT",
+                      "sha256":  "2d2b7b38cf553520920d9f341bc199715ccf35e085d717805b1a3882736f11fd",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_corona_luz.OZJ",
+                      "sha256":  "b33a64c5eeda89d7b39244dc258938030251dbad6643a6f04fcefcf0cbaeb25e",
+                      "size":  24264
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_dorso.OZT",
+                      "sha256":  "11328b8f188531afa36e277a164b711f31af9593e715b830ad257c21231df96c",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_dorso_luz.OZJ",
+                      "sha256":  "a3de96589fd93077aafe3080be2ab37dbad8f6d2d35e333c6cfb70cad1507dc0",
+                      "size":  107536
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_piso.OZT",
+                      "sha256":  "eca4bdd9dfe5e139ae2c9ea84644493e45da957f24b55aeccb92b692f714e483",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_3_piso_luz.OZJ",
+                      "sha256":  "552d9ec39c19817091a78d71e087e223ffca07e6109def374b5d1554d6352902",
+                      "size":  122824
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_corona.OZT",
+                      "sha256":  "4b09ce3108a8d59ab13451e627e675015d705880d164ae1638d62435eead7e7b",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_corona_luz.OZJ",
+                      "sha256":  "0c52dcb3032d759f5d8fe8e566f6cd62563f44688cd2ceb81024c6d35c6da309",
+                      "size":  32223
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_dorso.OZT",
+                      "sha256":  "dfc7ddb69f31bcd4717bb9daabb772956bc477666766a08bcda3c9a7458ff98b",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_dorso_luz.OZJ",
+                      "sha256":  "fb83ed9182c43b80eeaf285973f15e09c1df5f5c674d5d75bd3588b3fbc01310",
+                      "size":  138343
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_piso.OZT",
+                      "sha256":  "f5818fde74e30d9e0609204ffe11e4be5ba95a3672fd696c496b87272a908ba0",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_4_piso_luz.OZJ",
+                      "sha256":  "0b7d5153451c020ef314f5dffabcaee97140caaca03d25d6f23f5d5a4d79ad43",
+                      "size":  131628
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_corona.OZT",
+                      "sha256":  "198dd5c43090002b51681a246967b0c2d78a43ce6a17c96236313fc5f0076bb4",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_corona_luz.OZJ",
+                      "sha256":  "8b5a937750022a9ea8a26965c7c470ba20cdccb79e5c9751b8a06291ab53a44f",
+                      "size":  33967
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_dorso.OZT",
+                      "sha256":  "8330835e4a30689c4f828202fd1434846973484c9ddea988f245ba1be3fff155",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_dorso_luz.OZJ",
+                      "sha256":  "9864223c89fde8199e633da5adea96704ff2931e0a2a635faaeb99f9b99d25f0",
+                      "size":  159110
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_piso.OZT",
+                      "sha256":  "e9222b477057cf8364fef07bb439e696341edc71344df9ba2b4b778ed9c11ade",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_5_piso_luz.OZJ",
+                      "sha256":  "7a91be9a45ba8682a3987ed1f653f95b50cac6819a4d79bab4f9463c097f180b",
+                      "size":  158594
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_comun.OZT",
+                      "sha256":  "ec365835dc3cadd276968ca753e071b5eca3386a2024b2f611f37ad5f28cadd2",
+                      "size":  2097174
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_comun_luz.OZJ",
+                      "sha256":  "5ac633e11cbe3f80fccd6f804fc810851b0bef3a09612c54ce70f161a558b67b",
+                      "size":  17389
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_celestial_fondo.OZJ",
+                      "sha256":  "40b33571693d87817b80eb543ce28b5e2c8ba3c67ff3db2b9b0144bf6dd63870",
+                      "size":  86113
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_corona.OZT",
+                      "sha256":  "13d73ce86093faea142814d1509da2442916116bd4345ecfa2b80cd26b090618",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_corona_luz.OZJ",
+                      "sha256":  "b51b608f47c4e0485ccd48f5fe2cfcfbfd3402861588e636f77c0da3c62d8096",
+                      "size":  13573
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_dorso.OZT",
+                      "sha256":  "8562cbe61fd38379e62c81b563a6a82825f0c7b3ecad4f5dc07ff0c4dc6d6773",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_dorso_luz.OZJ",
+                      "sha256":  "d2db8334fb5014195cdf904660d5cef6ec30c8f1ab7f2ae9f6faa14a04b7eb25",
+                      "size":  11603
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_piso.OZT",
+                      "sha256":  "0eb3efb68467d9eecf5640d68e843dfd6dc5f14bc599bd12ea16118414dd6e5c",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_0_piso_luz.OZJ",
+                      "sha256":  "89efd3ba271ab9276bc6545db05076570915ad550c8af697cc83f9fa17fc20d1",
+                      "size":  19657
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_corona.OZT",
+                      "sha256":  "3d4ec8106c686dddbc982a5da1e6d1767bae502afd1e23666383b7177285ec04",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_corona_luz.OZJ",
+                      "sha256":  "393440254db026d69e3d334938f1738b316a9d75f880d57da16ef31047fdc5af",
+                      "size":  21305
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_dorso.OZT",
+                      "sha256":  "f9e8f8251d34490ba962a391a21ec0d040e1e972383a0c5efe1c27c1a02a08a0",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_dorso_luz.OZJ",
+                      "sha256":  "d54829fba2b7530a5ed608a620eb2e62bd511e78611e00bc365e49c3edc0254f",
+                      "size":  21857
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_piso.OZT",
+                      "sha256":  "dd8475644fbcc4fd87bb002798d88ecf10464e191d7ba00f8a1ff719d9689280",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_1_piso_luz.OZJ",
+                      "sha256":  "00dd9ab4c5f598befe3dd51db26a1f088b8dfcb58f83bd1bc96cdc08f3be279e",
+                      "size":  19582
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_corona.OZT",
+                      "sha256":  "b2b31a7fa96116a0ed1662a490630d1ef7688e0b39ac75ccbf2379e1b7636e24",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_corona_luz.OZJ",
+                      "sha256":  "f4ee1464e514dba46e12b77512aea05a562d5292175a9fae7c58dea73669345f",
+                      "size":  24016
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_dorso.OZT",
+                      "sha256":  "a13f5a8c626db0af77706c2951608a99ae9c8a0ef8b4a0e304c21998701a3da9",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_dorso_luz.OZJ",
+                      "sha256":  "0145ae25ffe659726af8e825c4d6ad306254f6d57e04f80ce2f6d8dea8985933",
+                      "size":  30708
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_piso.OZT",
+                      "sha256":  "79ebe6a73b17f127f74282e8a643264713c6c9abf9ed5b8bd665e5f8ef33724e",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_2_piso_luz.OZJ",
+                      "sha256":  "887903c3cca08fd27e0741e4634a164d250eb602b84e4bda7ed06f2ce4d5c29d",
+                      "size":  27157
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_corona.OZT",
+                      "sha256":  "c289a562a14b308a7c0d53bf2fccf6988289caad40f067396ed715a7e7fed460",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_corona_luz.OZJ",
+                      "sha256":  "ef5f90f535436870ad0dbc8971d801b929eb65c1a8a9dafdbc28f953bb65facd",
+                      "size":  22010
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_dorso.OZT",
+                      "sha256":  "66082021479a01bba5fe008fa60e8e21f7f542b39c59654b50e847301c222633",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_dorso_luz.OZJ",
+                      "sha256":  "3dca37043de9913486f9286f0d477ed4f989e0bffb5801ce90bcffd5f6ebcd63",
+                      "size":  88670
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_piso.OZT",
+                      "sha256":  "4f2a080778103da0130f63b7ae8e6465adcd8f2e7896aa466bc5cacbfb03014f",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_3_piso_luz.OZJ",
+                      "sha256":  "bf7bcf2a03c38b3791bf627972a44d075fe5fe3d22db44be0d624b0a6938c190",
+                      "size":  86766
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_corona.OZT",
+                      "sha256":  "ecb00e384ef75cc7d2d6ae9d5c080201c5dc2c0b05e71d2946e861339987c440",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_corona_luz.OZJ",
+                      "sha256":  "b8089f4e304f2f8159f7774e3ef94ff8dcf602642113de497f6106e7509a3b68",
+                      "size":  27706
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_dorso.OZT",
+                      "sha256":  "f7d9bcc57b2e326d4aee1551d101a7a14b68a537617bda4d2d77ccc2bb1ead47",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_dorso_luz.OZJ",
+                      "sha256":  "5482e797cecec9c04cf1d9671e01349ed666dbd3122b9548f469193add931581",
+                      "size":  134952
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_piso.OZT",
+                      "sha256":  "2994e31cf7d25471786cecfcc0263c798abbf7b861987727a51d19a6b435a2ea",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_4_piso_luz.OZJ",
+                      "sha256":  "fb192900f5c3e38d225cebfa2bc98be9b917b7097ec680b3afae72c4f1317f54",
+                      "size":  105754
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_corona.OZT",
+                      "sha256":  "aa57fb31355f3f2f2240b0412a5670230952c52090112b2f416414d6fccf2f58",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_corona_luz.OZJ",
+                      "sha256":  "3e94e9e3415d1fb5d55a653ce2744ea3a5b1d28bf81781e961ce2a34b432144d",
+                      "size":  28191
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_dorso.OZT",
+                      "sha256":  "ece26daad71c32e9212f24e3d2f58554750644ce33df54fa50f1f22208eb85d5",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_dorso_luz.OZJ",
+                      "sha256":  "41dc52f1144ef847bd47ddaa38fa2320dba99de0ff56d9bb47aebd4cc8cb0e43",
+                      "size":  116427
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_piso.OZT",
+                      "sha256":  "8c0532646c25b9f9aa77a62c9c72cb32df0c5818fd51b5245619156d78667630",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_5_piso_luz.OZJ",
+                      "sha256":  "66c3d1823321e2c37d43b832962fb10a949118f9f333acf78741a1ec7130ab42",
+                      "size":  126149
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_comun.OZT",
+                      "sha256":  "c36c21e717189bcb0c7db7ebc12c4a867b1e2677bb628995fe0cbb0444c333a7",
+                      "size":  2097174
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_comun_luz.OZJ",
+                      "sha256":  "1164159b3ec6180c3d5dba1e266dc88c4609254fbd1a10e9e511cb7a31447016",
+                      "size":  16963
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_eclipse_fondo.OZJ",
+                      "sha256":  "35113af1cc5b5b8b899fe7b1fa45a38b341ac3bad6d6ee660644c169aba8d41c",
+                      "size":  103458
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_corona.OZT",
+                      "sha256":  "441933c66763d99a85221d3351496c8052ef9070d4e4173191519620dc1a6f2a",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_corona_luz.OZJ",
+                      "sha256":  "172c2efab9056d3380f59255415cf0694617a6dab3f576be5feba0c92683916c",
+                      "size":  16245
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_dorso.OZT",
+                      "sha256":  "a5d1cfde73825e43dd9aa0aae26f893f84e644fd8cb8d251bcb21a8c4c7c8b91",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_dorso_luz.OZJ",
+                      "sha256":  "d3b049bd277cac23c63e0a850afae0340adce32d1e7485ee998b18972e2c6373",
+                      "size":  29756
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_piso.OZT",
+                      "sha256":  "eb44ded33b64d20f7fb09e13b9a0215503f55d8df0e979356673a2c553129a4f",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_0_piso_luz.OZJ",
+                      "sha256":  "39a04fd0c0dd62d162db66eb4a82ecfeab3d06ee1732f3015158b6ea5cf7d21c",
+                      "size":  28106
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_corona.OZT",
+                      "sha256":  "dc819b2160272dda5068ac05c8fde6395d0a7696e1a9120f26c952cbb19d14c1",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_corona_luz.OZJ",
+                      "sha256":  "e010c58234eb8103dd6426dbd28df50c1b1cadf0720165f6465b84be6e89de98",
+                      "size":  14627
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_dorso.OZT",
+                      "sha256":  "a48327696de681e593f69870987572deed45f12b37703f2c3f7f0d16a704c5be",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_dorso_luz.OZJ",
+                      "sha256":  "f28270b0b0ac6fd2958e908eb3de1c03fc60288c5076c33e98c03854ece22db6",
+                      "size":  31742
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_piso.OZT",
+                      "sha256":  "e78696d20b4fecaf901fb80417b61b98fe9da0c96b4116ae924a29821c674553",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_1_piso_luz.OZJ",
+                      "sha256":  "4d2743fb22dc55b8fa289776f87006f109881e12a8865ee3712c2427e332d811",
+                      "size":  30705
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_corona.OZT",
+                      "sha256":  "2e5d18c362c415d8edfa96bc23c3af935132d23529f280602c38da7b9d463a6d",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_corona_luz.OZJ",
+                      "sha256":  "6e80890a0346d0325245f67eecd4640912960363ffef22dcc8ad42d4382e01ae",
+                      "size":  22608
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_dorso.OZT",
+                      "sha256":  "0bd85a03e1dd503d50ac106d9f64e53b6b80e7d3daa8ec0d6bb894e5b709f9e8",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_dorso_luz.OZJ",
+                      "sha256":  "824e84535c9ca091d039d1c0e036427fc05c019412863e6730c4f6ba37283d28",
+                      "size":  39547
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_piso.OZT",
+                      "sha256":  "778b55b3567340a7d2561383131f2b2313ce98de7b711fbad1d36ceca3772d6e",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_2_piso_luz.OZJ",
+                      "sha256":  "11afe77db1103eeebc9f80e89cb21921e338225f64c27f2dadcbe99e0255189d",
+                      "size":  34659
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_corona.OZT",
+                      "sha256":  "45560c84fb2b1e7f371377744da29d6ab2a785c010b42825d013812c81b0b737",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_corona_luz.OZJ",
+                      "sha256":  "50a087bb339072b9c7874dbf4f1ad8874603131cfbfe4a6da96842267797222e",
+                      "size":  33808
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_dorso.OZT",
+                      "sha256":  "6a41a3f03ef271287844aef800c267e23cf094540b9a22526793b6bbd825c1dc",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_dorso_luz.OZJ",
+                      "sha256":  "b2513251a2a75b6dcda0f68b4577c83d3d2b7e213825ba04a28d5d615f3cdfb2",
+                      "size":  73881
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_piso.OZT",
+                      "sha256":  "2a6d6a20c86742ff928ccfc0e5c6c669a8a5bfad7b7d5f771c1760fe339cd340",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_3_piso_luz.OZJ",
+                      "sha256":  "847b266b15d1827db78bd30de2817eaca4ade0ebeb6e3e6ecbbf3f0d016de295",
+                      "size":  124637
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_corona.OZT",
+                      "sha256":  "6f39107acad797d7354138e89da508e4eb850e77733bbcdcbc8a1666348dd2b0",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_corona_luz.OZJ",
+                      "sha256":  "c6128988a76b7cd689401711658c3842d775cc1e9e57858c35285b8bcda12cb8",
+                      "size":  35449
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_dorso.OZT",
+                      "sha256":  "6a92b9581df65024a1b6e7cd8da08aebf1b535c1ddbbbea6e29515bcff8c66f1",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_dorso_luz.OZJ",
+                      "sha256":  "08ac2bf77b9e2e77d9b899aee6f933e2f0f1c31715523e9c0a3190480fcd382f",
+                      "size":  150973
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_piso.OZT",
+                      "sha256":  "7d870bbb8093dbedb4a0c95383a6ba517c93c664d27b4977048a17adce7bbea1",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_4_piso_luz.OZJ",
+                      "sha256":  "2fdde5000e721554e6a4d8ff29ffbdcaa3c838e4c0179e6459c5ad2ebc2e2bb0",
+                      "size":  160547
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_corona.OZT",
+                      "sha256":  "389141af38f4a003a658b26a4cb712c7c03d41391d5e9a2671b8b60eaa00d8c4",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_corona_luz.OZJ",
+                      "sha256":  "bbd7e75287048cf448138ea29aa711108ea45a829454b133a01e7260852bb8b4",
+                      "size":  38949
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_dorso.OZT",
+                      "sha256":  "479fe97f4480b9b5822acff9be51f8977a5879f4b4131d688ca9011f215b3a28",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_dorso_luz.OZJ",
+                      "sha256":  "345e3175dec156c5338324fedfcd0008ebc304e36bcbab173f4c50d624dadf27",
+                      "size":  197264
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_piso.OZT",
+                      "sha256":  "3ee862a83e29ce249cf5c895219fb5bf4f098cff2d071157a1a968c56d12e22d",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_5_piso_luz.OZJ",
+                      "sha256":  "e3ced4a356b0074dbfa31d9da7f756992f3a639e85e67c6555e287edeb9f2164",
+                      "size":  165513
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_comun.OZT",
+                      "sha256":  "6422b9080301b6cc1bbb0ac9c6e20753c11bf69735b8579be36548f83792985f",
+                      "size":  2097174
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_comun_luz.OZJ",
+                      "sha256":  "19f2861ac02b7b3dfa95190860a453ca8a855037df080a5902aaa5e89afdf18f",
+                      "size":  18074
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_fenix_fondo.OZJ",
+                      "sha256":  "1fcefe95352889ab0e57226e79ec374bb4ddf2f3d2cade0298ab19dfd642b39d",
+                      "size":  109082
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_corona.OZT",
+                      "sha256":  "d48daef70b948f1a94a279e7ec207005a0d59f35e7c0f8cd0d4c9293e59d1061",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_corona_luz.OZJ",
+                      "sha256":  "9260065aa7f87ed842cf0eb541e37cd99db89ea0311ea72591c89e64e8156bc6",
+                      "size":  15793
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_dorso.OZT",
+                      "sha256":  "6e541f51882775bba296d17d6f46117d53726e5c1f67bc9b76ea11ac86ce15b2",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_dorso_luz.OZJ",
+                      "sha256":  "1abf79fcc7a0de81843ea2b5254c43f52a943e4b50b5512d2de379edced78791",
+                      "size":  17417
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_piso.OZT",
+                      "sha256":  "7530e7b0078ec7c1f0d5f02b248c3204ba274bd9355a054cebe2308dd9a3f66f",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_0_piso_luz.OZJ",
+                      "sha256":  "1069d44d22056839505334e7530ec59f9d829a46ae6b5870d139eb81fe86fc8f",
+                      "size":  28973
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_corona.OZT",
+                      "sha256":  "aa81d7da30b29bf473ce8cbf888f29e400e1dacff7cd89c3d5d61d36ae8e2e66",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_corona_luz.OZJ",
+                      "sha256":  "81f62b5c80cbed54eb9b2a6d18acffd85ba7cfd1b913b005b9cc28de339dd3c9",
+                      "size":  16749
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_dorso.OZT",
+                      "sha256":  "fa5d88e89143837ecb754d5d6262036833c1a9e26987d77df4689ab48f026f79",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_dorso_luz.OZJ",
+                      "sha256":  "d482e309e7ca39242374909dbd44e37e98ff6aac0b050a68c5bd31e3e467df61",
+                      "size":  26168
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_piso.OZT",
+                      "sha256":  "89f5ee4b56ff084e1b6ac26be7e4c4718a6fd0dad3db7ae1319e64b42eee971b",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_1_piso_luz.OZJ",
+                      "sha256":  "c3867ec1dc8ac10549f2c2311bcb98adcf551d254a6318b6ad805989561e63cc",
+                      "size":  39363
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_corona.OZT",
+                      "sha256":  "0a0a8085369a4be509eeb8bc17fa5d7e3098694a60f4bcdb9a87478374510b04",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_corona_luz.OZJ",
+                      "sha256":  "88e0478c645ef7bf1dcf348fb28c799b2a830a2786325a1339e2c3156d149ffe",
+                      "size":  20532
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_dorso.OZT",
+                      "sha256":  "3e4eaf95e7e86e3818493c0da74a3c58c227c39dbe4de284f919be4b3ac9fb63",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_dorso_luz.OZJ",
+                      "sha256":  "cde257262b5eae487179e6d9f8324fb3de8d48f2a5b75979a5413aef85954fb8",
+                      "size":  30673
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_piso.OZT",
+                      "sha256":  "cf178f8cc237a42dafd32a9da24308e405504f56eb07a729bd5e2b0b361e90ba",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_2_piso_luz.OZJ",
+                      "sha256":  "fc51aaf9bf10cfcefc9391348b326ad9062d5b384e39a2b8d7351ec05c7aab2d",
+                      "size":  34389
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_corona.OZT",
+                      "sha256":  "770d43f6dfa8664da5c4dba7fa776f37983521572ad3eccdeb5f9eee1d5d2b63",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_corona_luz.OZJ",
+                      "sha256":  "46c2fa3b18812b24b3fd5e32fe9fc93eb45c84b651f569157d74c561d86e867b",
+                      "size":  24100
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_dorso.OZT",
+                      "sha256":  "46649de186a9a88e2b14a6b87feda4a177342417d3c07994d68ca6a3bb931220",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_dorso_luz.OZJ",
+                      "sha256":  "dee8ae2018b5b226dd64b3922fc17813f75d2b5f4b2e45141ca5405ee5b9a1ea",
+                      "size":  80054
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_piso.OZT",
+                      "sha256":  "cb3b1d0c8ae4687e9e3fadf7149115be4587b152d1c2be3fa90bf105fa11c48e",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_3_piso_luz.OZJ",
+                      "sha256":  "227ec668a8200a78175339c1eab24b28323e2f3a5b90c3cf59838e9bace8d7fb",
+                      "size":  111784
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_corona.OZT",
+                      "sha256":  "d41620c39faad456db728d4a98033b7bd0f2482ca0ec87c09567e19ca2930d41",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_corona_luz.OZJ",
+                      "sha256":  "1bbd5016df93bb506776781c2307aa696cb2f15609ec03e71a1114bd8b0e4282",
+                      "size":  26989
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_dorso.OZT",
+                      "sha256":  "b22fe25da29a5b65b054d025344913c4187787f90a450a131ba26a59e48557e8",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_dorso_luz.OZJ",
+                      "sha256":  "27ff253cfc480b31535b60e5ca194060ba9adeb18c1e41cff346273f8dd80fbe",
+                      "size":  103864
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_piso.OZT",
+                      "sha256":  "8e7734543268f7c0c328593490eeff1a52d0483bd76a67517647556bfab4237e",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_4_piso_luz.OZJ",
+                      "sha256":  "ed105cb5deb652613a5d701328365dc4ed2853be877f457ed966ae0010430b1b",
+                      "size":  162405
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_corona.OZT",
+                      "sha256":  "829cd2535e8984cc9e45ab374814569be0d2c26c81e9e26144da441b79479a55",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_corona_luz.OZJ",
+                      "sha256":  "068f5f5b590d5e717edb11a1b65b35670ea655c8e8e57f3a6081e7091209c6c7",
+                      "size":  28392
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_dorso.OZT",
+                      "sha256":  "73639ade601e24e1cbef4ba266f0dbf999c5450de8e759b382504ed96282b8ab",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_dorso_luz.OZJ",
+                      "sha256":  "6c1812db3768717ad2ec37b7db5a5285f061802087367d863bb00a73566bc375",
+                      "size":  139883
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_piso.OZT",
+                      "sha256":  "70123dbe7a4f80cbd6e061eb468711d29a6eab9572fc06be92392096db42c16f",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_5_piso_luz.OZJ",
+                      "sha256":  "e740c595c7296035de5645593e7a8bb3d56f7ca542315e846fb4fd28eb58bdc7",
+                      "size":  130519
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_comun.OZT",
+                      "sha256":  "eb00cbd3a449dbe3459addf16f6ed97c4c0d45a1566b992050c87d5c7a59d377",
+                      "size":  2097174
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_comun_luz.OZJ",
+                      "sha256":  "5b52591c7103e8d5eeaf570da387e1f505cea788c3c5009fa2a70032b813a7e1",
+                      "size":  17934
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_loto_fondo.OZJ",
+                      "sha256":  "2617a6fa376904fa4a76cad19e38041dc4bb9a931dab9559863ffbd5d6e9bc24",
+                      "size":  40232
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_corona.OZT",
+                      "sha256":  "71db5b26464fb827d854017bc45819b508db7b6eff7882e460cf661a90e83838",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_corona_luz.OZJ",
+                      "sha256":  "6941ed3a9b481f46873fa4a4498b7f8ec426bb1494a60479ae20f4e06f67e7b4",
+                      "size":  19242
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_dorso.OZT",
+                      "sha256":  "b1e336afa2dc8fad436971c5861c0b8731cc9ec514e71d751cdadf92e5879165",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_dorso_luz.OZJ",
+                      "sha256":  "c33378f636db37c36857f6bc9bf572fe1a817de02dbde7ef7c6267306f57334a",
+                      "size":  19829
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_piso.OZT",
+                      "sha256":  "9b57775565689247db21a82c60ee7037226626b1f6217f1086f94b6130b4b4ad",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_0_piso_luz.OZJ",
+                      "sha256":  "5f3bd1b128506abcd05c0234410a00d38013d7b7e169610d60e500bf52d07e8b",
+                      "size":  45730
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_corona.OZT",
+                      "sha256":  "789f8e49b413b96a8469e7ba20219f9706cc13f8c123f115c2cd94e63c3686af",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_corona_luz.OZJ",
+                      "sha256":  "37911b204d6f3a8d8806dcb93e61baf35feef55ee9b0bcaa5a3ed873ce1eec9a",
+                      "size":  24256
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_dorso.OZT",
+                      "sha256":  "47dec7f0a3a92ffc0c753405a9439f945c7925d5108cbeaab3215cd6ea4e8261",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_dorso_luz.OZJ",
+                      "sha256":  "a164b86a23f89268ff291bc525a3997d9532676a591c0e5e8a4368fb1bee78ad",
+                      "size":  26553
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_piso.OZT",
+                      "sha256":  "f01067bc3dfa792d27d7488929a52e9a0cc84b2efefcee7d70f39d6e79d29714",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_1_piso_luz.OZJ",
+                      "sha256":  "5b794532056a891ac7cffe8280abea8efcb39dddcd35220aa5629cb665f63f6d",
+                      "size":  50008
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_corona.OZT",
+                      "sha256":  "1cf6c76bec73d709b1df2755117faabd397395659cf3ac4af47b7662a0698b86",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_corona_luz.OZJ",
+                      "sha256":  "b5e3b0c64d22b0c71f351a4f30efbe564c7511197c9f1d52d82a538d13cfccac",
+                      "size":  31751
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_dorso.OZT",
+                      "sha256":  "8262a69b2199843d05c714ecdd8f726d7cb1d582412f0663b1bbcfb79519aa2d",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_dorso_luz.OZJ",
+                      "sha256":  "441bfdd0789681b8788d894088e88c7303a7afaca60e1e3bc5f9e1d21dcacb00",
+                      "size":  42928
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_piso.OZT",
+                      "sha256":  "c3393973b2860516655f1a0fc63ae916442460a912f2b6082844bbeccc38dad6",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_2_piso_luz.OZJ",
+                      "sha256":  "78debf1c95466a3e0ab56c9c484767c28af82c15a473d91d777016b69996997d",
+                      "size":  49730
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_corona.OZT",
+                      "sha256":  "18e725e68fb80bd9e32d61ede4de90fc812ca311dc14265a1a9d72a12a379274",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_corona_luz.OZJ",
+                      "sha256":  "6bef5bcbf31ae277669dac120e849c51ddc41b42ce9959ccc7f27e2a1d1ac5dc",
+                      "size":  24328
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_dorso.OZT",
+                      "sha256":  "ae70e573e53c6dc00a1e666a46a8c8af7f86af008ee2d642915d2f24e47deb22",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_dorso_luz.OZJ",
+                      "sha256":  "4dadf41e3ebae75232ac1e3d05a2372728a4a5255a6cfa8e61b5b1c815dd1fac",
+                      "size":  125653
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_piso.OZT",
+                      "sha256":  "2d9e08ecb48cfaa2b4164e281cbadb33355b174836ced16a4e068690aa8dc7d8",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_3_piso_luz.OZJ",
+                      "sha256":  "4982d5f6d68c7b906cc1b210e0119e1863e47813aa042f6f70f8ea932d85164e",
+                      "size":  200547
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_corona.OZT",
+                      "sha256":  "a9f8ea17b47c71a064f5142b27b636c6beb4368472ccc3cd47ec3275980c1bb0",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_corona_luz.OZJ",
+                      "sha256":  "49890232f5ad4601156224b65eca648c49ef5612d211645bbfe70a978d7b2df1",
+                      "size":  30687
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_dorso.OZT",
+                      "sha256":  "a1f5c64a04f2697a6b49c79ca4f136b0d1f7f3a521a7942da76457beb078fff2",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_dorso_luz.OZJ",
+                      "sha256":  "1a4a421627177ed94fa8724ad77cd0383e527df8cab3b3c894d8eee9a136d011",
+                      "size":  143755
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_piso.OZT",
+                      "sha256":  "8a9c6ecafa5d4d47da475348dbc61760f5c7997fc83123393e2540ddb8d0c849",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_4_piso_luz.OZJ",
+                      "sha256":  "b14b04fc64b93c8a4a82930f45fa758a0f47d5174f3f5731c3dbff4fe68045f5",
+                      "size":  177364
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_corona.OZT",
+                      "sha256":  "fe31c86cdf2673ab3418605342935dbd43dfe3a0acffa2c0019c4b36e6c8baa0",
+                      "size":  1048598
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_corona_luz.OZJ",
+                      "sha256":  "7ba150fc48c66263f7d7d13cc2d45fd686c9237aadce891e1b402b462e2add0d",
+                      "size":  36154
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_dorso.OZT",
+                      "sha256":  "682e11c5e443b6d9cad3dbde6d7fcbcf0c46077443c59f6fe8b1945231b6b396",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_dorso_luz.OZJ",
+                      "sha256":  "74366451511f5516e4e01f8735b01df5741b9753d14294a1efa9bed5dc7e9bb0",
+                      "size":  172270
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_piso.OZT",
+                      "sha256":  "8e24f414a4475e9d0bab01c60021c7ba6244cd25b7f63d71199e1c0fec6f3c70",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_5_piso_luz.OZJ",
+                      "sha256":  "ec71a19f29c1a8f985e4ddc177608b555731f0ee4601864850e89a10bbb38c81",
+                      "size":  191130
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_comun.OZT",
+                      "sha256":  "0b70af4026f7d746b1ecbabacb397e2b1b4579503c9ca80f4a3d668921f2a846",
+                      "size":  2097174
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_comun_luz.OZJ",
+                      "sha256":  "5e779cbbe030da857632332f01f6dacd514b8fe5b2849649b6a239e7f2511142",
+                      "size":  20061
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_aura_serafin_fondo.OZJ",
+                      "sha256":  "cff502b2c9a32c1dffd6faed01efbca7d7b78c6b7d2a00b9479dd8aa3d5eb4e5",
+                      "size":  163538
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_bleeding.OZT",
+                      "sha256":  "e7772ec9f4f01f9050843371723d60129cd916f47e4b7499ab88a4741b365160",
+                      "size":  4194326
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_bleeding_luz.OZJ",
+                      "sha256":  "34c0300d8f0c61ae0705049ea5310a4c4acdb31dc0fcac6b5b6beeba843eb32b",
+                      "size":  37470
+                  },
+                  {
+                      "path":  "Data/Effect/hzfx_burning.OZJ",
+                      "sha256":  "3554f06f2d9d4863563492e988ac8dd7f82d941a81d903ece8692b63d3a2bc5e",
+                      "size":  78795
                   },
                   {
                       "path":  "Data/Effect/hzfx_carga_elemental.bmd",
@@ -2501,8 +3491,8 @@
                   },
                   {
                       "path":  "Data/Guia/guide.pack",
-                      "sha256":  "8ec0cff1559468ffc3139d408f44ff7b4ee34c755bfb7130db782d143c52e802",
-                      "size":  1164014
+                      "sha256":  "638a64f4480600baf70208fb2919f730777587063866b90f486b2f89719be723",
+                      "size":  1163860
                   },
                   {
                       "path":  "Data/Guia/img/arena.OZJ",
@@ -11460,6 +12450,11 @@
                       "size":  412809
                   },
                   {
+                      "path":  "Data/Item/HorizonFeather.bmd",
+                      "sha256":  "3c15e8dc0aa6fb95878be4d1b2ca8e49b637b69acbf42aa72c1594b7df310255",
+                      "size":  5526
+                  },
+                  {
                       "path":  "Data/Item/horseshoe.bmd",
                       "sha256":  "93afbfb6eb98e6ef86b109760216e07c2326ddefe48da40be58a12a407d8c667",
                       "size":  7919
@@ -14928,6 +15923,266 @@
                       "path":  "Data/Item/QuestItem3rd01.bmd",
                       "sha256":  "bacd891100cff9f3d4142d17d6e3c27b42cb4994c8267866dbd0033494a81adc",
                       "size":  8146
+                  },
+                  {
+                      "path":  "Data/Item/r5alicewing4da.ozj",
+                      "sha256":  "d830d66047011dac15deaa5f0cb1197f42366ed76f2ff2999a7333d2352c4e0d",
+                      "size":  18403
+                  },
+                  {
+                      "path":  "Data/Item/r5alicewing4db.ozt",
+                      "sha256":  "4cd509e1a2206f399f68141ff900f6d628d32991346344378d75c22b3d2617d9",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Item/r5blade.OZJ",
+                      "sha256":  "c9ee5007ea06ffd551405da26bbfb08a4acda16c897031b486772fe4f7c03628",
+                      "size":  6750
+                  },
+                  {
+                      "path":  "Data/Item/r5bladegem.OZJ",
+                      "sha256":  "76741763d6984cbaad69165d6133d81c8eb0ee90feeb4c9f1fb891a079af970e",
+                      "size":  6695
+                  },
+                  {
+                      "path":  "Data/Item/r5bladeguard.OZJ",
+                      "sha256":  "73649e50c57d777fc3a79756de6baf41c6047003249a409c2371d54909a297b3",
+                      "size":  4020
+                  },
+                  {
+                      "path":  "Data/Item/R5Bow.bmd",
+                      "sha256":  "c6d25cb41ee2744f2fd493170a37fed1072cf60391a578d1b76a004306fd90c1",
+                      "size":  112205
+                  },
+                  {
+                      "path":  "Data/Item/r5bow.OZJ",
+                      "sha256":  "af742518711187fd5f9035584913a27d48c2304a6455c6107412832438b1d79d",
+                      "size":  38685
+                  },
+                  {
+                      "path":  "Data/Item/r5bowgem_R.OZJ",
+                      "sha256":  "10abb87459cc0af683be0994dc579444c67c2e2661efa2ccba9fc0c046c59549",
+                      "size":  7329
+                  },
+                  {
+                      "path":  "Data/Item/R5Claw.bmd",
+                      "sha256":  "ccb4bb90f46a7e63d237b829d0be00b9470fa86f361f5d08b9db34f71e894dd7",
+                      "size":  92794
+                  },
+                  {
+                      "path":  "Data/Item/r5claw.OZJ",
+                      "sha256":  "bc8f8b99b4b63d46ca2ad1929affc47ab83da31784583858e41c69b1212c7aa8",
+                      "size":  39279
+                  },
+                  {
+                      "path":  "Data/Item/R5Claw_L.bmd",
+                      "sha256":  "b6d6c468b2d587f0b6942f7c206b2b575f6f36788d0ce0fe95eab113048bdc29",
+                      "size":  95398
+                  },
+                  {
+                      "path":  "Data/Item/R5Claw_R.bmd",
+                      "sha256":  "b18a002d2d0576eeede498706c456067f4e73ed519a6dc7c562d387c1760e5ae",
+                      "size":  95378
+                  },
+                  {
+                      "path":  "Data/Item/r5clawgem.OZJ",
+                      "sha256":  "456d9ab1d3c93c505847235941f0eb3679705a6fe0a88af17437094aca202502",
+                      "size":  14428
+                  },
+                  {
+                      "path":  "Data/Item/r5cristal3cha_R.ozj",
+                      "sha256":  "4d7ee01f204590776f42510684b81447ebbf263c429589d25019257d4f40c233",
+                      "size":  4083
+                  },
+                  {
+                      "path":  "Data/Item/r5darklordwing4db.ozj",
+                      "sha256":  "89cbb2b5ced7260c47a5dbe9c507f0448180c97aa88bd8f03e74563a3cf6c62f",
+                      "size":  17692
+                  },
+                  {
+                      "path":  "Data/Item/r5darklordwing4dc.ozj",
+                      "sha256":  "f85c2b4b616dd427a3618c2232d5bf2954fc9260cab886b311701df2f9d8c8ba",
+                      "size":  5237
+                  },
+                  {
+                      "path":  "Data/Item/r5darklordwing4dd.ozt",
+                      "sha256":  "fffaa0bd9f2d3f560fff2991a879af7e1d7857b0baeb3648640197f1eca33d72",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Item/r5darklordwing4de.ozt",
+                      "sha256":  "97a8f88ca0785c0aa11c6a2f3fd4d156ac2c550da4437604ab6cc3468da99cba",
+                      "size":  131094
+                  },
+                  {
+                      "path":  "Data/Item/r5darklordwing4df.ozj",
+                      "sha256":  "caaefd4e87475a82eab1a7e04899d0bc7c6e0533afc1afe3b9ff0da469f66a2b",
+                      "size":  3886
+                  },
+                  {
+                      "path":  "Data/Item/r5dknightwing4da.ozj",
+                      "sha256":  "da59d0310e310bef77e19c657972a4303da55f109f9d5672bfded0d5c43a9545",
+                      "size":  20926
+                  },
+                  {
+                      "path":  "Data/Item/r5dknightwing4db.ozt",
+                      "sha256":  "69ce0a0ff1b07b343cf187752a8dee389ed4fcfa9b5014d5af5e5611c4d07374",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Item/r5dknightwing4dc.ozj",
+                      "sha256":  "c3323273f27756ea131c734fb68da70758dd4b871c53d5139d9f5342d2bd0ade",
+                      "size":  5028
+                  },
+                  {
+                      "path":  "Data/Item/r5edge.OZJ",
+                      "sha256":  "9c828cf44b114e2c7a21ff6fdce917dd1812d2e301b2d7167a93d27c7c63dee8",
+                      "size":  1865
+                  },
+                  {
+                      "path":  "Data/Item/r5elfwing4da_R.ozj",
+                      "sha256":  "40a53e1ab9f7776b2d1dbb88841db223d76cb73fec263612608bb48170c7f812",
+                      "size":  46409
+                  },
+                  {
+                      "path":  "Data/Item/r5elfwing4db.ozj",
+                      "sha256":  "9a5cb01fe90fc9eebfad702747832dd1c3fc23aa730756f983330b400f7292d1",
+                      "size":  21370
+                  },
+                  {
+                      "path":  "Data/Item/r5elfwing4dc.ozj",
+                      "sha256":  "2c3f004e1e84b4f017013310a2b6de2adb17316dbe14bdb5715a5ca3bb36b66f",
+                      "size":  7059
+                  },
+                  {
+                      "path":  "Data/Item/r5fire15frame2_R.ozj",
+                      "sha256":  "1fc9066f3b2ecc04445a81653037d7710e610fd71f35a3824fea1f825e62508d",
+                      "size":  29026
+                  },
+                  {
+                      "path":  "Data/Item/r5GarudaFeather.ozj",
+                      "sha256":  "95c16da61abad20fb8269b2839841542fdd21d501bb04df9711e2d683013dbbe",
+                      "size":  11283
+                  },
+                  {
+                      "path":  "Data/Item/r5magicianwing4da.ozt",
+                      "sha256":  "bf79f0eff4bd0576dba9c4da3dbbc43fd1f44368a50cfdffe676ed8791ecc9f2",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Item/r5magicianwing4db.ozj",
+                      "sha256":  "4c6ca2c1530ee37bc2b09be0b4709ebe5013e58c2975dd523ad7c77992adccee",
+                      "size":  24325
+                  },
+                  {
+                      "path":  "Data/Item/R5MagicSword.bmd",
+                      "sha256":  "b96f7fcf7acb81ddbacd3ebe88394106e7baa37b6196262bafb2b9fcd3686cad",
+                      "size":  111372
+                  },
+                  {
+                      "path":  "Data/Item/r5mgladiatorwing4da.ozj",
+                      "sha256":  "910073e5c4c1ce13b0fff78c59f1f9e85f9ab06864d8b3256d36eac1231b4ab2",
+                      "size":  17446
+                  },
+                  {
+                      "path":  "Data/Item/r5mgladiatorwing4db.ozj",
+                      "sha256":  "f9061239ae4239a58225ec060e0c2aee80b40ceb1a8224ea812fbc3fad70803b",
+                      "size":  18321
+                  },
+                  {
+                      "path":  "Data/Item/r5mgladiatorwing4dc.ozj",
+                      "sha256":  "e9c668355321d05c6030cf09d264c73f693496b6a1f4a3ce970032a7ecba820f",
+                      "size":  8948
+                  },
+                  {
+                      "path":  "Data/Item/r5ragefighterwing4da.ozj",
+                      "sha256":  "24f0b32ecd908ffaa8badd539e0fd6ef933a4dda817d080e17af6593ee8fd0b8",
+                      "size":  16535
+                  },
+                  {
+                      "path":  "Data/Item/r5ragefighterwing4db.ozt",
+                      "sha256":  "731c5cfdb5f7b514e006c8832b94d7f507dbc32fc45a1c3ceeb99e2a4dc7e8d4",
+                      "size":  131094
+                  },
+                  {
+                      "path":  "Data/Item/r5ragefighterwing4dc.ozj",
+                      "sha256":  "920dd9a6bc5a459d61b2d94d1d586e37d8aeee39ffc5b1702d7e9d54e46b1e15",
+                      "size":  10079
+                  },
+                  {
+                      "path":  "Data/Item/R5Scepter.bmd",
+                      "sha256":  "bbf3896f9c9c54fd0815599e5b1e8c6f3e607d3dd78179ad9e48091d7c11a84a",
+                      "size":  367056
+                  },
+                  {
+                      "path":  "Data/Item/r5scepter.OZJ",
+                      "sha256":  "4f0d281588c0c79cbce70aed5bd4099a853360d99ca8f4fa96387817624c826c",
+                      "size":  44038
+                  },
+                  {
+                      "path":  "Data/Item/r5sceptergem.OZJ",
+                      "sha256":  "f0b0457acf3bb0ccc3584cb1a9a8a7f926977fec139aece8ba41a957935696ec",
+                      "size":  12933
+                  },
+                  {
+                      "path":  "Data/Item/R5Staff.bmd",
+                      "sha256":  "19adeea8df0c88bbbd7f1c06ed0ed83b4aa052b54769fd0e075e2bed72a90b99",
+                      "size":  251389
+                  },
+                  {
+                      "path":  "Data/Item/r5staff.OZJ",
+                      "sha256":  "f218e9b90f2eed93972edb01371ae30b7768e224810ec74bbb56e02a323cada9",
+                      "size":  46074
+                  },
+                  {
+                      "path":  "Data/Item/r5staffgem.OZJ",
+                      "sha256":  "3929755789f76a5c5d06a13c06e99b775959041222010b7b006b6e011e436447",
+                      "size":  12645
+                  },
+                  {
+                      "path":  "Data/Item/r5stafforb.OZJ",
+                      "sha256":  "5a11a8e65d72ccc268dfb22d81d0c0b33311667a9d49ed0f0cc7b1f1856956fe",
+                      "size":  3952
+                  },
+                  {
+                      "path":  "Data/Item/R5Stick.bmd",
+                      "sha256":  "faed70152171bd4b0a1cd68b9759a2bcb8d40fb10dd4557d517fb5bd0b5da1a7",
+                      "size":  89412
+                  },
+                  {
+                      "path":  "Data/Item/r5stick.OZJ",
+                      "sha256":  "441a630fe9b5f1a6b0cd7151612a1dd30b84b9e94f8a7f91d7c10957a867c15d",
+                      "size":  12874
+                  },
+                  {
+                      "path":  "Data/Item/r5stickflare.OZJ",
+                      "sha256":  "77c074e11695c3a28fcb9331998a08b1ba3be5da6d8930cbd2b733e3bb3fb1c6",
+                      "size":  2120
+                  },
+                  {
+                      "path":  "Data/Item/r5stickgem.OZJ",
+                      "sha256":  "2eb37b72526c35a48dcdcf278a7d9f309acd72fe7d6b05bb14ddf76a235a441a",
+                      "size":  2492
+                  },
+                  {
+                      "path":  "Data/Item/r5stickgold.OZJ",
+                      "sha256":  "963d689e991a8a7c04e319801295b419112d72b2e2b9d6aa36da34b364a6d6ff",
+                      "size":  2740
+                  },
+                  {
+                      "path":  "Data/Item/R5Sword.bmd",
+                      "sha256":  "515d73afd61e6e1e3e94112d0faa294a1e61fe8f8ae0ccd53acbd3068c052ee0",
+                      "size":  82812
+                  },
+                  {
+                      "path":  "Data/Item/r5sword.OZJ",
+                      "sha256":  "94f5c651a86078682183cecae1d9cd4fb95ca3b3fb65d0e3d51e0c8d0f1fb32f",
+                      "size":  14250
+                  },
+                  {
+                      "path":  "Data/Item/r5swordgem.OZJ",
+                      "sha256":  "73f7a4fb2826995207b80c280a5f85d7adc71cfb0173e94c2dd46a14cafe7f38",
+                      "size":  3624
                   },
                   {
                       "path":  "Data/Item/RabbitMyoonA.ozj",
@@ -19545,6 +20800,41 @@
                       "size":  36354
                   },
                   {
+                      "path":  "Data/Item/Wing421.bmd",
+                      "sha256":  "4bf6c98c44820026b7b26fbdfe4ff28feb7d617fdb432b4bd100132899c9e87a",
+                      "size":  90732
+                  },
+                  {
+                      "path":  "Data/Item/Wing422.bmd",
+                      "sha256":  "05f66873e13b6dc1115368ad5855327869a1d6077434c5c01a4193a8c3f623d5",
+                      "size":  453238
+                  },
+                  {
+                      "path":  "Data/Item/Wing423.bmd",
+                      "sha256":  "c99cb1bd841d5ea7484c9f6845b3b7978375cb2df2b514af3b4f9cd6e2ecf6f4",
+                      "size":  191892
+                  },
+                  {
+                      "path":  "Data/Item/Wing424.bmd",
+                      "sha256":  "c993af58565b1e847bc49af2a6d11b28049ae67f46ecd9eda6af4a2269836c8f",
+                      "size":  446697
+                  },
+                  {
+                      "path":  "Data/Item/Wing425.bmd",
+                      "sha256":  "42879c91eadb4359bfbeaa8b3448e51a7ce71e3270dd4a9504a0537b4b3898a3",
+                      "size":  230517
+                  },
+                  {
+                      "path":  "Data/Item/Wing426.bmd",
+                      "sha256":  "3e25ffe64e59c0c9ffaa38f2a21d26afe5cd0a17d3b0f350f294c5077a5def48",
+                      "size":  232254
+                  },
+                  {
+                      "path":  "Data/Item/Wing427.bmd",
+                      "sha256":  "7edf84fc1ed282e8bfc8b25cc9ce90bd5b3b896d6c68d9a9d89d0826df2cb245",
+                      "size":  261990
+                  },
+                  {
                       "path":  "Data/Item/Wing43.bmd",
                       "sha256":  "d1d3dfc400f90c8cf822f98114c749440d698deaa6ef470d4802647d34842ad6",
                       "size":  54238
@@ -19991,7 +21281,7 @@
                   },
                   {
                       "path":  "Data/Local/Eng/item_eng.bmd",
-                      "sha256":  "232da1bc5f01cd051ddf472ff64b8d873de8e9804f1f05700fa72b356c6a2883",
+                      "sha256":  "fa95b42e7e8d57faaaca43220b098b5f43b3b7fce6080dd768bec93775a59c61",
                       "size":  851972
                   },
                   {
@@ -20836,7 +22126,7 @@
                   },
                   {
                       "path":  "Data/Local/Por/item_por.bmd",
-                      "sha256":  "170d85466b7d9450a3099d55edf5fb7096d02206ba0e30af22e6324e5e8cc5f0",
+                      "sha256":  "80b564e3c853b881edb634ed90188a2288ca7e2e548d37de971b558a45cced9b",
                       "size":  851972
                   },
                   {
@@ -21656,7 +22946,7 @@
                   },
                   {
                       "path":  "Data/Local/Spn/item_spn.bmd",
-                      "sha256":  "bae78991cc525f31fc8880fa57fdcd69284c15a4f82ddd1d7be971e2274986c8",
+                      "sha256":  "fcaeab2a5450e72a2f6562b621face2f085fe469972202e197272ec4de71c3d3",
                       "size":  851972
                   },
                   {
@@ -31196,8 +32486,8 @@
                   },
                   {
                       "path":  "Data/MonsterSpots.txt",
-                      "sha256":  "2d2f8d9436708b3b69d5954f2b2b497c065bc094dec1c653a44fc8475695615a",
-                      "size":  141291
+                      "sha256":  "2c3be990044d4fcccf63b08f458ea7176b9ec490fc62fe3a296bbcb7de803942",
+                      "size":  138620
                   },
                   {
                       "path":  "Data/MonsterStyles.txt",
@@ -111165,6 +112455,106 @@
                       "size":  27514
                   },
                   {
+                      "path":  "Data/Player/ArmorR5celestial109.bmd",
+                      "sha256":  "1cc7fed9ef160d024956abef2bb0d68e2bea8c3bfece6f7f207d21a697117d69",
+                      "size":  85492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5celestial109_alice.bmd",
+                      "sha256":  "f9362bc8af041c166c0767f812a7627516892824d63374bbbe317bdc58017294",
+                      "size":  86812
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5celestial111.bmd",
+                      "sha256":  "1ea2acb1c2475eec2d4dccd87ec0353e707dc8ccf17269c823c9ab10cca1c551",
+                      "size":  75492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5celestial112.bmd",
+                      "sha256":  "c75a4021391ad503ba917d517f25719bdc7ac0e0ececbcdec0d939ccc3bf2d87",
+                      "size":  77636
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5eclipse109.bmd",
+                      "sha256":  "4f2beaf8217a11ef12f6d86cd7bb99dd57cb1c7143e156a0424fdba4d41f579e",
+                      "size":  85492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5eclipse109_alice.bmd",
+                      "sha256":  "900b646cde6dbf6d6ab8e39bcb20ffccb4587e417095b5f106cdfb7b1b5e52e5",
+                      "size":  86812
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5eclipse111.bmd",
+                      "sha256":  "a4ad8e3eb183810d1b865e943096a6257731b06fcfebd3f8d5337abffc936bd7",
+                      "size":  75492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5eclipse112.bmd",
+                      "sha256":  "13f24305128d4fa0bcafa8f44c01a527f5dedef74832e20e47364e963ae86b81",
+                      "size":  77636
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5fenix109.bmd",
+                      "sha256":  "1140746ad46c24e3a87a79aea2ee395eb02e002d16a85e6c3b861e0cb3053418",
+                      "size":  85492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5fenix109_alice.bmd",
+                      "sha256":  "c654f90654afc331cb443af10b1d343c0d00dd449462a928741dfdec9296c103",
+                      "size":  86812
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5fenix111.bmd",
+                      "sha256":  "37ac34d29024b3b6bb28b2df6e8436e8c900c34052fb8df2cd8f0a2058d0ec97",
+                      "size":  75492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5fenix112.bmd",
+                      "sha256":  "62ce88ba0c14ebe3bb3f1d1565b992a2b5d9a5636bdc0b8d48e022ea1fadff5b",
+                      "size":  77636
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5loto109.bmd",
+                      "sha256":  "1d3a4eba3c8eb3396cc2bdf04485515a5e6803d6320cc08523e254f8b101b7f3",
+                      "size":  85492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5loto109_alice.bmd",
+                      "sha256":  "f8dff7b28679a645eaaacc9db7504f4ef7c44f2f7f32c2ce8697a7b0708edbf3",
+                      "size":  86812
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5loto111.bmd",
+                      "sha256":  "0d7ed8c288162f2ea453a8699790ba22646a551c1ca26b6c5bf8098b1800ec5e",
+                      "size":  75492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5loto112.bmd",
+                      "sha256":  "22dc5ba5a0d8936314fb255ca4155e6c75e447e45763e626b6e8a37429be4629",
+                      "size":  77636
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5serafin109.bmd",
+                      "sha256":  "fe20dda58b2182c3f1e2ddf680487c5d9307e3d88ba76248455c44de1803fa48",
+                      "size":  85492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5serafin109_alice.bmd",
+                      "sha256":  "74306599968bee815c9aeef8e55cfaadcd5a61d448500e559865c0ed29cb4a27",
+                      "size":  86812
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5serafin111.bmd",
+                      "sha256":  "aab7b272cc24609b29d4c39b108b6e7f58991b7cc819426e5d51032597a3ea77",
+                      "size":  75492
+                  },
+                  {
+                      "path":  "Data/Player/ArmorR5serafin112.bmd",
+                      "sha256":  "3bfa9d749201bb2f3780769df9a43c2123a7307cc38153be46b4e059e3144020",
+                      "size":  77636
+                  },
+                  {
                       "path":  "Data/Player/basic_alice3.OZJ",
                       "sha256":  "dba9081d15883670e6bec02a8988733725c152f47430f2f96ac2c31f7f78b8c7",
                       "size":  118146
@@ -111703,6 +113093,106 @@
                       "path":  "Data/Player/BootMonk04.bmd",
                       "sha256":  "27b4e7fb787ca1e57813feab67f8a59a81b159f782c67db3a101eaa73540b1bb",
                       "size":  19696
+                  },
+                  {
+                      "path":  "Data/Player/BootR5celestial109.bmd",
+                      "sha256":  "fed3ff3344e180c3f68bb7a12804d2ef552615610ac4a184d0735f397e4d3404",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5celestial109_alice.bmd",
+                      "sha256":  "fed3ff3344e180c3f68bb7a12804d2ef552615610ac4a184d0735f397e4d3404",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5celestial111.bmd",
+                      "sha256":  "88c722d03c973a3f7c8d3e99e30bacadbcff7e4fd6ed997e8464835d5527014a",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5celestial112.bmd",
+                      "sha256":  "dc319fab9b7be8e6c336cfe16475fb3473a84d90596c21f5aa3082c96c566328",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5eclipse109.bmd",
+                      "sha256":  "6c94880b0a8443af9c2aa367a4f4b617f352bbd02b0d4b8e9e6fd1e5fa8ad23c",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5eclipse109_alice.bmd",
+                      "sha256":  "6c94880b0a8443af9c2aa367a4f4b617f352bbd02b0d4b8e9e6fd1e5fa8ad23c",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5eclipse111.bmd",
+                      "sha256":  "b2027d0fc16957bfec63267bedb324d97fcede9979db5a0668a13d58e4963d17",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5eclipse112.bmd",
+                      "sha256":  "3164dd14f71bd3f5f3fc36c02cb2450599ba2a5680700f1aa0d4b5f02df49791",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5fenix109.bmd",
+                      "sha256":  "13053cda9a9af2d85ee213e73ace1081a20ec074159b3ab51d7bb086e3b4a5db",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5fenix109_alice.bmd",
+                      "sha256":  "13053cda9a9af2d85ee213e73ace1081a20ec074159b3ab51d7bb086e3b4a5db",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5fenix111.bmd",
+                      "sha256":  "55897eded4df8b24eec0b78d565a7019fdc9604ef10b0911474222df39a5dda6",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5fenix112.bmd",
+                      "sha256":  "13fc14c6252a1b3561d6ffa6b704c90f634766cd50ebbdadfb172420e4b23955",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5loto109.bmd",
+                      "sha256":  "5f84e9aa31fc36f0b6d8ad9340487354b62078ff45f6d5450fa026be29ad17da",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5loto109_alice.bmd",
+                      "sha256":  "5f84e9aa31fc36f0b6d8ad9340487354b62078ff45f6d5450fa026be29ad17da",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5loto111.bmd",
+                      "sha256":  "d096a89e3705e3f24d2abe6d034b2f0eeea5eabd824245f61418967f8e704bd9",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5loto112.bmd",
+                      "sha256":  "d3998c169d3dc53226125e915f601928602ccf17b328220cd8141dc4e1c560c6",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5serafin109.bmd",
+                      "sha256":  "1de14c8470886d600e8ee1709db60d9e9c0d9420bc3490572cde0f1787e670bd",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5serafin109_alice.bmd",
+                      "sha256":  "1de14c8470886d600e8ee1709db60d9e9c0d9420bc3490572cde0f1787e670bd",
+                      "size":  33536
+                  },
+                  {
+                      "path":  "Data/Player/BootR5serafin111.bmd",
+                      "sha256":  "ef2642e2729abb83d90fc8487ff62c90e590939b4ccdd16db839bd97c8d5178b",
+                      "size":  36872
+                  },
+                  {
+                      "path":  "Data/Player/BootR5serafin112.bmd",
+                      "sha256":  "1b9b4124a8fa8ea9110d59ef84d5e647c41dbe8504c2546b9691ef2b9a96cde9",
+                      "size":  36872
                   },
                   {
                       "path":  "Data/Player/boots.OZJ",
@@ -112775,6 +114265,106 @@
                       "size":  20943
                   },
                   {
+                      "path":  "Data/Player/GloveR5celestial109.bmd",
+                      "sha256":  "be97711980a9acee5b681d31879ebb98f407acdca303d40c04575a7fecf5c155",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5celestial109_alice.bmd",
+                      "sha256":  "be97711980a9acee5b681d31879ebb98f407acdca303d40c04575a7fecf5c155",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5celestial111.bmd",
+                      "sha256":  "5b8bcd04bbb7482122cdb5bd051d0f3403c251ea90f7639da7925f25336b2f11",
+                      "size":  30400
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5celestial112.bmd",
+                      "sha256":  "e85a026f5e6ce59218b2fa6977753e3a761da48436b76793244ad9a4e0c29774",
+                      "size":  31472
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5eclipse109.bmd",
+                      "sha256":  "d325e6a4c6519c19a69ca5ed7ca6c52eb6c77a36fc3a9cfc044896e9b6efa74c",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5eclipse109_alice.bmd",
+                      "sha256":  "d325e6a4c6519c19a69ca5ed7ca6c52eb6c77a36fc3a9cfc044896e9b6efa74c",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5eclipse111.bmd",
+                      "sha256":  "b0ca2b215553daf54531e4efd9a3a6efa07425fd5fe56c4ad491f5eb61afe27c",
+                      "size":  30400
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5eclipse112.bmd",
+                      "sha256":  "8cfd1f5fc6411dfd5cf66f222897a44500d97dd03e171807c07b31a232928a1e",
+                      "size":  31472
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5fenix109.bmd",
+                      "sha256":  "34b53630a82ddeec1819e667b51c26227fd459e118b2e2a97008d26074d42494",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5fenix109_alice.bmd",
+                      "sha256":  "34b53630a82ddeec1819e667b51c26227fd459e118b2e2a97008d26074d42494",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5fenix111.bmd",
+                      "sha256":  "a179648ea9c7f2c4390f18bdea037a636a7f28c4ea041eca15b6b964d9aa475b",
+                      "size":  30400
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5fenix112.bmd",
+                      "sha256":  "a5c87fd3c92cf7fca9747d6d91f9a6fa1d2026d1ef16008cf9ef3e28753df654",
+                      "size":  31472
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5loto109.bmd",
+                      "sha256":  "3c67a7d0b2d0e57424cd6b2ba6851755cd3e1f2d446d9f30b5b38a9b39e8b340",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5loto109_alice.bmd",
+                      "sha256":  "3c67a7d0b2d0e57424cd6b2ba6851755cd3e1f2d446d9f30b5b38a9b39e8b340",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5loto111.bmd",
+                      "sha256":  "47269fa920c1283bda00ad9ec1a6022182fbb33d37a712f53e1c7cc8e4183a53",
+                      "size":  30400
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5loto112.bmd",
+                      "sha256":  "98e023262d50d6d7bc8a8b387ef51b39fbe448ffb9fd3b9203a26bc2d9dee256",
+                      "size":  31472
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5serafin109.bmd",
+                      "sha256":  "20324b7fc01e3b5cd5176f3744237588fc40b8e96e120e9c10c424c9ad55e4a2",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5serafin109_alice.bmd",
+                      "sha256":  "20324b7fc01e3b5cd5176f3744237588fc40b8e96e120e9c10c424c9ad55e4a2",
+                      "size":  41192
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5serafin111.bmd",
+                      "sha256":  "f6ef2a1787c6fdc4ac83ecc6cab07848511b9521d53f17e9a4c1a458114079bb",
+                      "size":  30400
+                  },
+                  {
+                      "path":  "Data/Player/GloveR5serafin112.bmd",
+                      "sha256":  "8d762ce25b6022a0ddc487be9762d191864618102e6e1411a81c7ee4aa22568a",
+                      "size":  31472
+                  },
+                  {
                       "path":  "Data/Player/gloves_02.OZJ",
                       "sha256":  "3475d7012a8ff77111d4990029dd811fcc9af6923b87bc22cb27866cb563068b",
                       "size":  12864
@@ -113718,6 +115308,106 @@
                       "path":  "Data/Player/HelmMonk04.bmd",
                       "sha256":  "31e81438c5a34b692433575e794851cb365a65ccb54dfcd37c412664995fa64c",
                       "size":  6904
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5celestial109.bmd",
+                      "sha256":  "1d17ed56ae1794ea0c580d11a1830817a54df5015cdbbe296c4e2641d0bc126d",
+                      "size":  78810
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5celestial109_alice.bmd",
+                      "sha256":  "602cc5d17b88fa2339b92a237244f804bff37c1a5965a53a66ab35ecd85b2781",
+                      "size":  72312
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5celestial111.bmd",
+                      "sha256":  "07281ba2af04c9037ae1ddf53d5566957a1ba7843e9aa5829ea2225b24490ab3",
+                      "size":  60690
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5celestial112.bmd",
+                      "sha256":  "bd866684e569753d5587c997b804784d1734d48b9a485f7d3304142029412f4d",
+                      "size":  58498
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5eclipse109.bmd",
+                      "sha256":  "3cbb84ac1a2d1798a756762ac11ce491d287aefe41dd11abb0425edbd25a0787",
+                      "size":  78810
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5eclipse109_alice.bmd",
+                      "sha256":  "ae61401c6869778c1f645bd3017b8ef415c1e8d9f28ed3128ce24afab783eec8",
+                      "size":  72312
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5eclipse111.bmd",
+                      "sha256":  "b18e0cb2ac589025bf9e46ad351a5a41ed9ad5d3cb15a6287619adee4e275f85",
+                      "size":  60690
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5eclipse112.bmd",
+                      "sha256":  "04783c6c06c367009e5d93e14084585c8a8588b8219e9752f90f5dd5cc4273e5",
+                      "size":  58498
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5fenix109.bmd",
+                      "sha256":  "6bc5d65352f1f7b73b79dde810576a795b346745687b99968fefb01dab11272a",
+                      "size":  78810
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5fenix109_alice.bmd",
+                      "sha256":  "afc1eeda5d499d1dbc149959268f0340ec72eac10f224f59b0db76f61d76636f",
+                      "size":  72312
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5fenix111.bmd",
+                      "sha256":  "2482907f485ec54cccca11f1bbd830aee1d70d18515bc022641dd73681cae589",
+                      "size":  60690
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5fenix112.bmd",
+                      "sha256":  "7fded5283c9d9e4abf7539b9f8fabd60a7e37fdada7fd470ad10a5dc368515e8",
+                      "size":  58498
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5loto109.bmd",
+                      "sha256":  "9860e71afba8610b45e98950d997b57ae2d97432d94200d6720c872774f2174e",
+                      "size":  78810
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5loto109_alice.bmd",
+                      "sha256":  "947afeb837a381d161a9697ba1c1bac85dee7a590be1c814c02f58fd938fe404",
+                      "size":  72312
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5loto111.bmd",
+                      "sha256":  "a6ebb8b60f63da254f6388055c64a96b299dae0d0501f2c93a6b25c7162b5b9c",
+                      "size":  60690
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5loto112.bmd",
+                      "sha256":  "3a0f48cd3ee6615ee335d926932e69fcf1ff743f1ed2ee009bc696ea05536c8f",
+                      "size":  58498
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5serafin109.bmd",
+                      "sha256":  "783b9f6f4f897a103f0adea68e2e08cf8b98360eafd955c2696b4b5702814e94",
+                      "size":  78810
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5serafin109_alice.bmd",
+                      "sha256":  "2669c61cb2bb3b31ab01a1b88afbb1f72281e0b1fe14e5259c65652eabb65133",
+                      "size":  72312
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5serafin111.bmd",
+                      "sha256":  "112b774baaf75f8f14f9016ea29e9d8d9bf9a0994bbc1afe7ea12fb6455e34c8",
+                      "size":  60690
+                  },
+                  {
+                      "path":  "Data/Player/HelmR5serafin112.bmd",
+                      "sha256":  "9101cbe3556a50a4f155e4bd0839a85f3807fee9cbfe30fcab82d688c51d9f5a",
+                      "size":  58498
                   },
                   {
                       "path":  "Data/Player/Helper01.bmd",
@@ -116415,6 +118105,106 @@
                       "size":  13670
                   },
                   {
+                      "path":  "Data/Player/PantR5celestial109.bmd",
+                      "sha256":  "bb61746e1d518d65a1d15d34d9218a053d72b42a91e2e5a90e6a538d7383d558",
+                      "size":  27244
+                  },
+                  {
+                      "path":  "Data/Player/PantR5celestial109_alice.bmd",
+                      "sha256":  "79b275460cb7d11ae2868a760e269ce30f644545d24ed03636e7993a75aa0ea0",
+                      "size":  24452
+                  },
+                  {
+                      "path":  "Data/Player/PantR5celestial111.bmd",
+                      "sha256":  "a7d3ee4a3beedbfb8ff4c3f9303f281a1d2da6eb17373641aa0a3a08b19eb4f3",
+                      "size":  51584
+                  },
+                  {
+                      "path":  "Data/Player/PantR5celestial112.bmd",
+                      "sha256":  "3633bbb61e3b75a7c0cedaf5476e23c807e7f8346b26a8626a115efc8bceae48",
+                      "size":  115970
+                  },
+                  {
+                      "path":  "Data/Player/PantR5eclipse109.bmd",
+                      "sha256":  "706237f93ebfc015b1b6242c17c5a442d9b90bf00ea9088d27428f2471c6df11",
+                      "size":  27244
+                  },
+                  {
+                      "path":  "Data/Player/PantR5eclipse109_alice.bmd",
+                      "sha256":  "a09753f1759d40b984c9d97c36d6c55385b93b23dbebdb87227e6c206faf8058",
+                      "size":  24452
+                  },
+                  {
+                      "path":  "Data/Player/PantR5eclipse111.bmd",
+                      "sha256":  "9288b84eaaf0aca13e09608188b33ea2f4faecce4543df56956adf9eeb89d822",
+                      "size":  51584
+                  },
+                  {
+                      "path":  "Data/Player/PantR5eclipse112.bmd",
+                      "sha256":  "26c9501d7c9d7e12d58f1c1540566ac70dfc5721aeab2906ee19e508bb220f66",
+                      "size":  115970
+                  },
+                  {
+                      "path":  "Data/Player/PantR5fenix109.bmd",
+                      "sha256":  "676e92e5f8583129f824106f504ccc8efe3d5d8f54a9a0392c306ff442d72149",
+                      "size":  27244
+                  },
+                  {
+                      "path":  "Data/Player/PantR5fenix109_alice.bmd",
+                      "sha256":  "1481291b759eeade18d15855f44308387c17a43e2ee9f5356231f58f9d59bc0e",
+                      "size":  24452
+                  },
+                  {
+                      "path":  "Data/Player/PantR5fenix111.bmd",
+                      "sha256":  "0559aed06bfe6a8399d3af79be234c22e40577d3ee9d0f0224bafe8733fb1bec",
+                      "size":  51584
+                  },
+                  {
+                      "path":  "Data/Player/PantR5fenix112.bmd",
+                      "sha256":  "1c0070c09970867355b40cbfec56f51ac5eed80c6c94a45678d68cd1b01b2dfd",
+                      "size":  115970
+                  },
+                  {
+                      "path":  "Data/Player/PantR5loto109.bmd",
+                      "sha256":  "c8fe0066c7ce322958678ac21abc9139fad18f5da146eba6905f56b47437b4aa",
+                      "size":  27244
+                  },
+                  {
+                      "path":  "Data/Player/PantR5loto109_alice.bmd",
+                      "sha256":  "998ece93f7d0d004456c8f9795b0ee8b5e2348449adad22202331d7689ee4535",
+                      "size":  24452
+                  },
+                  {
+                      "path":  "Data/Player/PantR5loto111.bmd",
+                      "sha256":  "a9679a45deca7b2b363c5d3d3cfe772dc302ebf1023475b339841c872c8f13d7",
+                      "size":  51584
+                  },
+                  {
+                      "path":  "Data/Player/PantR5loto112.bmd",
+                      "sha256":  "6c1b6aa75b87edc8e1808ab8e8d8f5b2df6f8e6c191e002980730fe2010a8932",
+                      "size":  115970
+                  },
+                  {
+                      "path":  "Data/Player/PantR5serafin109.bmd",
+                      "sha256":  "4e0e4af237354ba9575392f5c62abaf786aea75426d51c3f131f7e793b1da4b9",
+                      "size":  27244
+                  },
+                  {
+                      "path":  "Data/Player/PantR5serafin109_alice.bmd",
+                      "sha256":  "2f8a42e0fb86992ea2545b03c8b4599099e8fea3e27e58aab79c3e19cbbca189",
+                      "size":  24452
+                  },
+                  {
+                      "path":  "Data/Player/PantR5serafin111.bmd",
+                      "sha256":  "9ccb692f2829b522b6eac76e5821410ab12cf36333023f6ecc25707ecc567f47",
+                      "size":  51584
+                  },
+                  {
+                      "path":  "Data/Player/PantR5serafin112.bmd",
+                      "sha256":  "4435207f1c6d69956b3da217529b83db189915214953f77465cebe6015fff83d",
+                      "size":  115970
+                  },
+                  {
                       "path":  "Data/Player/pants.OZJ",
                       "sha256":  "ede5c1aa8d91a5c868572770d3c4cb2e3a76eaec26691e6c842217d492eb81e8",
                       "size":  34445
@@ -116553,6 +118343,506 @@
                       "path":  "Data/Player/playertest.bmd",
                       "sha256":  "2c60aaa9b89025f7f45dd3890c506457df2f776f71f8b6755bb16772cc4859e5",
                       "size":  2882850
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Armor.OZJ",
+                      "sha256":  "47fcc1027a744c99c3906797ee29462f3ab5eee60ea4ddd9d6d267193c14824f",
+                      "size":  36996
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Armor2.OZJ",
+                      "sha256":  "0059e3c2ec60ebc4b4aece379e4336d82dde17e6efe47feac4a6fc5ca60c858f",
+                      "size":  28959
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Boot.OZJ",
+                      "sha256":  "98ce02f50a010f50b206ca91faa2e282c858d4404b6b5737d378d68c9a29b3b4",
+                      "size":  33029
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Glove.OZJ",
+                      "sha256":  "59aa1fd0cbb56b1b60b5f9540fa8df6fe2610d5333379cf0e5d4cd87ae9b93f5",
+                      "size":  31305
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Helm.OZJ",
+                      "sha256":  "594a1a227a160c3ee89d9435e84e90ec6933692e9bca75427515e557146a88a1",
+                      "size":  20827
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial1111Pant.OZJ",
+                      "sha256":  "bdc5d437d93672579ff92f4c111af5b356bbe26fa45c736905baec4037d4f955",
+                      "size":  31779
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial2112Armor.OZJ",
+                      "sha256":  "4b9f7f422c81c81694106187a967287f193fbf139cc2c5964ec224862a09a622",
+                      "size":  38477
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial2112Cloak.OZT",
+                      "sha256":  "a5d1d07686f270b9ab34c183e8bab28a43c16481ad8bff9751fdf5efe38e1d90",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial2112Glove.OZJ",
+                      "sha256":  "ebee63687c23513a35388c188db4d0e134f735fef7b5362b89549035db18cfa0",
+                      "size":  28875
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial2112Helm.OZJ",
+                      "sha256":  "003a305ac68b28f42b1370964012c87f7913aecbd3ad617b285ff0cf2fce444a",
+                      "size":  30894
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial2112Pant.OZJ",
+                      "sha256":  "b637c8155211fa53fd83ef7816ea3abac46fc81d69c3cba6325a11810b0c5697",
+                      "size":  30228
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial3109Armor.OZJ",
+                      "sha256":  "de43538a7b465868b556aff77e26a78587d06546d957558d2ce06ef50fc00c53",
+                      "size":  36203
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial3109Boot.OZJ",
+                      "sha256":  "9c2ff0301723b0fe7663658a1385df5dc01cada02acf23e1288d3ca0344de31a",
+                      "size":  26134
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial3109Glove.OZJ",
+                      "sha256":  "31c06231a87b946897f7338022d18c9c385ff80904cc880d9db73404ceb4f261",
+                      "size":  19329
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial3109Helm.OZJ",
+                      "sha256":  "8337f575c3e3c4e0054a62e2b811c258661a8d5b73a9bfbafd250c0326ff2b7f",
+                      "size":  22796
+                  },
+                  {
+                      "path":  "Data/Player/r5celestial3109Pantelf.OZJ",
+                      "sha256":  "d55fa047c59dad4ce96dffbcd83606e8ed9f76b22165cc0d30d7ed1f759ba88f",
+                      "size":  30652
+                  },
+                  {
+                      "path":  "Data/Player/r5celestialFlare.OZJ",
+                      "sha256":  "ac0bc1a0a3e95552656fa25e2fa827674c53ce5ae85dbe538e0d094acb3c80aa",
+                      "size":  1545
+                  },
+                  {
+                      "path":  "Data/Player/r5celestialFlare2.OZJ",
+                      "sha256":  "d160efae090d45159c7df2c208745be6df4685bd9c4ac98e3ccfe0df83f1a1cf",
+                      "size":  1537
+                  },
+                  {
+                      "path":  "Data/Player/r5celestialGem.OZT",
+                      "sha256":  "b44628ec5103bfc2fa136934ceebb40afa40c29967eba25eb8e4bb71ceac4fcf",
+                      "size":  16406
+                  },
+                  {
+                      "path":  "Data/Player/r5celestialGem2.OZJ",
+                      "sha256":  "2a7fbf4b9af048a8ad817b67129184355cdbd8db913d48d9714c1de5848949a8",
+                      "size":  1283
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Armor.OZJ",
+                      "sha256":  "0071f35f5ebf301664efd2805e01be2294a9c5ed74704e773947dab51fa43ce2",
+                      "size":  34431
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Armor2.OZJ",
+                      "sha256":  "a2e7aff777d91924f2545de605e3d8d6267b2eb2fbab70b2d8572d40807af99b",
+                      "size":  29038
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Boot.OZJ",
+                      "sha256":  "8924be947125a622ed174dbe3ef611971ab63bb9104ef4073c935d0548fc85a1",
+                      "size":  28570
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Glove.OZJ",
+                      "sha256":  "ca308a6f35e0232e701b216f3255f0e3b3881eff6dce115da6b8d1a59d66a24c",
+                      "size":  29324
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Helm.OZJ",
+                      "sha256":  "3a49c2968d8bdc037f5b2022f03ae36c6100d2eaa34cf9ae7eeac9a8b4ff508a",
+                      "size":  20692
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse1111Pant.OZJ",
+                      "sha256":  "2799aec7030ca03d368871876b2dfb38687e6aaaf4192adf0b24df48b51cf699",
+                      "size":  31671
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse2112Armor.OZJ",
+                      "sha256":  "4936ac572e0d76345217ffd1c988400b129f71c5eb473177c8fed0ea9024fdf7",
+                      "size":  36867
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse2112Cloak.OZT",
+                      "sha256":  "6dc3cdd1ddf7ece568d90df69162bbae4e1b2cbbf86a74d14c6b8409ad31e23c",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse2112Glove.OZJ",
+                      "sha256":  "4733248887159b8227b9eb91ded63e6fd4a98e45061c7fe153203e30a4e58d84",
+                      "size":  27581
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse2112Helm.OZJ",
+                      "sha256":  "7fa7d505d513ae1217b1808617bad768ff25c6f4898f377e2d10bcd562d43ced",
+                      "size":  29895
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse2112Pant.OZJ",
+                      "sha256":  "5b2f51605807cee4333de8d1d3b7aa7aeacc966cf1e2030f576d63bc73d8e224",
+                      "size":  31269
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse3109Armor.OZJ",
+                      "sha256":  "c0e3e3aa091e0b6cb1aeb9a56be7b969ee0cbf70667bed7ac2cfb9e7ac0bb491",
+                      "size":  33990
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse3109Boot.OZJ",
+                      "sha256":  "d56378b4f674f8b84a7e5c79c7d504fd44905bfe8e9a9f598a088f8af321f1f8",
+                      "size":  27855
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse3109Glove.OZJ",
+                      "sha256":  "d46e5728dd0b1dcc4aea10fb1ec0017e48417b22e8465b39479fee12a7092d15",
+                      "size":  20511
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse3109Helm.OZJ",
+                      "sha256":  "54a75e48eb14c9f6cf1e1f02ca55c9431409bf28439e87d3b06050a4f558b20d",
+                      "size":  23972
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipse3109Pantelf.OZJ",
+                      "sha256":  "f507393862731da437d9f1d45043aeed7fa02833c206e5fae211b95182f23095",
+                      "size":  28098
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipseFlare.OZJ",
+                      "sha256":  "fa36cfe5873a2c6e9bcd1e35021f153e9d54fbcee8a80ebb9bab39db3ab2a28b",
+                      "size":  1758
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipseFlare2.OZJ",
+                      "sha256":  "db50e570c035ca620080967cb838a84c6a75411673cece75717c1252bffa9ba6",
+                      "size":  1745
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipseGem.OZT",
+                      "sha256":  "c33c894a0f1d69a7a4fdff8cc3816933981f9b5cac5fd4a32f0c061273ddbd1b",
+                      "size":  16406
+                  },
+                  {
+                      "path":  "Data/Player/r5eclipseGem2.OZJ",
+                      "sha256":  "67c4752399b3cb99027a41936b9a5a844ea8a890123c4387567c8d8087afa86b",
+                      "size":  1495
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Armor.OZJ",
+                      "sha256":  "4a99e4ddfc7dcb6c760e6df252fea35025b040dfda2757ebb51fd01faa85f185",
+                      "size":  44233
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Armor2.OZJ",
+                      "sha256":  "78a066e41796908caae80495991f61f4af32414746ffb084f9ff88b4d63a9a84",
+                      "size":  35655
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Boot.OZJ",
+                      "sha256":  "56515e1499af01786ef8d1a37d12eb25617e5ce661b50996366add0f6c416667",
+                      "size":  40104
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Glove.OZJ",
+                      "sha256":  "19486d43c8d971f28ec6800bef533a6253d5c64e4e8d8168c62007ec0c96c759",
+                      "size":  35880
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Helm.OZJ",
+                      "sha256":  "f46fe316c19e30c12a9380b4a4115b32f8cd3aeda6e019027be5afb3af025f78",
+                      "size":  25456
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix1111Pant.OZJ",
+                      "sha256":  "b698a4b587773e87309a554426100ac1a2d8d55998e5b824a9924d9389282567",
+                      "size":  36972
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix2112Armor.OZJ",
+                      "sha256":  "973a30e568732a9c7da1156f2e49627f6e1daae3229058a985405ade2c19cd8d",
+                      "size":  48625
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix2112Cloak.OZT",
+                      "sha256":  "3499338d623866e0ae9cb3e5653b1608d8a528a39cc5f0bc2f3016f17f01ed37",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix2112Glove.OZJ",
+                      "sha256":  "87a7f501711dd23c9628e558e781a2638f1d2adcc2b9a322dffa86a4cc1d2749",
+                      "size":  37262
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix2112Helm.OZJ",
+                      "sha256":  "48af42f49801e7491844b5e164699162932f96145c67663cfad4cd7ad66bdff9",
+                      "size":  39591
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix2112Pant.OZJ",
+                      "sha256":  "9f1aca376f6b02c079541bfd8c7d54270074fa892bb86d488e0bec0d248666f3",
+                      "size":  38880
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix3109Armor.OZJ",
+                      "sha256":  "59d2001d3806cc71941d1a0cd6def261ec9c72aa173b5521709d8a1fd2876cd8",
+                      "size":  42473
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix3109Boot.OZJ",
+                      "sha256":  "a6db6dc3319db4b11a64baa9ccd6d9671eb8b160ea92d4d73a63bc7479fcd02b",
+                      "size":  34056
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix3109Glove.OZJ",
+                      "sha256":  "7e94654cb8ff12c4c124a094843cf370d4ea04affd88f3c14df4ac4db3bf5568",
+                      "size":  26723
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix3109Helm.OZJ",
+                      "sha256":  "524e0c9281436ff4368a3f1b4e6fc6701ca70afdd74898e15e8cd89eb9766514",
+                      "size":  29631
+                  },
+                  {
+                      "path":  "Data/Player/r5fenix3109Pantelf.OZJ",
+                      "sha256":  "1cff4730d62f41be4f8d086db35e29cfd059594bd76783dba7302a99d818639d",
+                      "size":  36223
+                  },
+                  {
+                      "path":  "Data/Player/r5fenixFlare.OZJ",
+                      "sha256":  "4066fb72c0fcf0b5982f8114f5995caa854e147f655529ed7d9eb1daef093aea",
+                      "size":  1674
+                  },
+                  {
+                      "path":  "Data/Player/r5fenixFlare2.OZJ",
+                      "sha256":  "e450b6e08597ea223770173a861bf72c6d7f4dbc73b7cfc91d5984233e3e63d8",
+                      "size":  1665
+                  },
+                  {
+                      "path":  "Data/Player/r5fenixGem.OZT",
+                      "sha256":  "150d13248bd3f0b6301335fa27270ba7617b91b7dc777fb05143dffd67e49b6f",
+                      "size":  16406
+                  },
+                  {
+                      "path":  "Data/Player/r5fenixGem2.OZJ",
+                      "sha256":  "0df1400b563ddb363fe4060c59bf4f77652416c005bc9391ab36f867348e1242",
+                      "size":  1451
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Armor.OZJ",
+                      "sha256":  "f7ab0acd65f2176baa47e45124281919f414a12dcf3c707f1b7f6c70065183ff",
+                      "size":  33652
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Armor2.OZJ",
+                      "sha256":  "1dabc7b5b037056bc065833f561fdcac9c3c79b8a95376ecea63c31749cb364f",
+                      "size":  23593
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Boot.OZJ",
+                      "sha256":  "8ea73018bc7bbacdba42c0f996e47d8e7a002d367a07feb46dc892397d65301c",
+                      "size":  30802
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Glove.OZJ",
+                      "sha256":  "d3f27782b595f72dd4a114399643d454cb266d57e25b43d401fb5d2f13e3607f",
+                      "size":  26913
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Helm.OZJ",
+                      "sha256":  "878eb870fe773453b67726f9c3ed53bf12e93f6e954c14f564b7232e36c56464",
+                      "size":  16129
+                  },
+                  {
+                      "path":  "Data/Player/r5loto1111Pant.OZJ",
+                      "sha256":  "235479d8eafcb93cb6b5b2d35040500c592743a8a04cb7908b3dae492393d399",
+                      "size":  28304
+                  },
+                  {
+                      "path":  "Data/Player/r5loto2112Armor.OZJ",
+                      "sha256":  "0af31c2c2ccdce7a717290a35d936fb6bb11ef6278761d671811517629932465",
+                      "size":  34134
+                  },
+                  {
+                      "path":  "Data/Player/r5loto2112Cloak.OZT",
+                      "sha256":  "59d0d8664c1964bb3b45d989e1ffb05cde2ea60ca9a0dc401e2ef60a164ec8bf",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Player/r5loto2112Glove.OZJ",
+                      "sha256":  "4a2a07e7a6813bcca42a6071c8f268f906260305dc66c5f33d75cd7cb901aedf",
+                      "size":  24979
+                  },
+                  {
+                      "path":  "Data/Player/r5loto2112Helm.OZJ",
+                      "sha256":  "e84f8a058406ecbcf5d1661182216f7f8c2a3f04dd49b2fdf2c9f05ebcbcf2d1",
+                      "size":  25070
+                  },
+                  {
+                      "path":  "Data/Player/r5loto2112Pant.OZJ",
+                      "sha256":  "8c2a3bbc18616ac627505c6724699477467934d94641c364ec8d1e0016b06a82",
+                      "size":  26225
+                  },
+                  {
+                      "path":  "Data/Player/r5loto3109Armor.OZJ",
+                      "sha256":  "2aababc3657427b1e8112a987dbf4bece5465f35d4a2d1221a8d831d889066d7",
+                      "size":  31155
+                  },
+                  {
+                      "path":  "Data/Player/r5loto3109Boot.OZJ",
+                      "sha256":  "bf9abb1ecb504fad2ad610c875feac6e79d6b938ea62e76d12e618ed01e09cbd",
+                      "size":  22946
+                  },
+                  {
+                      "path":  "Data/Player/r5loto3109Glove.OZJ",
+                      "sha256":  "68c543323f2b19d4b76dc4d40de3385aa3f5901dd32c43b7483cd0b99210aa11",
+                      "size":  18806
+                  },
+                  {
+                      "path":  "Data/Player/r5loto3109Helm.OZJ",
+                      "sha256":  "4e35dc6917b6fb8d3050340cf1f5f70d88ab9e9dc42a9546a3f8280b8c67dd58",
+                      "size":  20697
+                  },
+                  {
+                      "path":  "Data/Player/r5loto3109Pantelf.OZJ",
+                      "sha256":  "3e2370b658400dd0b87fdb9fa83049232655e32ac367cc0b86ff20aaf62a35ec",
+                      "size":  26810
+                  },
+                  {
+                      "path":  "Data/Player/r5lotoFlare.OZJ",
+                      "sha256":  "272466e8cb51e3f65c369ca3f3e63f469350be08de010d184fe3aa5bbb29c44d",
+                      "size":  1570
+                  },
+                  {
+                      "path":  "Data/Player/r5lotoFlare2.OZJ",
+                      "sha256":  "ba53b6a63893606fc67439fe33fbe70fe84a170bf14302ee44f84e82225cbe64",
+                      "size":  1566
+                  },
+                  {
+                      "path":  "Data/Player/r5lotoGem.OZT",
+                      "sha256":  "69fe80a358be6abc7aec77d13015b6bc13f19c6520a70bb2b4a021c96d328d5a",
+                      "size":  16406
+                  },
+                  {
+                      "path":  "Data/Player/r5lotoGem2.OZJ",
+                      "sha256":  "2a554261048f04b5c613f5ff2cc0fdf73dd6f121b0d44e4eba8c8a504bcd12e7",
+                      "size":  1316
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Armor.OZJ",
+                      "sha256":  "b8e80c04d20906c3902616a5f0c3fd351d1740667f4ee9dd6958ef53ae169c07",
+                      "size":  35394
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Armor2.OZJ",
+                      "sha256":  "152c5cbddc25160d065ddf50e07637da985e20d8f8f072f58624d0a1d072d862",
+                      "size":  27182
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Boot.OZJ",
+                      "sha256":  "bb210758838e33846827af7691d38bb6126352fce641586573c1572efce5801f",
+                      "size":  31519
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Glove.OZJ",
+                      "sha256":  "ed8aa8115d99012fefa88cfe2006aacec8ecf9f66b74a3205513ddf722cbd551",
+                      "size":  30336
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Helm.OZJ",
+                      "sha256":  "1ea2fd194ca2353a8cebd28cf6b4ad4ec305cf2e371f9c97b285c71a17b4d75c",
+                      "size":  19059
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin1111Pant.OZJ",
+                      "sha256":  "f7016d6ab5a71398af7c9a36c2029a9afc0a4edb7e62c46204ea825060b33c36",
+                      "size":  30548
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin2112Armor.OZJ",
+                      "sha256":  "1b896dd25e851f3257100f60a7e8f68313d9033bd4f20587fd67fc28ffa44482",
+                      "size":  36690
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin2112Cloak.OZT",
+                      "sha256":  "e69c629d0689c6a4b38c00512e26af3b60eae01100dcf3a0ab27ba9a655d094f",
+                      "size":  262166
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin2112Glove.OZJ",
+                      "sha256":  "321db3b8e018679b950da600b68b36c56505367839b191e2119c19a824c391bc",
+                      "size":  29843
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin2112Helm.OZJ",
+                      "sha256":  "1391b5680464624b749938e02e8b5a86d8b41633d224d9223a0abb937453e68d",
+                      "size":  27986
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin2112Pant.OZJ",
+                      "sha256":  "4efb719c1a6afc481b4361873865c1a0c74117b6ba34e621922e5768fd6af42a",
+                      "size":  32772
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin3109Armor.OZJ",
+                      "sha256":  "c94d73210510b9d7d92bfdc8859e4247ac5d83b0a7165a949e32697c6e9f7c5e",
+                      "size":  34811
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin3109Boot.OZJ",
+                      "sha256":  "1d844a6610142b2511ed09ace4e9f3b7493f1a301c3cb5882885aeed3f411a42",
+                      "size":  27505
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin3109Glove.OZJ",
+                      "sha256":  "4a97723bf9d1e1369eca8f99d9b412b98425821cf6a34dea0a402b6209b7e8df",
+                      "size":  19012
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin3109Helm.OZJ",
+                      "sha256":  "6334c8d7bab34f3d05d9e037c20dd1df6fa071dfaad612839594570675c2788c",
+                      "size":  21403
+                  },
+                  {
+                      "path":  "Data/Player/r5serafin3109Pantelf.OZJ",
+                      "sha256":  "16b7378877333961b557d48cc0d57a063c25e11e19f117823bd8cd9bd27f86e1",
+                      "size":  28303
+                  },
+                  {
+                      "path":  "Data/Player/r5serafinFlare.OZJ",
+                      "sha256":  "ca81f53ee4917854c85a6d08d92f3aa31ef7bb5bb13ff8393f1a1ae001891c7d",
+                      "size":  1623
+                  },
+                  {
+                      "path":  "Data/Player/r5serafinFlare2.OZJ",
+                      "sha256":  "cb5ab15102fcb4c38cfa8a659f0f26e48a829daf8a9b0b54efe6741c47d3421c",
+                      "size":  1628
+                  },
+                  {
+                      "path":  "Data/Player/r5serafinGem.OZT",
+                      "sha256":  "48a9408663fcd7ecb083d7760acc218bd0af3d3c1c5150ac0442026a4677db5f",
+                      "size":  16406
+                  },
+                  {
+                      "path":  "Data/Player/r5serafinGem2.OZJ",
+                      "sha256":  "774160a4605e3df99caea21c4fda7bd105c8717bc265938f5a6a6e607e1c81ce",
+                      "size":  1326
                   },
                   {
                       "path":  "Data/Player/RFighter_Hair.OZT",
@@ -150741,7 +153031,7 @@
                   },
                   {
                       "path":  "Data/World84/mini_map.OZT",
-                      "sha256":  "93c81e6dfcef6f6f54e1b6b49650a037ffff0b6e2876aafd66acd92399264fc6",
+                      "sha256":  "36c0b7cdf63f4a9659809c2704560a3f5e6636d970adf3e13dab9e7f3c2dd086",
                       "size":  4194352
                   },
                   {
@@ -150846,7 +153136,7 @@
                   },
                   {
                       "path":  "Data/World85/mini_map.OZT",
-                      "sha256":  "e99e51fdb652ec52940bbc5594c3041145579994d474b49efda42c1dc1202e86",
+                      "sha256":  "cfccd6eaeff07bab363684a09d9c71ea9dbf60e7a5dde14c7d1ccd8e575fd825",
                       "size":  4194352
                   },
                   {
@@ -150951,7 +153241,7 @@
                   },
                   {
                       "path":  "Data/World86/mini_map.OZT",
-                      "sha256":  "3fcb0954c5b9f93ab1c9b377a434db81778271b8583ab95911b74693f05ad7ae",
+                      "sha256":  "43d320526b0908b086d477e4bf45d7d69be43eba79869190deb70e557ac90e7e",
                       "size":  4194352
                   },
                   {
@@ -151991,7 +154281,7 @@
                   },
                   {
                       "path":  "Data/World96/mini_map.OZT",
-                      "sha256":  "f3b736cdf2e1d3193252c7d646d58902cb66a976e380f4b5a3d8e4d14c118d95",
+                      "sha256":  "d14f5267a54fd7f5b33a79e50bb7815447b1bca03ac8839e5420689dbbd3a6d8",
                       "size":  4194352
                   },
                   {
@@ -154966,13 +157256,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "ae474f53fa75d353d2bd837a3f0edf7c6c48c2083e7fe76a0ba7931eed14765a",
+                      "sha256":  "aff1eb6dd65d2c48779fcac5fa1c6744fe2bf6f5d6687406eefef19b57099cfc",
                       "size":  4214248
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "0d55e471e12e29f77df7e856a80b8b51d8d47e8c98c33f035fba58009e647d52",
-                      "size":  19293672
+                      "sha256":  "c4f795e1e534aa337b69655479c3ac3e538351c4a79bd22efc89141f5a1c05c6",
+                      "size":  19590120
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -155126,18 +157416,18 @@
                   },
                   {
                       "path":  "shaders/rigid_textured.vert.dxil",
-                      "sha256":  "3fc082111f49f162b6938887274a837abac79921d8a1b8030e4a9c0c0e4edcd0",
-                      "size":  11124
+                      "sha256":  "e22db0ca01c36d29834749dbd99abff0252ad115491bda006297a87f064fface",
+                      "size":  11704
                   },
                   {
                       "path":  "shaders/rigid_textured.vert.msl",
-                      "sha256":  "6d7f7da789bde110a44eea799285da3c3a17b584c70e047c492a04b60efb135e",
-                      "size":  10830
+                      "sha256":  "1d663d34433f3e32f40a5ef3a40897baf50fbf223c105097d5d10103bbfb81b8",
+                      "size":  10815
                   },
                   {
                       "path":  "shaders/rigid_textured.vert.spv",
-                      "sha256":  "bff1cf80f59925c95eecede53e5fd221a987cea81fd41fb1d4110e0dc7731197",
-                      "size":  17352
+                      "sha256":  "19ea27eca6d1f4f6ede41b3399a84783d30fa53b51a17a972cee04ec518c6cf7",
+                      "size":  18972
                   },
                   {
                       "path":  "shaders/shadow_volume.vert.dxil",
@@ -158202,6 +160492,101 @@
                                            "path":  "Data/Item/punja.ozj",
                                            "sha256":  "a67880df695fb50c8edda762220d848c851cc97ac7888a3bc95e8f64ade6a893",
                                            "size":  8526
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5blade.OZJ",
+                                           "sha256":  "0dc1ed7a1266e209a7636b9f3a1c5604ba544f4cbc9ab9741d5a649036ee78bf",
+                                           "size":  59366
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5bladegem.OZJ",
+                                           "sha256":  "1570ea7e2e28579224e8f7b205fbf7165aa1ad8653811b58629b24c7c9cccd1d",
+                                           "size":  45313
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5bladeguard.OZJ",
+                                           "sha256":  "edf25f498b8f691769180c82e9d7b44673d1a8f1ebcb4da06492e04c6af56763",
+                                           "size":  27395
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5bow.OZJ",
+                                           "sha256":  "65f9c096e43547e36f2e2983a8da7778055b7a1c57dcfb6000261afa8c3fdd12",
+                                           "size":  113467
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5bowgem_R.OZJ",
+                                           "sha256":  "86385fea2a6bccc1fe27d61dabf57b8f22b85a029f0d3014efc1c00a8ac90b4b",
+                                           "size":  48431
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5claw.OZJ",
+                                           "sha256":  "79fb733ecf629efe6cf98f2ad3e4fce7e034b0eaa4bcf7738064635053af83a9",
+                                           "size":  114071
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5clawgem.OZJ",
+                                           "sha256":  "b2181461ca39cfa1c9f8546ce57b17bba73a756a6db5feaacee82829a8c62c88",
+                                           "size":  37246
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5edge.OZJ",
+                                           "sha256":  "9be37fda97e87951aed84caeb8d946121c79be1515b59783db1477ec857d8aa8",
+                                           "size":  8603
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5scepter.OZJ",
+                                           "sha256":  "3d0c00ccbe9d8d526889115e26d22d5d07bdcaa0e6cb8156a6d94bc4f3feb2ba",
+                                           "size":  129601
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5sceptergem.OZJ",
+                                           "sha256":  "05c11d543174b038dcd00e4f7b24e1e7b291ff6a6fc3ea280cf305f546b46196",
+                                           "size":  89358
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5staff.OZJ",
+                                           "sha256":  "da63bd763bd6b53644d25bcbbb1367a5576d25827648fc84a9d49418c185c264",
+                                           "size":  134147
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5staffgem.OZJ",
+                                           "sha256":  "213b8bb9cebb681a19450792f5874220f8e00dca87713664a1d5f33344c8e0f8",
+                                           "size":  94870
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5stafforb.OZJ",
+                                           "sha256":  "5328adfbb23ee9a45019ea28762da0f55153c8b1639a7f2b2a31142f98c0918c",
+                                           "size":  22683
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5stick.OZJ",
+                                           "sha256":  "559929705353620f1a402e3216fc0d71418aaaa0d93021857cae0530f4cdfb2a",
+                                           "size":  113664
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5stickflare.OZJ",
+                                           "sha256":  "c18e92528a79de0a72eb086fee5131b5ada3224b2cdb81af21d3919defc17391",
+                                           "size":  10833
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5stickgem.OZJ",
+                                           "sha256":  "1ca62fece013f1855921b133d9c374ebfa099dc41a7dbfa07292d1c3f995708f",
+                                           "size":  15086
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5stickgold.OZJ",
+                                           "sha256":  "329e75d5d8a7c0d9ddbb12c5fbd2801618644256f3832e811b2a459e8f21193d",
+                                           "size":  16773
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5sword.OZJ",
+                                           "sha256":  "b6c45204bf0940f4976121f66f2cbf1182d6df09b8cff68ac5225892a1a05755",
+                                           "size":  126488
+                                       },
+                                       {
+                                           "path":  "Data/Item/r5swordgem.OZJ",
+                                           "sha256":  "256a0ff6458ab0e2e24f45a384ef6b2e0301b9b5664f1febd5e74cf6991e6829",
+                                           "size":  22393
                                        },
                                        {
                                            "path":  "Data/Item/ragefighterwing4da.ozj",
@@ -164464,6 +166849,406 @@
                                            "size":  262166
                                        },
                                        {
+                                           "path":  "Data/Player/r5celestial1111Armor.OZJ",
+                                           "sha256":  "5ff0ff8105fc8d8a6010070bcd725888aaaa0bd6d36cd511fca3c7af11bcbaf8",
+                                           "size":  107362
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial1111Armor2.OZJ",
+                                           "sha256":  "49e43bfa2af697863da14fce4a47abb07a51869e3da4209a75f3e47a25b7a920",
+                                           "size":  84656
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial1111Boot.OZJ",
+                                           "sha256":  "e8514477193d3a145aa254e4ed3e51c75bc54f3a6edbe0af4df794b9a4000495",
+                                           "size":  97031
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial1111Glove.OZJ",
+                                           "sha256":  "7bf0dcbc71fea91f0b5e8f3fa14ceff4c0274004fda618a96798fef3a95f3182",
+                                           "size":  91257
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial1111Helm.OZJ",
+                                           "sha256":  "f07660ab0ad55548f85fa03e0b15c7e7e18fd37926fbf8b2242b7aa0586e3d92",
+                                           "size":  61077
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial1111Pant.OZJ",
+                                           "sha256":  "d5536d71882134b15da2e432994d8abed21ed126baa00f6576d054a9bf651a5c",
+                                           "size":  92044
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial2112Armor.OZJ",
+                                           "sha256":  "e92b67c48230c582d932ac981c72a31ec9762ee0d9a50425e2dc4a3fe7a80bf9",
+                                           "size":  112572
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial2112Cloak.OZT",
+                                           "sha256":  "2663f7b5727eb343b89490e078adf5ebd4979897fcb8e2b5322f552e4e895a30",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial2112Glove.OZJ",
+                                           "sha256":  "cb328b6af987d58b75d6ea49f9c73c997ac98e7831dcdcb5b9ee1899f2c38e87",
+                                           "size":  85391
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial2112Helm.OZJ",
+                                           "sha256":  "3214757ba88fb90edbe0cfe2a5edd45ff1331465ae59bae52c9c285da9ecf86c",
+                                           "size":  89953
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial2112Pant.OZJ",
+                                           "sha256":  "7422cd811b03e05eb4d35e0a33f4bedc37c18f9386772b5e189ab659803ad0ef",
+                                           "size":  88072
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial3109Armor.OZJ",
+                                           "sha256":  "5acbfd08b6c7e9eeaa13d230420fe1d6c7800662503b2923ad95afeb85e75e73",
+                                           "size":  108955
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial3109Boot.OZJ",
+                                           "sha256":  "8caf21bbe2ab7eed4af64b72e5607449df16853c2eac4e691a96b1b9f83a9f5c",
+                                           "size":  81671
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial3109Glove.OZJ",
+                                           "sha256":  "e8f8d9e783fde3979b8526a2a0a2690096efc057e576f5979ca93276ed888664",
+                                           "size":  57860
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial3109Helm.OZJ",
+                                           "sha256":  "81027f22aee379d48f525978a3c08234e955738849306751d35f63208ac3da4c",
+                                           "size":  70482
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5celestial3109Pantelf.OZJ",
+                                           "sha256":  "9643780099a08330354e2f2a7322aa171f6b6f95c1c614c4baa253831202d8ab",
+                                           "size":  91174
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Armor.OZJ",
+                                           "sha256":  "66369cf720339690935454bc457594d4a030c13828452b080f5b14041009ded7",
+                                           "size":  94572
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Armor2.OZJ",
+                                           "sha256":  "e4a896423759297b58e3b533d27b311ba7fe8128bff41ca56ffda845a14f3a21",
+                                           "size":  80989
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Boot.OZJ",
+                                           "sha256":  "d4f0307b373170b30b66d31b20dbd72420edd44705f6dc156866c2a453619e2b",
+                                           "size":  79774
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Glove.OZJ",
+                                           "sha256":  "34283b4d37367d33428468a5f78da557d103dea0ad0867182268ee74dba5a015",
+                                           "size":  81090
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Helm.OZJ",
+                                           "sha256":  "3b805af31bfd7b51a5409deb641025e7296bb49f0b40ec4f8fe2266bb8b55fa6",
+                                           "size":  58888
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse1111Pant.OZJ",
+                                           "sha256":  "3f937227aaffeeff576fe5d90bbdf65f813de4941eac390773cd053db97e5527",
+                                           "size":  87770
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse2112Armor.OZJ",
+                                           "sha256":  "351491a5f40b94bf0d2780343577a6b37f07fa3ab43e8438dfd32c49b25e1b2b",
+                                           "size":  107463
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse2112Cloak.OZT",
+                                           "sha256":  "5755924f5b58e6f451f6aa7dcce5849a079d8abce955ea19d2560c69356da2fd",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse2112Glove.OZJ",
+                                           "sha256":  "b0dae9d064060cbd4a17f59f6fda10ac4730f90ef42814abb87ee64ad929571c",
+                                           "size":  80124
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse2112Helm.OZJ",
+                                           "sha256":  "1d6dfb26c2cc5ea74c59f6d794f5e22ddede5e20bcc9fb01779e0f1680548714",
+                                           "size":  86569
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse2112Pant.OZJ",
+                                           "sha256":  "d3f6cd3326de97ff495effe8aa74b322da05844fdf85f3b18c383985be97dd91",
+                                           "size":  89386
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse3109Armor.OZJ",
+                                           "sha256":  "fe6c8f43ff39dc1b4dce99c616c76808a4518004225dac1c84adc3cf96e71f83",
+                                           "size":  96065
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse3109Boot.OZJ",
+                                           "sha256":  "3eb713a1ba6d3ffbacc441074c9bba8d78b3e390110a7d7eb28eb1e9eb871d08",
+                                           "size":  81025
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse3109Glove.OZJ",
+                                           "sha256":  "ec286b27517ac48a51b7bafd2fc22687f0200885fb627cb9d4e7b176f92b22a1",
+                                           "size":  59334
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse3109Helm.OZJ",
+                                           "sha256":  "8e748adb3182a341eebc957cb2fe2466b87dc2b07e12bc268bb9818b262bed03",
+                                           "size":  70615
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5eclipse3109Pantelf.OZJ",
+                                           "sha256":  "f53ccf227e486a84f78c14c21c99b3cab48f6c62f3080136bb03d0657127f9d7",
+                                           "size":  77465
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Armor.OZJ",
+                                           "sha256":  "0a58b8d0b89fe878faadbcd1d3715063b88ab72a9aecd636a1d3d113910bd763",
+                                           "size":  123218
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Armor2.OZJ",
+                                           "sha256":  "159d58517818b4285f904d318f25aaadab54a1aa8adb702e260b78cb5fdb85a4",
+                                           "size":  101645
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Boot.OZJ",
+                                           "sha256":  "5754d2224f51e4ff4ba9ac6bd6b4004401a5ede9a3af9136e46209427a1ef754",
+                                           "size":  110381
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Glove.OZJ",
+                                           "sha256":  "a40d570a54b7f3b907f925b5b184019960442b37b2a9e25ef3c9f376f2c1fd32",
+                                           "size":  97114
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Helm.OZJ",
+                                           "sha256":  "6c114a4210d4b25a3f2168a663b7ba0bdba8f18e5626fff2c1b20b2abb1eef8c",
+                                           "size":  74329
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix1111Pant.OZJ",
+                                           "sha256":  "a05f8e3be47d853395dfeb5f574cc6eef69b67924ed8689603ea4c540de00495",
+                                           "size":  98959
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix2112Armor.OZJ",
+                                           "sha256":  "e6e6adc5b48dc9b5855f212b34571c97b587bc911d54717a42ecc4d13a31f24e",
+                                           "size":  139969
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix2112Cloak.OZT",
+                                           "sha256":  "37e0739ab0b2576b70171da9f7aaf2da3255fde9d7eea0e8e0efc64e88cd20bf",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix2112Glove.OZJ",
+                                           "sha256":  "0f874510ff62ed1b4d65d37a975cd511bf282ec29609a30b9ffc0776bdd4005f",
+                                           "size":  104885
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix2112Helm.OZJ",
+                                           "sha256":  "d46bc9bf719cc73f92af62c1147010575041520f7225f37377ef4d23aaf22f90",
+                                           "size":  110697
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix2112Pant.OZJ",
+                                           "sha256":  "8567d419ac503e3f53305b321c4a2b0ca76af811589aaeb4acb988ad69c8ec7f",
+                                           "size":  110080
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix3109Armor.OZJ",
+                                           "sha256":  "2b393fbf70fcb025929535d8fdf21e062398b4feb13d8eb878c74174d0ad5097",
+                                           "size":  127357
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix3109Boot.OZJ",
+                                           "sha256":  "d3a1c44388cf62be1d5c4be6cfb7c701c1f515e79a4c02ef5b5fa8c1bf64eac9",
+                                           "size":  102301
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix3109Glove.OZJ",
+                                           "sha256":  "f1f9f6a2598dd1e44914b3f88c924dd5deaa53684d65ff85bcb726289dc222bd",
+                                           "size":  82475
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix3109Helm.OZJ",
+                                           "sha256":  "9292fa3819d93a9db2d9f44498e375e2e6427632d6faedd6540b08680ffd7463",
+                                           "size":  89725
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5fenix3109Pantelf.OZJ",
+                                           "sha256":  "43ff978b75583d7306956d680ebf283b23178abaa152d99a8efc6a62b022e7ce",
+                                           "size":  107799
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Armor.OZJ",
+                                           "sha256":  "540ce2b7917a34623a9bbbc45d038b018cac097d816194fda534b99dfc437b83",
+                                           "size":  96703
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Armor2.OZJ",
+                                           "sha256":  "19c36b0418218f7d7363888957a1701a71b38761606766257c1094b64f0ae601",
+                                           "size":  67520
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Boot.OZJ",
+                                           "sha256":  "07266c18b8a54e67dd26c205247c568686bf341d6086d57fe8865013bc0e0d42",
+                                           "size":  87445
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Glove.OZJ",
+                                           "sha256":  "18d8e5a2daf98635f6375ebeb7c31f4811ef9e563ad783e84a5d5b5362e49090",
+                                           "size":  75811
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Helm.OZJ",
+                                           "sha256":  "ebb46551ab523eeaecd30d99be7e011e4e4928ed7eff0aa88952e8e8f5405387",
+                                           "size":  46059
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto1111Pant.OZJ",
+                                           "sha256":  "a5d7596cea28c5995757c5703ed0d40f54dbe882003a725d890b73af2eb6a51c",
+                                           "size":  79167
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto2112Armor.OZJ",
+                                           "sha256":  "2bc268848909bd80ce45e7f56365add934ae7674c44fc7ccb276428701d3865e",
+                                           "size":  100907
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto2112Cloak.OZT",
+                                           "sha256":  "b519d95bbd36cfd0f0ff5e7f57dd181d518d9e776f9354bb1e36e3957bf89aed",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto2112Glove.OZJ",
+                                           "sha256":  "692df469c60223a4338f49ce93dd40ec2826afb75d7bf51c0cca43f08cfbf3cb",
+                                           "size":  71469
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto2112Helm.OZJ",
+                                           "sha256":  "df8b5ad11e86533ce53c2492a0375068d6df86689844d618b5d0faa528af2a27",
+                                           "size":  70657
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto2112Pant.OZJ",
+                                           "sha256":  "928348f29f1ebaf5ae54feaa8f51143c870d4ea456b3a3de24d1508f3dd72248",
+                                           "size":  76104
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto3109Armor.OZJ",
+                                           "sha256":  "3ae55dec85639b457880403bc206c191bd8344bd51e14bf4548431966bff07c4",
+                                           "size":  92150
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto3109Boot.OZJ",
+                                           "sha256":  "b80fab076299a9498905de44b8dda23cc7720d6df0c3b937fa5d0e165112d288",
+                                           "size":  69725
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto3109Glove.OZJ",
+                                           "sha256":  "d685d00889bf71e01647df3e881a4bae224f163d765b42704249cc244255c76c",
+                                           "size":  54297
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto3109Helm.OZJ",
+                                           "sha256":  "1e512030bc80eab3d4a6a6219a9d3bd6f1882318989f4061bfdc21735ef5fb5a",
+                                           "size":  60429
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5loto3109Pantelf.OZJ",
+                                           "sha256":  "77cf2ac75e1b362dae6218c8aa6bbdd271f281c85da5606aa449cc2818106c95",
+                                           "size":  76852
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Armor.OZJ",
+                                           "sha256":  "9141cce36b1ef0bf01475f1a0bc73590165dec158970ca47f19c7fdc0802fb7a",
+                                           "size":  108116
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Armor2.OZJ",
+                                           "sha256":  "16676e94e9329176261104a1b27abe764163aad0374a15c6282ce70d3a127eec",
+                                           "size":  81908
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Boot.OZJ",
+                                           "sha256":  "0bd20442233bdf3a7a71016fdb9101f1cde9222dbd93ec90be25cd1eb244b237",
+                                           "size":  94766
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Glove.OZJ",
+                                           "sha256":  "b3b3dbf18cb0b73589fd4238891eb21db545e800b39155438cbb78a531452f1e",
+                                           "size":  93296
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Helm.OZJ",
+                                           "sha256":  "652c2ade0c19bcb8b2cb8e0ce3e4e5effb83f49e43d267b19625aadb2f900f59",
+                                           "size":  57108
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin1111Pant.OZJ",
+                                           "sha256":  "99b2465973ef3fdd895f68d82098e61fd7c28becdb0de6a8ad6a327e6ac95e54",
+                                           "size":  92109
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin2112Armor.OZJ",
+                                           "sha256":  "f72dd6d987fa5b35ceb60f2b1ea6035985b4624d51bc3f20a771eb50425ec153",
+                                           "size":  115534
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin2112Cloak.OZT",
+                                           "sha256":  "5494fbeb438683eb2901798790b0b73c4e60d75721d931960acdb5af953114c1",
+                                           "size":  1048598
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin2112Glove.OZJ",
+                                           "sha256":  "d6c3cca3b7c070845c627106246b5d6d615f1dda509eac775e9a4e527bb45764",
+                                           "size":  93815
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin2112Helm.OZJ",
+                                           "sha256":  "cf27b45401fb2a8b32eda5cb4767b226101227b9502e10d21581487f7a212065",
+                                           "size":  85621
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin2112Pant.OZJ",
+                                           "sha256":  "e1d969a3fdb2d4d97bb19ba64e13b6e7825275c766a44a34dadc93dee3badae0",
+                                           "size":  103550
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin3109Armor.OZJ",
+                                           "sha256":  "21f1993adad701e1701dcda13abb6b9108bd95435a35e92d0b491d03120da931",
+                                           "size":  110854
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin3109Boot.OZJ",
+                                           "sha256":  "aba4d5bd57e23c733aa2c2e637a5d4d4a10285f3e2b40569a7fd950d8f28071b",
+                                           "size":  88267
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin3109Glove.OZJ",
+                                           "sha256":  "39c4b49ad85fa5f9c4138274813ea180167a90d82c323f6c935958e6ab8de454",
+                                           "size":  60283
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin3109Helm.OZJ",
+                                           "sha256":  "6d4d4a4ca5fc51fe3363bbe384babef3744eede024ae717dd9c272e50252ff6f",
+                                           "size":  65308
+                                       },
+                                       {
+                                           "path":  "Data/Player/r5serafin3109Pantelf.OZJ",
+                                           "sha256":  "caa8d531490689619eb9fe8e25a16f8def7cbc73d69f58e2391d2838ac6b1ced",
+                                           "size":  86928
+                                       },
+                                       {
                                            "path":  "Data/Player/RFighter_Hair.OZT",
                                            "sha256":  "86629df264bfefccb7c96dec0dec4426c9075d281376b2f0efddefc04ecaa47e",
                                            "size":  1048598
@@ -165865,13 +168650,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "3a6c288787f113fdc682da4d2fec6046741827ef6b7ca00333cb3d02a54cd51c",
+                                           "sha256":  "2dbeda2158b1aba9d75b7242f6e02ec9b5a62aa5f47e3547730d56c07b6a0160",
                                            "size":  4933096
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "5385ad038e11cb04eee31a064df05b4899462fc1cca197cbaa678ac4de2061ce",
-                                           "size":  21980136
+                                           "sha256":  "3a0c4eaf20e0d75a9ebbdb8859dced4202964234358b7596c05002149462255f",
+                                           "size":  22310888
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -165904,9 +168689,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/8b459bc775a1ba96a3349319ce7b6d65f09bc3c04793cca515274b8829fb4736.zip",
-                     "sha256":  "8b459bc775a1ba96a3349319ce7b6d65f09bc3c04793cca515274b8829fb4736",
-                     "size":  9982861,
+                     "url":  "https://files.mu-horizon.com/zips/053e52d8848c9363e5695ac731c64fd849099b78dc4a3b50d34efe16369f22af.zip",
+                     "sha256":  "053e52d8848c9363e5695ac731c64fd849099b78dc4a3b50d34efe16369f22af",
+                     "size":  87556614,
                      "urls":  [
 
                               ]
