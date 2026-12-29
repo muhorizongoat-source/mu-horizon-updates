@@ -1,18 +1,18 @@
 {
     "generation":  1,
-    "patch":  103,
+    "patch":  104,
     "minLauncherVersion":  "1.15.17",
-    "releasedAt":  "2026-12-28T00:37:08.7739797Z",
-    "notes":  "Upgrade patch 103",
+    "releasedAt":  "2026-12-29T00:55:36.8730191Z",
+    "notes":  "Upgrade patch 104",
     "connection":  {
                        "serverIp":  "play.mu-horizon.com",
                        "serverPort":  44406,
                        "sessionTlsName":  "play.mu-horizon.com"
                    },
     "fullZip":  {
-                    "url":  "https://files.mu-horizon.com/zips/a0e1b3c6f3b28113aa9e5bfdabe6d6c39cf8295e9156286bae755e19866cb117.zip",
-                    "sha256":  "a0e1b3c6f3b28113aa9e5bfdabe6d6c39cf8295e9156286bae755e19866cb117",
-                    "size":  2526704653,
+                    "url":  "https://files.mu-horizon.com/zips/0708ccbc9db7f6384a5a6529ca3bb0a7d246a67e6e18ef291e877993e70da603.zip",
+                    "sha256":  "0708ccbc9db7f6384a5a6529ca3bb0a7d246a67e6e18ef291e877993e70da603",
+                    "size":  2527631507,
                     "urls":  [
 
                              ]
@@ -6183,6 +6183,16 @@
                       "path":  "Data/Interface/Mobile/carga_sum.OZJ",
                       "sha256":  "16140d91ff2061390a7f4520c9208626a318fe29f625e9fa037a81b9a9dff04d",
                       "size":  566861
+                  },
+                  {
+                      "path":  "Data/Interface/Mobile/personajes.OZT",
+                      "sha256":  "d703a46ec4b02a0fa5a5f47234394c2d4263e88be3c64e6a6479cca916604318",
+                      "size":  2097200
+                  },
+                  {
+                      "path":  "Data/Interface/Mobile/personajes_circulo.OZJ",
+                      "sha256":  "e67241cf9dcb06ed3779f9cad5e8b23f98b680a84188008cc9fc1347aa7b4299",
+                      "size":  119669
                   },
                   {
                       "path":  "Data/Interface/Mobile/skills_00.OZJ",
@@ -157256,13 +157266,13 @@
                   },
                   {
                       "path":  "Horizon.Client.dll",
-                      "sha256":  "aff1eb6dd65d2c48779fcac5fa1c6744fe2bf6f5d6687406eefef19b57099cfc",
+                      "sha256":  "566f5d011be9125f5e1e4e453b5578b54016ea4150386f146d5686e2601e877b",
                       "size":  4214248
                   },
                   {
                       "path":  "Main.exe",
-                      "sha256":  "c4f795e1e534aa337b69655479c3ac3e538351c4a79bd22efc89141f5a1c05c6",
-                      "size":  19590120
+                      "sha256":  "1c7f70f78ef6d0b399afb9dc504c78e605e4d74e936634c14ef8cf4fe0b41328",
+                      "size":  19645928
                   },
                   {
                       "path":  "msvcp140.dll",
@@ -168650,13 +168660,13 @@
                                        },
                                        {
                                            "path":  "Horizon.Client.dll",
-                                           "sha256":  "2dbeda2158b1aba9d75b7242f6e02ec9b5a62aa5f47e3547730d56c07b6a0160",
+                                           "sha256":  "0ab0069cd16f678a4c284b1c961396c50fe7ccd5ca951ef6c7868a506277a1c1",
                                            "size":  4933096
                                        },
                                        {
                                            "path":  "Main.exe",
-                                           "sha256":  "3a0c4eaf20e0d75a9ebbdb8859dced4202964234358b7596c05002149462255f",
-                                           "size":  22310888
+                                           "sha256":  "e28d86fd69fe2163d64f96e2c82afedd0b6f8be8930e326d35f114476f7e8fe6",
+                                           "size":  22373872
                                        },
                                        {
                                            "path":  "msvcp140.dll",
@@ -168689,9 +168699,9 @@
                            }
                        ],
     "patchZip":  {
-                     "url":  "https://files.mu-horizon.com/zips/053e52d8848c9363e5695ac731c64fd849099b78dc4a3b50d34efe16369f22af.zip",
-                     "sha256":  "053e52d8848c9363e5695ac731c64fd849099b78dc4a3b50d34efe16369f22af",
-                     "size":  87556614,
+                     "url":  "https://files.mu-horizon.com/zips/67c019117106502b14e86dc3c57b01b842bf492af13f71473fa953c20199efed.zip",
+                     "sha256":  "67c019117106502b14e86dc3c57b01b842bf492af13f71473fa953c20199efed",
+                     "size":  11018707,
                      "urls":  [
 
                               ]
